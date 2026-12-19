@@ -1,0 +1,895 @@
+[*] Start mutation process:
+   - targets: bench.circuits_src.bell
+   - tests: bench.qmutpy_tests.test_bell_operator_strong
+[*] 1 tests passed:
+   - bench.qmutpy_tests.test_bell_operator_strong [0.00101 s]
+[*] Start mutants generation and execution:
+   - [#   1] QGD bench.circuits_src.bell: 
+--------------------------------------------------------------------------------
+  2: 
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(2)
+- 6:     qc.h(0)
++ 6:     pass
+  7:     qc.cx(0, 1)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00199 s] killed by test_bell_operator_strong (bench.qmutpy_tests.test_bell_operator_strong.T)
+   - [#   2] QGD bench.circuits_src.bell: 
+--------------------------------------------------------------------------------
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(2)
+  6:     qc.h(0)
+- 7:     qc.cx(0, 1)
++ 7:     pass
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00204 s] killed by test_bell_operator_strong (bench.qmutpy_tests.test_bell_operator_strong.T)
+   - [#   3] QGI bench.circuits_src.bell: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(2)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(2)
++  6:     __qmutpy_qgi_func__(qc, 0)
++  7:     qc.cx(0, 1)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, qubit):
++ 10:     circ.h(qubit)
++ 11:     circ.h(qubit)
+--------------------------------------------------------------------------------
+[0.00198 s] killed by test_bell_operator_strong (bench.qmutpy_tests.test_bell_operator_strong.T)
+   - [#   4] QGI bench.circuits_src.bell: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(2)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(2)
++  6:     __qmutpy_qgi_func__(qc, 0)
++  7:     qc.cx(0, 1)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, qubit):
++ 10:     circ.h(qubit)
++ 11:     circ.id(qubit)
+--------------------------------------------------------------------------------
+[0.00100 s] survived
+   - [#   5] QGI bench.circuits_src.bell: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(2)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(2)
++  6:     __qmutpy_qgi_func__(qc, 0)
++  7:     qc.cx(0, 1)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, qubit):
++ 10:     circ.h(qubit)
++ 11:     circ.sx(qubit)
+--------------------------------------------------------------------------------
+[0.00207 s] killed by test_bell_operator_strong (bench.qmutpy_tests.test_bell_operator_strong.T)
+   - [#   6] QGI bench.circuits_src.bell: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(2)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(2)
++  6:     __qmutpy_qgi_func__(qc, 0)
++  7:     qc.cx(0, 1)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, qubit):
++ 10:     circ.h(qubit)
++ 11:     circ.s(qubit)
+--------------------------------------------------------------------------------
+[0.00095 s] killed by test_bell_operator_strong (bench.qmutpy_tests.test_bell_operator_strong.T)
+   - [#   7] QGI bench.circuits_src.bell: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(2)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(2)
++  6:     __qmutpy_qgi_func__(qc, 0)
++  7:     qc.cx(0, 1)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, qubit):
++ 10:     circ.h(qubit)
++ 11:     circ.z(qubit)
+--------------------------------------------------------------------------------
+[0.00192 s] killed by test_bell_operator_strong (bench.qmutpy_tests.test_bell_operator_strong.T)
+   - [#   8] QGI bench.circuits_src.bell: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(2)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(2)
++  6:     __qmutpy_qgi_func__(qc, 0)
++  7:     qc.cx(0, 1)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, qubit):
++ 10:     circ.h(qubit)
++ 11:     circ.y(qubit)
+--------------------------------------------------------------------------------
+[0.00092 s] killed by test_bell_operator_strong (bench.qmutpy_tests.test_bell_operator_strong.T)
+   - [#   9] QGI bench.circuits_src.bell: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(2)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(2)
++  6:     __qmutpy_qgi_func__(qc, 0)
++  7:     qc.cx(0, 1)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, qubit):
++ 10:     circ.h(qubit)
++ 11:     circ.tdg(qubit)
+--------------------------------------------------------------------------------
+[0.00089 s] killed by test_bell_operator_strong (bench.qmutpy_tests.test_bell_operator_strong.T)
+   - [#  10] QGI bench.circuits_src.bell: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(2)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(2)
++  6:     __qmutpy_qgi_func__(qc, 0)
++  7:     qc.cx(0, 1)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, qubit):
++ 10:     circ.h(qubit)
++ 11:     circ.sdg(qubit)
++ 12: def __qmutpy_qgi_func__(circ, qubit):
++ 13:     circ.h(qubit)
++ 14:     circ.sdg(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_bell_operator_strong (bench.qmutpy_tests.test_bell_operator_strong.T)
+   - [#  11] QGI bench.circuits_src.bell: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(2)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(2)
++  6:     __qmutpy_qgi_func__(qc, 0)
++  7:     qc.cx(0, 1)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, qubit):
++ 10:     circ.h(qubit)
++ 11:     circ.t(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_bell_operator_strong (bench.qmutpy_tests.test_bell_operator_strong.T)
+   - [#  12] QGI bench.circuits_src.bell: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(2)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(2)
++  6:     __qmutpy_qgi_func__(qc, 0)
++  7:     qc.cx(0, 1)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, qubit):
++ 10:     circ.h(qubit)
++ 11:     circ.i(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  13] QGI bench.circuits_src.bell: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(2)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(2)
++  6:     __qmutpy_qgi_func__(qc, 0)
++  7:     qc.cx(0, 1)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, qubit):
++ 10:     circ.h(qubit)
++ 11:     circ.x(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_bell_operator_strong (bench.qmutpy_tests.test_bell_operator_strong.T)
+   - [#  14] QGI bench.circuits_src.bell: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(2)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(2)
++  6:     qc.h(0)
++  7:     __qmutpy_qgi_func__(qc, 0, 1)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 10:     circ.cx(arg1, arg2)
++ 11:     circ.ry(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  15] QGI bench.circuits_src.bell: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(2)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(2)
++  6:     qc.h(0)
++  7:     __qmutpy_qgi_func__(qc, 0, 1)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 10:     circ.cx(arg1, arg2)
++ 11:     circ.ms(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] incompetent
+   - [#  16] QGI bench.circuits_src.bell: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(2)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(2)
++  6:     qc.h(0)
++  7:     __qmutpy_qgi_func__(qc, 0, 1)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 10:     circ.cx(arg1, arg2)
++ 11:     circ.csx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_bell_operator_strong (bench.qmutpy_tests.test_bell_operator_strong.T)
+   - [#  17] QGI bench.circuits_src.bell: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(2)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(2)
++  6:     qc.h(0)
++  7:     __qmutpy_qgi_func__(qc, 0, 1)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 10:     circ.cx(arg1, arg2)
++ 11:     circ.cz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00195 s] killed by test_bell_operator_strong (bench.qmutpy_tests.test_bell_operator_strong.T)
+   - [#  18] QGI bench.circuits_src.bell: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(2)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(2)
++  6:     qc.h(0)
++  7:     __qmutpy_qgi_func__(qc, 0, 1)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 10:     circ.cx(arg1, arg2)
++ 11:     circ.iswap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00092 s] killed by test_bell_operator_strong (bench.qmutpy_tests.test_bell_operator_strong.T)
+   - [#  19] QGI bench.circuits_src.bell: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(2)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(2)
++  6:     qc.h(0)
++  7:     __qmutpy_qgi_func__(qc, 0, 1)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 10:     circ.cx(arg1, arg2)
++ 11:     circ.rz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00091 s] survived
+   - [#  20] QGI bench.circuits_src.bell: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(2)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(2)
++  6:     qc.h(0)
++  7:     __qmutpy_qgi_func__(qc, 0, 1)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 10:     circ.cx(arg1, arg2)
++ 11:     circ.dcx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00100 s] killed by test_bell_operator_strong (bench.qmutpy_tests.test_bell_operator_strong.T)
+   - [#  21] QGI bench.circuits_src.bell: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(2)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(2)
++  6:     qc.h(0)
++  7:     __qmutpy_qgi_func__(qc, 0, 1)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 10:     circ.cx(arg1, arg2)
++ 11:     circ.rx(arg1, arg2)
++ 12: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 13:     circ.cx(arg1, arg2)
++ 14:     circ.rx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00103 s] survived
+   - [#  22] QGI bench.circuits_src.bell: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(2)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(2)
++  6:     qc.h(0)
++  7:     __qmutpy_qgi_func__(qc, 0, 1)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 10:     circ.cx(arg1, arg2)
++ 11:     circ.p(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00091 s] survived
+   - [#  23] QGI bench.circuits_src.bell: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(2)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(2)
++  6:     qc.h(0)
++  7:     __qmutpy_qgi_func__(qc, 0, 1)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 10:     circ.cx(arg1, arg2)
++ 11:     circ.swap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00100 s] killed by test_bell_operator_strong (bench.qmutpy_tests.test_bell_operator_strong.T)
+   - [#  24] QGI bench.circuits_src.bell: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(2)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(2)
++  6:     qc.h(0)
++  7:     __qmutpy_qgi_func__(qc, 0, 1)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 10:     circ.cx(arg1, arg2)
++ 11:     circ.ch(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00104 s] killed by test_bell_operator_strong (bench.qmutpy_tests.test_bell_operator_strong.T)
+   - [#  25] QGI bench.circuits_src.bell: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(2)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(2)
++  6:     qc.h(0)
++  7:     __qmutpy_qgi_func__(qc, 0, 1)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 10:     circ.cx(arg1, arg2)
++ 11:     circ.cx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_bell_operator_strong (bench.qmutpy_tests.test_bell_operator_strong.T)
+   - [#  26] QGI bench.circuits_src.bell: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(2)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(2)
++  6:     qc.h(0)
++  7:     __qmutpy_qgi_func__(qc, 0, 1)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 10:     circ.cx(arg1, arg2)
++ 11:     circ.cy(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_bell_operator_strong (bench.qmutpy_tests.test_bell_operator_strong.T)
+   - [#  27] QGR bench.circuits_src.bell: 
+--------------------------------------------------------------------------------
+  2: 
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(2)
+- 6:     qc.h(0)
++ 6:     qc.id(0)
+  7:     qc.cx(0, 1)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00192 s] killed by test_bell_operator_strong (bench.qmutpy_tests.test_bell_operator_strong.T)
+   - [#  28] QGR bench.circuits_src.bell: 
+--------------------------------------------------------------------------------
+  2: 
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(2)
+- 6:     qc.h(0)
++ 6:     qc.sx(0)
+  7:     qc.cx(0, 1)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_bell_operator_strong (bench.qmutpy_tests.test_bell_operator_strong.T)
+   - [#  29] QGR bench.circuits_src.bell: 
+--------------------------------------------------------------------------------
+  2: 
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(2)
+- 6:     qc.h(0)
++ 6:     qc.s(0)
+  7:     qc.cx(0, 1)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_bell_operator_strong (bench.qmutpy_tests.test_bell_operator_strong.T)
+   - [#  30] QGR bench.circuits_src.bell: 
+--------------------------------------------------------------------------------
+  2: 
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(2)
+- 6:     qc.h(0)
++ 6:     qc.z(0)
+  7:     qc.cx(0, 1)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_bell_operator_strong (bench.qmutpy_tests.test_bell_operator_strong.T)
+   - [#  31] QGR bench.circuits_src.bell: 
+--------------------------------------------------------------------------------
+  2: 
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(2)
+- 6:     qc.h(0)
++ 6:     qc.y(0)
+  7:     qc.cx(0, 1)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00250 s] killed by test_bell_operator_strong (bench.qmutpy_tests.test_bell_operator_strong.T)
+   - [#  32] QGR bench.circuits_src.bell: 
+--------------------------------------------------------------------------------
+  2: 
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(2)
+- 6:     qc.h(0)
++ 6:     qc.tdg(0)
+  7:     qc.cx(0, 1)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_bell_operator_strong (bench.qmutpy_tests.test_bell_operator_strong.T)
+   - [#  33] QGR bench.circuits_src.bell: 
+--------------------------------------------------------------------------------
+  2: 
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(2)
+- 6:     qc.h(0)
++ 6:     qc.sdg(0)
+  7:     qc.cx(0, 1)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_bell_operator_strong (bench.qmutpy_tests.test_bell_operator_strong.T)
+   - [#  34] QGR bench.circuits_src.bell: 
+--------------------------------------------------------------------------------
+  2: 
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(2)
+- 6:     qc.h(0)
++ 6:     qc.t(0)
+  7:     qc.cx(0, 1)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00314 s] killed by test_bell_operator_strong (bench.qmutpy_tests.test_bell_operator_strong.T)
+   - [#  35] QGR bench.circuits_src.bell: 
+--------------------------------------------------------------------------------
+  2: 
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(2)
+- 6:     qc.h(0)
++ 6:     qc.i(0)
+  7:     qc.cx(0, 1)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00030 s] killed by test_bell_operator_strong (bench.qmutpy_tests.test_bell_operator_strong.T)
+   - [#  36] QGR bench.circuits_src.bell: 
+--------------------------------------------------------------------------------
+  2: 
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(2)
+- 6:     qc.h(0)
++ 6:     qc.x(0)
+  7:     qc.cx(0, 1)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_bell_operator_strong (bench.qmutpy_tests.test_bell_operator_strong.T)
+   - [#  37] QGR bench.circuits_src.bell: 
+--------------------------------------------------------------------------------
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(2)
+  6:     qc.h(0)
+- 7:     qc.cx(0, 1)
++ 7:     qc.ry(0, 1)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00216 s] killed by test_bell_operator_strong (bench.qmutpy_tests.test_bell_operator_strong.T)
+   - [#  38] QGR bench.circuits_src.bell: 
+--------------------------------------------------------------------------------
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(2)
+  6:     qc.h(0)
+- 7:     qc.cx(0, 1)
++ 7:     qc.ms(0, 1)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] incompetent
+   - [#  39] QGR bench.circuits_src.bell: 
+--------------------------------------------------------------------------------
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(2)
+  6:     qc.h(0)
+- 7:     qc.cx(0, 1)
++ 7:     qc.csx(0, 1)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_bell_operator_strong (bench.qmutpy_tests.test_bell_operator_strong.T)
+   - [#  40] QGR bench.circuits_src.bell: 
+--------------------------------------------------------------------------------
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(2)
+  6:     qc.h(0)
+- 7:     qc.cx(0, 1)
++ 7:     qc.cz(0, 1)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00099 s] killed by test_bell_operator_strong (bench.qmutpy_tests.test_bell_operator_strong.T)
+   - [#  41] QGR bench.circuits_src.bell: 
+--------------------------------------------------------------------------------
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(2)
+  6:     qc.h(0)
+- 7:     qc.cx(0, 1)
++ 7:     qc.iswap(0, 1)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00096 s] killed by test_bell_operator_strong (bench.qmutpy_tests.test_bell_operator_strong.T)
+   - [#  42] QGR bench.circuits_src.bell: 
+--------------------------------------------------------------------------------
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(2)
+  6:     qc.h(0)
+- 7:     qc.cx(0, 1)
++ 7:     qc.rz(0, 1)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00313 s] killed by test_bell_operator_strong (bench.qmutpy_tests.test_bell_operator_strong.T)
+   - [#  43] QGR bench.circuits_src.bell: 
+--------------------------------------------------------------------------------
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(2)
+  6:     qc.h(0)
+- 7:     qc.cx(0, 1)
++ 7:     qc.dcx(0, 1)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00101 s] killed by test_bell_operator_strong (bench.qmutpy_tests.test_bell_operator_strong.T)
+   - [#  44] QGR bench.circuits_src.bell: 
+--------------------------------------------------------------------------------
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(2)
+  6:     qc.h(0)
+- 7:     qc.cx(0, 1)
++ 7:     qc.rx(0, 1)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00199 s] killed by test_bell_operator_strong (bench.qmutpy_tests.test_bell_operator_strong.T)
+   - [#  45] QGR bench.circuits_src.bell: 
+--------------------------------------------------------------------------------
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(2)
+  6:     qc.h(0)
+- 7:     qc.cx(0, 1)
++ 7:     qc.p(0, 1)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00189 s] killed by test_bell_operator_strong (bench.qmutpy_tests.test_bell_operator_strong.T)
+   - [#  46] QGR bench.circuits_src.bell: 
+--------------------------------------------------------------------------------
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(2)
+  6:     qc.h(0)
+- 7:     qc.cx(0, 1)
++ 7:     qc.swap(0, 1)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00100 s] killed by test_bell_operator_strong (bench.qmutpy_tests.test_bell_operator_strong.T)
+   - [#  47] QGR bench.circuits_src.bell: 
+--------------------------------------------------------------------------------
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(2)
+  6:     qc.h(0)
+- 7:     qc.cx(0, 1)
++ 7:     qc.ch(0, 1)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00171 s] killed by test_bell_operator_strong (bench.qmutpy_tests.test_bell_operator_strong.T)
+   - [#  48] QGR bench.circuits_src.bell: 
+--------------------------------------------------------------------------------
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(2)
+  6:     qc.h(0)
+- 7:     qc.cx(0, 1)
++ 7:     qc.cy(0, 1)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00100 s] killed by test_bell_operator_strong (bench.qmutpy_tests.test_bell_operator_strong.T)
+   - [#  49] QMI bench.circuits_src.bell: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(2)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(2)
++  6:     __qmutpy_qmi_func__(qc, 0)
++  7:     qc.cx(0, 1)
++  8:     return qc
++  9: def __qmutpy_qmi_func__(circ, qubit):
++ 10:     circ.x(qubit)
++ 11:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 12:     circ.add_register(measur_cr)
++ 13:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00198 s] killed by test_bell_operator_strong (bench.qmutpy_tests.test_bell_operator_strong.T)
+   - [#  50] QMI bench.circuits_src.bell: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(2)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(2)
++  6:     qc.h(0)
++  7:     __qmutpy_qmi_func__(qc, 0)
++  8:     return qc
++  9: def __qmutpy_qmi_func__(circ, qubit):
++ 10:     circ.x(qubit)
++ 11:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 12:     circ.add_register(measur_cr)
++ 13:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00109 s] killed by test_bell_operator_strong (bench.qmutpy_tests.test_bell_operator_strong.T)
+[*] Mutation score [0.50811 s]: 87.5%
+   - all: 50
+   - killed: 42 (84.0%)
+   - survived: 6 (12.0%)
+   - incompetent: 2 (4.0%)
+   - timeout: 0 (0.0%)

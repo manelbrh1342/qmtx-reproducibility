@@ -1,0 +1,21 @@
+{
+  "tests/benchmarks/test_mqt_vqe_real_amp_3.py::test_mqt_vqe_real_amp_3": {
+    "test_kind": "behavioural",
+    "test_kind_evidence": [],
+    "total_generated": 583,
+    "filtered_out": 26,
+    "excluded_breakdown": {
+      "input_masked": 20,
+      "duplicate": 6
+    },
+    "executed": 557,
+    "killed": 557,
+    "raw_score": 0.9554030874785592,
+    "effective_score": 1.0,
+    "survived": [],
+    "twins_copied": 158,
+    "tested": 557,
+    "stop_reason": null,
+    "eff_range": null
+  }
+}

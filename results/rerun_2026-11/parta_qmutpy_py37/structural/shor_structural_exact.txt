@@ -1,0 +1,927 @@
+[*] Start mutation process:
+   - targets: bench.circuits_src.shor
+   - tests: as_qmutpy_tests.test_shor_structural_exact
+[*] 1 tests passed:
+   - as_qmutpy_tests.test_shor_structural_exact [0.07701 s]
+[*] Start mutants generation and execution:
+   - [#   1] QGD bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     pass
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+--------------------------------------------------------------------------------
+[0.04727 s] killed by test_shor_structural_exact (as_qmutpy_tests.test_shor_structural_exact.T)
+   - [#   2] QGD bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+  10:     qc.h(range(n_count))
+- 11:     qc.x(n_count)
++ 11:     pass
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+--------------------------------------------------------------------------------
+[0.04741 s] killed by test_shor_structural_exact (as_qmutpy_tests.test_shor_structural_exact.T)
+   - [#   3] QGI bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     __qmutpy_qgi_func__(qc, range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+  16:     qft_inv = QFT(n_count, inverse=True).to_gate()
+  17:     qc.append(qft_inv, range(n_count))
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.i(qubit)
+--------------------------------------------------------------------------------
+[0.05146 s] killed by test_shor_structural_exact (as_qmutpy_tests.test_shor_structural_exact.T)
+   - [#   4] QGI bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     __qmutpy_qgi_func__(qc, range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+  16:     qft_inv = QFT(n_count, inverse=True).to_gate()
+  17:     qc.append(qft_inv, range(n_count))
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.i(qubit)
+--------------------------------------------------------------------------------
+[0.05191 s] killed by test_shor_structural_exact (as_qmutpy_tests.test_shor_structural_exact.T)
+   - [#   5] QGI bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     __qmutpy_qgi_func__(qc, range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+  16:     qft_inv = QFT(n_count, inverse=True).to_gate()
+  17:     qc.append(qft_inv, range(n_count))
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.i(qubit)
+--------------------------------------------------------------------------------
+[0.04914 s] killed by test_shor_structural_exact (as_qmutpy_tests.test_shor_structural_exact.T)
+   - [#   6] QGI bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     __qmutpy_qgi_func__(qc, range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+  16:     qft_inv = QFT(n_count, inverse=True).to_gate()
+  17:     qc.append(qft_inv, range(n_count))
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.i(qubit)
+--------------------------------------------------------------------------------
+[0.04840 s] killed by test_shor_structural_exact (as_qmutpy_tests.test_shor_structural_exact.T)
+   - [#   7] QGI bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     __qmutpy_qgi_func__(qc, range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+  16:     qft_inv = QFT(n_count, inverse=True).to_gate()
+  17:     qc.append(qft_inv, range(n_count))
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.i(qubit)
+--------------------------------------------------------------------------------
+[0.05000 s] killed by test_shor_structural_exact (as_qmutpy_tests.test_shor_structural_exact.T)
+   - [#   8] QGI bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     __qmutpy_qgi_func__(qc, range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+  16:     qft_inv = QFT(n_count, inverse=True).to_gate()
+  17:     qc.append(qft_inv, range(n_count))
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.i(qubit)
+--------------------------------------------------------------------------------
+[0.04815 s] killed by test_shor_structural_exact (as_qmutpy_tests.test_shor_structural_exact.T)
+   - [#   9] QGI bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     __qmutpy_qgi_func__(qc, range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+  16:     qft_inv = QFT(n_count, inverse=True).to_gate()
+  17:     qc.append(qft_inv, range(n_count))
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.i(qubit)
+--------------------------------------------------------------------------------
+[0.04598 s] killed by test_shor_structural_exact (as_qmutpy_tests.test_shor_structural_exact.T)
+   - [#  10] QGI bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     __qmutpy_qgi_func__(qc, range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+  16:     qft_inv = QFT(n_count, inverse=True).to_gate()
+  17:     qc.append(qft_inv, range(n_count))
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.i(qubit)
++ 22: def __qmutpy_qgi_func__(circ, qubit):
++ 23:     circ.h(qubit)
++ 24:     circ.i(qubit)
+--------------------------------------------------------------------------------
+[0.04976 s] killed by test_shor_structural_exact (as_qmutpy_tests.test_shor_structural_exact.T)
+   - [#  11] QGI bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     __qmutpy_qgi_func__(qc, range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+  16:     qft_inv = QFT(n_count, inverse=True).to_gate()
+  17:     qc.append(qft_inv, range(n_count))
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.i(qubit)
+--------------------------------------------------------------------------------
+[0.04840 s] killed by test_shor_structural_exact (as_qmutpy_tests.test_shor_structural_exact.T)
+   - [#  12] QGI bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     __qmutpy_qgi_func__(qc, range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+  16:     qft_inv = QFT(n_count, inverse=True).to_gate()
+  17:     qc.append(qft_inv, range(n_count))
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.i(qubit)
+--------------------------------------------------------------------------------
+[0.04970 s] killed by test_shor_structural_exact (as_qmutpy_tests.test_shor_structural_exact.T)
+   - [#  13] QGI bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     __qmutpy_qgi_func__(qc, range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+  16:     qft_inv = QFT(n_count, inverse=True).to_gate()
+  17:     qc.append(qft_inv, range(n_count))
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.i(qubit)
+--------------------------------------------------------------------------------
+[0.07237 s] killed by test_shor_structural_exact (as_qmutpy_tests.test_shor_structural_exact.T)
+   - [#  14] QGI bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     __qmutpy_qgi_func__(qc, range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+  16:     qft_inv = QFT(n_count, inverse=True).to_gate()
+  17:     qc.append(qft_inv, range(n_count))
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.i(qubit)
+--------------------------------------------------------------------------------
+[0.04923 s] killed by test_shor_structural_exact (as_qmutpy_tests.test_shor_structural_exact.T)
+   - [#  15] QGI bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     __qmutpy_qgi_func__(qc, range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+  16:     qft_inv = QFT(n_count, inverse=True).to_gate()
+  17:     qc.append(qft_inv, range(n_count))
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.i(qubit)
+--------------------------------------------------------------------------------
+[0.04824 s] killed by test_shor_structural_exact (as_qmutpy_tests.test_shor_structural_exact.T)
+   - [#  16] QGI bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     __qmutpy_qgi_func__(qc, range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+  16:     qft_inv = QFT(n_count, inverse=True).to_gate()
+  17:     qc.append(qft_inv, range(n_count))
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.i(qubit)
+--------------------------------------------------------------------------------
+[0.04909 s] killed by test_shor_structural_exact (as_qmutpy_tests.test_shor_structural_exact.T)
+   - [#  17] QGI bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+  10:     qc.h(range(n_count))
+- 11:     qc.x(n_count)
++ 11:     __qmutpy_qgi_func__(qc, n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+  16:     qft_inv = QFT(n_count, inverse=True).to_gate()
+  17:     qc.append(qft_inv, range(n_count))
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.i(qubit)
+--------------------------------------------------------------------------------
+[0.04515 s] killed by test_shor_structural_exact (as_qmutpy_tests.test_shor_structural_exact.T)
+   - [#  18] QGI bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+  10:     qc.h(range(n_count))
+- 11:     qc.x(n_count)
++ 11:     __qmutpy_qgi_func__(qc, n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+  16:     qft_inv = QFT(n_count, inverse=True).to_gate()
+  17:     qc.append(qft_inv, range(n_count))
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.t(qubit)
+--------------------------------------------------------------------------------
+[0.04930 s] killed by test_shor_structural_exact (as_qmutpy_tests.test_shor_structural_exact.T)
+   - [#  19] QGI bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+  10:     qc.h(range(n_count))
+- 11:     qc.x(n_count)
++ 11:     __qmutpy_qgi_func__(qc, n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+  16:     qft_inv = QFT(n_count, inverse=True).to_gate()
+  17:     qc.append(qft_inv, range(n_count))
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.tdg(qubit)
+--------------------------------------------------------------------------------
+[0.04799 s] killed by test_shor_structural_exact (as_qmutpy_tests.test_shor_structural_exact.T)
+   - [#  20] QGI bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+  10:     qc.h(range(n_count))
+- 11:     qc.x(n_count)
++ 11:     __qmutpy_qgi_func__(qc, n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+  16:     qft_inv = QFT(n_count, inverse=True).to_gate()
+  17:     qc.append(qft_inv, range(n_count))
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.h(qubit)
+--------------------------------------------------------------------------------
+[0.04742 s] killed by test_shor_structural_exact (as_qmutpy_tests.test_shor_structural_exact.T)
+   - [#  21] QGI bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+  10:     qc.h(range(n_count))
+- 11:     qc.x(n_count)
++ 11:     __qmutpy_qgi_func__(qc, n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+  16:     qft_inv = QFT(n_count, inverse=True).to_gate()
+  17:     qc.append(qft_inv, range(n_count))
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.sx(qubit)
+--------------------------------------------------------------------------------
+[0.04756 s] killed by test_shor_structural_exact (as_qmutpy_tests.test_shor_structural_exact.T)
+   - [#  22] QGI bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+  10:     qc.h(range(n_count))
+- 11:     qc.x(n_count)
++ 11:     __qmutpy_qgi_func__(qc, n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+  16:     qft_inv = QFT(n_count, inverse=True).to_gate()
+  17:     qc.append(qft_inv, range(n_count))
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.z(qubit)
+--------------------------------------------------------------------------------
+[0.04783 s] killed by test_shor_structural_exact (as_qmutpy_tests.test_shor_structural_exact.T)
+   - [#  23] QGI bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+  10:     qc.h(range(n_count))
+- 11:     qc.x(n_count)
++ 11:     __qmutpy_qgi_func__(qc, n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+  16:     qft_inv = QFT(n_count, inverse=True).to_gate()
+  17:     qc.append(qft_inv, range(n_count))
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.sdg(qubit)
+--------------------------------------------------------------------------------
+[0.04800 s] killed by test_shor_structural_exact (as_qmutpy_tests.test_shor_structural_exact.T)
+   - [#  24] QGI bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+  10:     qc.h(range(n_count))
+- 11:     qc.x(n_count)
++ 11:     __qmutpy_qgi_func__(qc, n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+  16:     qft_inv = QFT(n_count, inverse=True).to_gate()
+  17:     qc.append(qft_inv, range(n_count))
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.id(qubit)
++ 22: def __qmutpy_qgi_func__(circ, qubit):
++ 23:     circ.x(qubit)
++ 24:     circ.id(qubit)
+--------------------------------------------------------------------------------
+[0.05356 s] killed by test_shor_structural_exact (as_qmutpy_tests.test_shor_structural_exact.T)
+   - [#  25] QGI bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+  10:     qc.h(range(n_count))
+- 11:     qc.x(n_count)
++ 11:     __qmutpy_qgi_func__(qc, n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+  16:     qft_inv = QFT(n_count, inverse=True).to_gate()
+  17:     qc.append(qft_inv, range(n_count))
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.y(qubit)
+--------------------------------------------------------------------------------
+[0.04855 s] killed by test_shor_structural_exact (as_qmutpy_tests.test_shor_structural_exact.T)
+   - [#  26] QGI bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+  10:     qc.h(range(n_count))
+- 11:     qc.x(n_count)
++ 11:     __qmutpy_qgi_func__(qc, n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+  16:     qft_inv = QFT(n_count, inverse=True).to_gate()
+  17:     qc.append(qft_inv, range(n_count))
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.s(qubit)
+--------------------------------------------------------------------------------
+[0.04494 s] killed by test_shor_structural_exact (as_qmutpy_tests.test_shor_structural_exact.T)
+   - [#  27] QGI bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+  10:     qc.h(range(n_count))
+- 11:     qc.x(n_count)
++ 11:     __qmutpy_qgi_func__(qc, n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+  16:     qft_inv = QFT(n_count, inverse=True).to_gate()
+  17:     qc.append(qft_inv, range(n_count))
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.x(qubit)
+--------------------------------------------------------------------------------
+[0.04687 s] killed by test_shor_structural_exact (as_qmutpy_tests.test_shor_structural_exact.T)
+   - [#  28] QGR bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     qc.i(range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+--------------------------------------------------------------------------------
+[0.07226 s] killed by test_shor_structural_exact (as_qmutpy_tests.test_shor_structural_exact.T)
+   - [#  29] QGR bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     qc.i(range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+--------------------------------------------------------------------------------
+[0.06155 s] killed by test_shor_structural_exact (as_qmutpy_tests.test_shor_structural_exact.T)
+   - [#  30] QGR bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     qc.i(range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+--------------------------------------------------------------------------------
+[0.05111 s] killed by test_shor_structural_exact (as_qmutpy_tests.test_shor_structural_exact.T)
+   - [#  31] QGR bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     qc.i(range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+--------------------------------------------------------------------------------
+[0.04756 s] killed by test_shor_structural_exact (as_qmutpy_tests.test_shor_structural_exact.T)
+   - [#  32] QGR bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     qc.i(range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+--------------------------------------------------------------------------------
+[0.04823 s] killed by test_shor_structural_exact (as_qmutpy_tests.test_shor_structural_exact.T)
+   - [#  33] QGR bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     qc.i(range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+--------------------------------------------------------------------------------
+[0.04195 s] killed by test_shor_structural_exact (as_qmutpy_tests.test_shor_structural_exact.T)
+   - [#  34] QGR bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     qc.i(range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+--------------------------------------------------------------------------------
+[0.04712 s] killed by test_shor_structural_exact (as_qmutpy_tests.test_shor_structural_exact.T)
+   - [#  35] QGR bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     qc.i(range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+--------------------------------------------------------------------------------
+[0.03972 s] killed by test_shor_structural_exact (as_qmutpy_tests.test_shor_structural_exact.T)
+   - [#  36] QGR bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     qc.i(range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+--------------------------------------------------------------------------------
+[0.05105 s] killed by test_shor_structural_exact (as_qmutpy_tests.test_shor_structural_exact.T)
+   - [#  37] QGR bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     qc.i(range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+--------------------------------------------------------------------------------
+[0.03672 s] killed by test_shor_structural_exact (as_qmutpy_tests.test_shor_structural_exact.T)
+   - [#  38] QGR bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     qc.i(range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+--------------------------------------------------------------------------------
+[0.04964 s] killed by test_shor_structural_exact (as_qmutpy_tests.test_shor_structural_exact.T)
+   - [#  39] QGR bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     qc.i(range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+--------------------------------------------------------------------------------
+[0.04818 s] killed by test_shor_structural_exact (as_qmutpy_tests.test_shor_structural_exact.T)
+   - [#  40] QGR bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     qc.i(range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+--------------------------------------------------------------------------------
+[0.04616 s] killed by test_shor_structural_exact (as_qmutpy_tests.test_shor_structural_exact.T)
+   - [#  41] QGR bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+  10:     qc.h(range(n_count))
+- 11:     qc.x(n_count)
++ 11:     qc.i(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+--------------------------------------------------------------------------------
+[0.04898 s] killed by test_shor_structural_exact (as_qmutpy_tests.test_shor_structural_exact.T)
+   - [#  42] QGR bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+  10:     qc.h(range(n_count))
+- 11:     qc.x(n_count)
++ 11:     qc.t(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+--------------------------------------------------------------------------------
+[0.04692 s] killed by test_shor_structural_exact (as_qmutpy_tests.test_shor_structural_exact.T)
+   - [#  43] QGR bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+  10:     qc.h(range(n_count))
+- 11:     qc.x(n_count)
++ 11:     qc.tdg(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+--------------------------------------------------------------------------------
+[0.04492 s] killed by test_shor_structural_exact (as_qmutpy_tests.test_shor_structural_exact.T)
+   - [#  44] QGR bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+  10:     qc.h(range(n_count))
+- 11:     qc.x(n_count)
++ 11:     qc.h(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+--------------------------------------------------------------------------------
+[0.05502 s] killed by test_shor_structural_exact (as_qmutpy_tests.test_shor_structural_exact.T)
+   - [#  45] QGR bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+  10:     qc.h(range(n_count))
+- 11:     qc.x(n_count)
++ 11:     qc.sx(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+--------------------------------------------------------------------------------
+[0.08025 s] killed by test_shor_structural_exact (as_qmutpy_tests.test_shor_structural_exact.T)
+   - [#  46] QGR bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+  10:     qc.h(range(n_count))
+- 11:     qc.x(n_count)
++ 11:     qc.z(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+--------------------------------------------------------------------------------
+[0.05248 s] killed by test_shor_structural_exact (as_qmutpy_tests.test_shor_structural_exact.T)
+   - [#  47] QGR bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+  10:     qc.h(range(n_count))
+- 11:     qc.x(n_count)
++ 11:     qc.sdg(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+--------------------------------------------------------------------------------
+[0.04986 s] killed by test_shor_structural_exact (as_qmutpy_tests.test_shor_structural_exact.T)
+   - [#  48] QGR bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+  10:     qc.h(range(n_count))
+- 11:     qc.x(n_count)
++ 11:     qc.id(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+--------------------------------------------------------------------------------
+[0.05104 s] killed by test_shor_structural_exact (as_qmutpy_tests.test_shor_structural_exact.T)
+   - [#  49] QGR bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+  10:     qc.h(range(n_count))
+- 11:     qc.x(n_count)
++ 11:     qc.y(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+--------------------------------------------------------------------------------
+[0.06082 s] killed by test_shor_structural_exact (as_qmutpy_tests.test_shor_structural_exact.T)
+   - [#  50] QGR bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+  10:     qc.h(range(n_count))
+- 11:     qc.x(n_count)
++ 11:     qc.s(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+--------------------------------------------------------------------------------
+[0.05195 s] killed by test_shor_structural_exact (as_qmutpy_tests.test_shor_structural_exact.T)
+   - [#  51] QMI bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     __qmutpy_qmi_func__(qc, range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+  16:     qft_inv = QFT(n_count, inverse=True).to_gate()
+  17:     qc.append(qft_inv, range(n_count))
+  18:     return qc
++ 19: def __qmutpy_qmi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 22:     circ.add_register(measur_cr)
++ 23:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00092 s] killed by test_shor_structural_exact (as_qmutpy_tests.test_shor_structural_exact.T)
+   - [#  52] QMI bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+  10:     qc.h(range(n_count))
+- 11:     qc.x(n_count)
++ 11:     __qmutpy_qmi_func__(qc, n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+  16:     qft_inv = QFT(n_count, inverse=True).to_gate()
+  17:     qc.append(qft_inv, range(n_count))
+  18:     return qc
++ 19: def __qmutpy_qmi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 22:     circ.add_register(measur_cr)
++ 23:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_shor_structural_exact (as_qmutpy_tests.test_shor_structural_exact.T)
+[*] Mutation score [7.02473 s]: 100.0%
+   - all: 52
+   - killed: 52 (100.0%)
+   - survived: 0 (0.0%)
+   - incompetent: 0 (0.0%)
+   - timeout: 0 (0.0%)

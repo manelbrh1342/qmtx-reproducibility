@@ -1,0 +1,102 @@
+.                                                                        [100%]
+=========================== qtest mutation summary ============================
+
+results/rerun_2026-11/partA_structural/pkg/as_tests/test_vqc_structural_loose.py::test_vqc_structural_loose
+  Test kind                    : structural
+      - reads circuit.count_ops (line 4)
+      - reads circuit.depth (line 5)
+    Only exact duplicates were filtered (the semantic filter assumes a behavioural test).
+  Mutant Accounting:
+    Total Generated            : 435
+    Filtered Out (Pre-Oracle)  : 3
+      - duplicate            : 3
+    Executed Mutants           : 432
+    Verdicts Copied (twins)    : 0
+
+  Results:
+    Killed Mutants             : 413
+    Survived Mutants           : 19
+
+  Mutation Scores:
+    Raw Mutation Score         : 94.9% (413 / 435)
+    Effective Mutation Score   : 95.6% (413 / 432)
+
+  Survived Mutants (from Executed Set):
+    By reason: weak_assertion_phase_blind: 12, weak_assertion_fully_blind: 7
+    - param_negation at gate 0
+      Reason: weak_assertion_phase_blind
+      Explanation: This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).
+      Suggestion: Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes.
+    - param_negation at gate 1
+      Reason: weak_assertion_phase_blind
+      Explanation: This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).
+      Suggestion: Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes.
+    - param_negation at gate 2
+      Reason: weak_assertion_phase_blind
+      Explanation: This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).
+      Suggestion: Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes.
+    - param_negation at gate 3
+      Reason: weak_assertion_phase_blind
+      Explanation: This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).
+      Suggestion: Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes.
+    - param_negation at gate 4
+      Reason: weak_assertion_phase_blind
+      Explanation: This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).
+      Suggestion: Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes.
+    - param_negation at gate 5
+      Reason: weak_assertion_phase_blind
+      Explanation: This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).
+      Suggestion: Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes.
+    - param_negation at gate 6
+      Reason: weak_assertion_phase_blind
+      Explanation: This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).
+      Suggestion: Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes.
+    - param_negation at gate 7
+      Reason: weak_assertion_phase_blind
+      Explanation: This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).
+      Suggestion: Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes.
+    - qubit_swap at gate 8
+      Reason: weak_assertion_fully_blind
+      Explanation: This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).
+      Suggestion: Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance.
+    - qubit_swap at gate 9
+      Reason: weak_assertion_fully_blind
+      Explanation: This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).
+      Suggestion: Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance.
+    - qubit_swap at gate 10
+      Reason: weak_assertion_fully_blind
+      Explanation: This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).
+      Suggestion: Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance.
+    - param_perturbation at gate 0
+      Reason: weak_assertion_fully_blind
+      Explanation: This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).
+      Suggestion: Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance.
+    - param_perturbation at gate 1
+      Reason: weak_assertion_fully_blind
+      Explanation: This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).
+      Suggestion: Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance.
+    - param_perturbation at gate 2
+      Reason: weak_assertion_fully_blind
+      Explanation: This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).
+      Suggestion: Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance.
+    - param_perturbation at gate 3
+      Reason: weak_assertion_fully_blind
+      Explanation: This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).
+      Suggestion: Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance.
+    - param_perturbation at gate 4
+      Reason: weak_assertion_phase_blind
+      Explanation: This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).
+      Suggestion: Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes.
+    - param_perturbation at gate 5
+      Reason: weak_assertion_phase_blind
+      Explanation: This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).
+      Suggestion: Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes.
+    - param_perturbation at gate 6
+      Reason: weak_assertion_phase_blind
+      Explanation: This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).
+      Suggestion: Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes.
+    - param_perturbation at gate 7
+      Reason: weak_assertion_phase_blind
+      Explanation: This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).
+      Suggestion: Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes.
+1 passed in 0.28s

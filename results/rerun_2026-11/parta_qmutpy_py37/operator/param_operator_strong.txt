@@ -1,0 +1,895 @@
+[*] Start mutation process:
+   - targets: bench.circuits_src.param
+   - tests: bench.qmutpy_tests.test_param_operator_strong
+[*] 1 tests passed:
+   - bench.qmutpy_tests.test_param_operator_strong [0.00100 s]
+[*] Start mutants generation and execution:
+   - [#   1] QGD bench.circuits_src.param: 
+--------------------------------------------------------------------------------
+  2: 
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(1)
+- 6:     qc.h(0)
++ 6:     pass
+  7:     qc.rz(1.5707963267948966, 0)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.01099 s] killed by test_param_operator_strong (bench.qmutpy_tests.test_param_operator_strong.T)
+   - [#   2] QGD bench.circuits_src.param: 
+--------------------------------------------------------------------------------
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(1)
+  6:     qc.h(0)
+- 7:     qc.rz(1.5707963267948966, 0)
++ 7:     pass
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_param_operator_strong (bench.qmutpy_tests.test_param_operator_strong.T)
+   - [#   3] QGI bench.circuits_src.param: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(1)
+- 6:     qc.h(0)
+- 7:     qc.rz(1.5707963267948966, 0)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(1)
++  6:     __qmutpy_qgi_func__(qc, 0)
++  7:     qc.rz(1.5707963267948966, 0)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, qubit):
++ 10:     circ.h(qubit)
++ 11:     circ.y(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_param_operator_strong (bench.qmutpy_tests.test_param_operator_strong.T)
+   - [#   4] QGI bench.circuits_src.param: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(1)
+- 6:     qc.h(0)
+- 7:     qc.rz(1.5707963267948966, 0)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(1)
++  6:     __qmutpy_qgi_func__(qc, 0)
++  7:     qc.rz(1.5707963267948966, 0)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, qubit):
++ 10:     circ.h(qubit)
++ 11:     circ.h(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_param_operator_strong (bench.qmutpy_tests.test_param_operator_strong.T)
+   - [#   5] QGI bench.circuits_src.param: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(1)
+- 6:     qc.h(0)
+- 7:     qc.rz(1.5707963267948966, 0)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(1)
++  6:     __qmutpy_qgi_func__(qc, 0)
++  7:     qc.rz(1.5707963267948966, 0)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, qubit):
++ 10:     circ.h(qubit)
++ 11:     circ.i(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#   6] QGI bench.circuits_src.param: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(1)
+- 6:     qc.h(0)
+- 7:     qc.rz(1.5707963267948966, 0)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(1)
++  6:     __qmutpy_qgi_func__(qc, 0)
++  7:     qc.rz(1.5707963267948966, 0)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, qubit):
++ 10:     circ.h(qubit)
++ 11:     circ.sx(qubit)
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_param_operator_strong (bench.qmutpy_tests.test_param_operator_strong.T)
+   - [#   7] QGI bench.circuits_src.param: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(1)
+- 6:     qc.h(0)
+- 7:     qc.rz(1.5707963267948966, 0)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(1)
++  6:     __qmutpy_qgi_func__(qc, 0)
++  7:     qc.rz(1.5707963267948966, 0)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, qubit):
++ 10:     circ.h(qubit)
++ 11:     circ.tdg(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_param_operator_strong (bench.qmutpy_tests.test_param_operator_strong.T)
+   - [#   8] QGI bench.circuits_src.param: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(1)
+- 6:     qc.h(0)
+- 7:     qc.rz(1.5707963267948966, 0)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(1)
++  6:     __qmutpy_qgi_func__(qc, 0)
++  7:     qc.rz(1.5707963267948966, 0)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, qubit):
++ 10:     circ.h(qubit)
++ 11:     circ.z(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_param_operator_strong (bench.qmutpy_tests.test_param_operator_strong.T)
+   - [#   9] QGI bench.circuits_src.param: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(1)
+- 6:     qc.h(0)
+- 7:     qc.rz(1.5707963267948966, 0)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(1)
++  6:     __qmutpy_qgi_func__(qc, 0)
++  7:     qc.rz(1.5707963267948966, 0)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, qubit):
++ 10:     circ.h(qubit)
++ 11:     circ.sdg(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_param_operator_strong (bench.qmutpy_tests.test_param_operator_strong.T)
+   - [#  10] QGI bench.circuits_src.param: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(1)
+- 6:     qc.h(0)
+- 7:     qc.rz(1.5707963267948966, 0)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(1)
++  6:     __qmutpy_qgi_func__(qc, 0)
++  7:     qc.rz(1.5707963267948966, 0)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, qubit):
++ 10:     circ.h(qubit)
++ 11:     circ.x(qubit)
++ 12: def __qmutpy_qgi_func__(circ, qubit):
++ 13:     circ.h(qubit)
++ 14:     circ.x(qubit)
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_param_operator_strong (bench.qmutpy_tests.test_param_operator_strong.T)
+   - [#  11] QGI bench.circuits_src.param: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(1)
+- 6:     qc.h(0)
+- 7:     qc.rz(1.5707963267948966, 0)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(1)
++  6:     __qmutpy_qgi_func__(qc, 0)
++  7:     qc.rz(1.5707963267948966, 0)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, qubit):
++ 10:     circ.h(qubit)
++ 11:     circ.s(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_param_operator_strong (bench.qmutpy_tests.test_param_operator_strong.T)
+   - [#  12] QGI bench.circuits_src.param: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(1)
+- 6:     qc.h(0)
+- 7:     qc.rz(1.5707963267948966, 0)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(1)
++  6:     __qmutpy_qgi_func__(qc, 0)
++  7:     qc.rz(1.5707963267948966, 0)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, qubit):
++ 10:     circ.h(qubit)
++ 11:     circ.t(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_param_operator_strong (bench.qmutpy_tests.test_param_operator_strong.T)
+   - [#  13] QGI bench.circuits_src.param: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(1)
+- 6:     qc.h(0)
+- 7:     qc.rz(1.5707963267948966, 0)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(1)
++  6:     __qmutpy_qgi_func__(qc, 0)
++  7:     qc.rz(1.5707963267948966, 0)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, qubit):
++ 10:     circ.h(qubit)
++ 11:     circ.id(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  14] QGI bench.circuits_src.param: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(1)
+- 6:     qc.h(0)
+- 7:     qc.rz(1.5707963267948966, 0)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(1)
++  6:     qc.h(0)
++  7:     __qmutpy_qgi_func__(qc, 1.5707963267948966, 0)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 10:     circ.rz(arg1, arg2)
++ 11:     circ.ch(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00290 s] killed by test_param_operator_strong (bench.qmutpy_tests.test_param_operator_strong.T)
+   - [#  15] QGI bench.circuits_src.param: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(1)
+- 6:     qc.h(0)
+- 7:     qc.rz(1.5707963267948966, 0)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(1)
++  6:     qc.h(0)
++  7:     __qmutpy_qgi_func__(qc, 1.5707963267948966, 0)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 10:     circ.rz(arg1, arg2)
++ 11:     circ.p(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00091 s] killed by test_param_operator_strong (bench.qmutpy_tests.test_param_operator_strong.T)
+   - [#  16] QGI bench.circuits_src.param: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(1)
+- 6:     qc.h(0)
+- 7:     qc.rz(1.5707963267948966, 0)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(1)
++  6:     qc.h(0)
++  7:     __qmutpy_qgi_func__(qc, 1.5707963267948966, 0)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 10:     circ.rz(arg1, arg2)
++ 11:     circ.swap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00109 s] killed by test_param_operator_strong (bench.qmutpy_tests.test_param_operator_strong.T)
+   - [#  17] QGI bench.circuits_src.param: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(1)
+- 6:     qc.h(0)
+- 7:     qc.rz(1.5707963267948966, 0)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(1)
++  6:     qc.h(0)
++  7:     __qmutpy_qgi_func__(qc, 1.5707963267948966, 0)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 10:     circ.rz(arg1, arg2)
++ 11:     circ.csx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00090 s] killed by test_param_operator_strong (bench.qmutpy_tests.test_param_operator_strong.T)
+   - [#  18] QGI bench.circuits_src.param: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(1)
+- 6:     qc.h(0)
+- 7:     qc.rz(1.5707963267948966, 0)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(1)
++  6:     qc.h(0)
++  7:     __qmutpy_qgi_func__(qc, 1.5707963267948966, 0)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 10:     circ.rz(arg1, arg2)
++ 11:     circ.dcx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_param_operator_strong (bench.qmutpy_tests.test_param_operator_strong.T)
+   - [#  19] QGI bench.circuits_src.param: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(1)
+- 6:     qc.h(0)
+- 7:     qc.rz(1.5707963267948966, 0)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(1)
++  6:     qc.h(0)
++  7:     __qmutpy_qgi_func__(qc, 1.5707963267948966, 0)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 10:     circ.rz(arg1, arg2)
++ 11:     circ.iswap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_param_operator_strong (bench.qmutpy_tests.test_param_operator_strong.T)
+   - [#  20] QGI bench.circuits_src.param: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(1)
+- 6:     qc.h(0)
+- 7:     qc.rz(1.5707963267948966, 0)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(1)
++  6:     qc.h(0)
++  7:     __qmutpy_qgi_func__(qc, 1.5707963267948966, 0)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 10:     circ.rz(arg1, arg2)
++ 11:     circ.cx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_param_operator_strong (bench.qmutpy_tests.test_param_operator_strong.T)
+   - [#  21] QGI bench.circuits_src.param: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(1)
+- 6:     qc.h(0)
+- 7:     qc.rz(1.5707963267948966, 0)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(1)
++  6:     qc.h(0)
++  7:     __qmutpy_qgi_func__(qc, 1.5707963267948966, 0)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 10:     circ.rz(arg1, arg2)
++ 11:     circ.rx(arg1, arg2)
++ 12: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 13:     circ.rz(arg1, arg2)
++ 14:     circ.rx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00114 s] killed by test_param_operator_strong (bench.qmutpy_tests.test_param_operator_strong.T)
+   - [#  22] QGI bench.circuits_src.param: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(1)
+- 6:     qc.h(0)
+- 7:     qc.rz(1.5707963267948966, 0)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(1)
++  6:     qc.h(0)
++  7:     __qmutpy_qgi_func__(qc, 1.5707963267948966, 0)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 10:     circ.rz(arg1, arg2)
++ 11:     circ.rz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00100 s] killed by test_param_operator_strong (bench.qmutpy_tests.test_param_operator_strong.T)
+   - [#  23] QGI bench.circuits_src.param: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(1)
+- 6:     qc.h(0)
+- 7:     qc.rz(1.5707963267948966, 0)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(1)
++  6:     qc.h(0)
++  7:     __qmutpy_qgi_func__(qc, 1.5707963267948966, 0)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 10:     circ.rz(arg1, arg2)
++ 11:     circ.ry(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00091 s] killed by test_param_operator_strong (bench.qmutpy_tests.test_param_operator_strong.T)
+   - [#  24] QGI bench.circuits_src.param: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(1)
+- 6:     qc.h(0)
+- 7:     qc.rz(1.5707963267948966, 0)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(1)
++  6:     qc.h(0)
++  7:     __qmutpy_qgi_func__(qc, 1.5707963267948966, 0)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 10:     circ.rz(arg1, arg2)
++ 11:     circ.cz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00203 s] killed by test_param_operator_strong (bench.qmutpy_tests.test_param_operator_strong.T)
+   - [#  25] QGI bench.circuits_src.param: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(1)
+- 6:     qc.h(0)
+- 7:     qc.rz(1.5707963267948966, 0)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(1)
++  6:     qc.h(0)
++  7:     __qmutpy_qgi_func__(qc, 1.5707963267948966, 0)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 10:     circ.rz(arg1, arg2)
++ 11:     circ.ms(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] incompetent
+   - [#  26] QGI bench.circuits_src.param: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(1)
+- 6:     qc.h(0)
+- 7:     qc.rz(1.5707963267948966, 0)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(1)
++  6:     qc.h(0)
++  7:     __qmutpy_qgi_func__(qc, 1.5707963267948966, 0)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 10:     circ.rz(arg1, arg2)
++ 11:     circ.cy(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00103 s] killed by test_param_operator_strong (bench.qmutpy_tests.test_param_operator_strong.T)
+   - [#  27] QGR bench.circuits_src.param: 
+--------------------------------------------------------------------------------
+  2: 
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(1)
+- 6:     qc.h(0)
++ 6:     qc.y(0)
+  7:     qc.rz(1.5707963267948966, 0)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_param_operator_strong (bench.qmutpy_tests.test_param_operator_strong.T)
+   - [#  28] QGR bench.circuits_src.param: 
+--------------------------------------------------------------------------------
+  2: 
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(1)
+- 6:     qc.h(0)
++ 6:     qc.i(0)
+  7:     qc.rz(1.5707963267948966, 0)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_param_operator_strong (bench.qmutpy_tests.test_param_operator_strong.T)
+   - [#  29] QGR bench.circuits_src.param: 
+--------------------------------------------------------------------------------
+  2: 
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(1)
+- 6:     qc.h(0)
++ 6:     qc.sx(0)
+  7:     qc.rz(1.5707963267948966, 0)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_param_operator_strong (bench.qmutpy_tests.test_param_operator_strong.T)
+   - [#  30] QGR bench.circuits_src.param: 
+--------------------------------------------------------------------------------
+  2: 
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(1)
+- 6:     qc.h(0)
++ 6:     qc.tdg(0)
+  7:     qc.rz(1.5707963267948966, 0)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_param_operator_strong (bench.qmutpy_tests.test_param_operator_strong.T)
+   - [#  31] QGR bench.circuits_src.param: 
+--------------------------------------------------------------------------------
+  2: 
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(1)
+- 6:     qc.h(0)
++ 6:     qc.z(0)
+  7:     qc.rz(1.5707963267948966, 0)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_param_operator_strong (bench.qmutpy_tests.test_param_operator_strong.T)
+   - [#  32] QGR bench.circuits_src.param: 
+--------------------------------------------------------------------------------
+  2: 
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(1)
+- 6:     qc.h(0)
++ 6:     qc.sdg(0)
+  7:     qc.rz(1.5707963267948966, 0)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_param_operator_strong (bench.qmutpy_tests.test_param_operator_strong.T)
+   - [#  33] QGR bench.circuits_src.param: 
+--------------------------------------------------------------------------------
+  2: 
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(1)
+- 6:     qc.h(0)
++ 6:     qc.x(0)
+  7:     qc.rz(1.5707963267948966, 0)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_param_operator_strong (bench.qmutpy_tests.test_param_operator_strong.T)
+   - [#  34] QGR bench.circuits_src.param: 
+--------------------------------------------------------------------------------
+  2: 
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(1)
+- 6:     qc.h(0)
++ 6:     qc.s(0)
+  7:     qc.rz(1.5707963267948966, 0)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_param_operator_strong (bench.qmutpy_tests.test_param_operator_strong.T)
+   - [#  35] QGR bench.circuits_src.param: 
+--------------------------------------------------------------------------------
+  2: 
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(1)
+- 6:     qc.h(0)
++ 6:     qc.t(0)
+  7:     qc.rz(1.5707963267948966, 0)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_param_operator_strong (bench.qmutpy_tests.test_param_operator_strong.T)
+   - [#  36] QGR bench.circuits_src.param: 
+--------------------------------------------------------------------------------
+  2: 
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(1)
+- 6:     qc.h(0)
++ 6:     qc.id(0)
+  7:     qc.rz(1.5707963267948966, 0)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00123 s] killed by test_param_operator_strong (bench.qmutpy_tests.test_param_operator_strong.T)
+   - [#  37] QGR bench.circuits_src.param: 
+--------------------------------------------------------------------------------
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(1)
+  6:     qc.h(0)
+- 7:     qc.rz(1.5707963267948966, 0)
++ 7:     qc.ch(1.5707963267948966, 0)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00088 s] killed by test_param_operator_strong (bench.qmutpy_tests.test_param_operator_strong.T)
+   - [#  38] QGR bench.circuits_src.param: 
+--------------------------------------------------------------------------------
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(1)
+  6:     qc.h(0)
+- 7:     qc.rz(1.5707963267948966, 0)
++ 7:     qc.p(1.5707963267948966, 0)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00205 s] survived
+   - [#  39] QGR bench.circuits_src.param: 
+--------------------------------------------------------------------------------
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(1)
+  6:     qc.h(0)
+- 7:     qc.rz(1.5707963267948966, 0)
++ 7:     qc.swap(1.5707963267948966, 0)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00209 s] killed by test_param_operator_strong (bench.qmutpy_tests.test_param_operator_strong.T)
+   - [#  40] QGR bench.circuits_src.param: 
+--------------------------------------------------------------------------------
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(1)
+  6:     qc.h(0)
+- 7:     qc.rz(1.5707963267948966, 0)
++ 7:     qc.csx(1.5707963267948966, 0)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00202 s] killed by test_param_operator_strong (bench.qmutpy_tests.test_param_operator_strong.T)
+   - [#  41] QGR bench.circuits_src.param: 
+--------------------------------------------------------------------------------
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(1)
+  6:     qc.h(0)
+- 7:     qc.rz(1.5707963267948966, 0)
++ 7:     qc.dcx(1.5707963267948966, 0)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00100 s] killed by test_param_operator_strong (bench.qmutpy_tests.test_param_operator_strong.T)
+   - [#  42] QGR bench.circuits_src.param: 
+--------------------------------------------------------------------------------
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(1)
+  6:     qc.h(0)
+- 7:     qc.rz(1.5707963267948966, 0)
++ 7:     qc.iswap(1.5707963267948966, 0)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00178 s] killed by test_param_operator_strong (bench.qmutpy_tests.test_param_operator_strong.T)
+   - [#  43] QGR bench.circuits_src.param: 
+--------------------------------------------------------------------------------
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(1)
+  6:     qc.h(0)
+- 7:     qc.rz(1.5707963267948966, 0)
++ 7:     qc.cx(1.5707963267948966, 0)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00101 s] killed by test_param_operator_strong (bench.qmutpy_tests.test_param_operator_strong.T)
+   - [#  44] QGR bench.circuits_src.param: 
+--------------------------------------------------------------------------------
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(1)
+  6:     qc.h(0)
+- 7:     qc.rz(1.5707963267948966, 0)
++ 7:     qc.rx(1.5707963267948966, 0)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00146 s] killed by test_param_operator_strong (bench.qmutpy_tests.test_param_operator_strong.T)
+   - [#  45] QGR bench.circuits_src.param: 
+--------------------------------------------------------------------------------
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(1)
+  6:     qc.h(0)
+- 7:     qc.rz(1.5707963267948966, 0)
++ 7:     qc.ry(1.5707963267948966, 0)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_param_operator_strong (bench.qmutpy_tests.test_param_operator_strong.T)
+   - [#  46] QGR bench.circuits_src.param: 
+--------------------------------------------------------------------------------
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(1)
+  6:     qc.h(0)
+- 7:     qc.rz(1.5707963267948966, 0)
++ 7:     qc.cz(1.5707963267948966, 0)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00096 s] killed by test_param_operator_strong (bench.qmutpy_tests.test_param_operator_strong.T)
+   - [#  47] QGR bench.circuits_src.param: 
+--------------------------------------------------------------------------------
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(1)
+  6:     qc.h(0)
+- 7:     qc.rz(1.5707963267948966, 0)
++ 7:     qc.ms(1.5707963267948966, 0)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] incompetent
+   - [#  48] QGR bench.circuits_src.param: 
+--------------------------------------------------------------------------------
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(1)
+  6:     qc.h(0)
+- 7:     qc.rz(1.5707963267948966, 0)
++ 7:     qc.cy(1.5707963267948966, 0)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00094 s] killed by test_param_operator_strong (bench.qmutpy_tests.test_param_operator_strong.T)
+   - [#  49] QMI bench.circuits_src.param: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(1)
+- 6:     qc.h(0)
+- 7:     qc.rz(1.5707963267948966, 0)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(1)
++  6:     __qmutpy_qmi_func__(qc, 0)
++  7:     qc.rz(1.5707963267948966, 0)
++  8:     return qc
++  9: def __qmutpy_qmi_func__(circ, qubit):
++ 10:     circ.x(qubit)
++ 11:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 12:     circ.add_register(measur_cr)
++ 13:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00179 s] killed by test_param_operator_strong (bench.qmutpy_tests.test_param_operator_strong.T)
+   - [#  50] QMI bench.circuits_src.param: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(1)
+- 6:     qc.h(0)
+- 7:     qc.rz(1.5707963267948966, 0)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(1)
++  6:     qc.h(0)
++  7:     __qmutpy_qmi_func__(qc, 1.5707963267948966)
++  8:     return qc
++  9: def __qmutpy_qmi_func__(circ, qubit):
++ 10:     circ.x(qubit)
++ 11:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 12:     circ.add_register(measur_cr)
++ 13:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_param_operator_strong (bench.qmutpy_tests.test_param_operator_strong.T)
+[*] Mutation score [0.47158 s]: 93.8%
+   - all: 50
+   - killed: 45 (90.0%)
+   - survived: 3 (6.0%)
+   - incompetent: 2 (4.0%)
+   - timeout: 0 (0.0%)

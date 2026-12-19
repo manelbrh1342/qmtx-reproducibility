@@ -1,0 +1,22 @@
+.                                                                        [100%]
+=========================== qtest mutation summary ============================
+
+bench/qtest_tests/test_qft_strong.py::test_qft_strong
+  Test kind                    : behavioural
+  Mutant Accounting:
+    Total Generated            : 286
+    Filtered Out (Pre-Oracle)  : 124
+      - duplicate            : 3
+      - equivalent_circuit   : 4
+      - input_masked         : 117
+    Executed Mutants           : 162
+    Verdicts Copied (twins)    : 37
+
+  Results:
+    Killed Mutants             : 162
+    Survived Mutants           : 0
+
+  Mutation Scores:
+    Raw Mutation Score         : 56.6% (162 / 286)
+    Effective Mutation Score   : 100.0% (162 / 162)
+1 passed in 0.32s

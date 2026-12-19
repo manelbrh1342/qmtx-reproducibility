@@ -1,0 +1,21 @@
+.                                                                        [100%]
+=========================== qtest mutation summary ============================
+
+bench/qtest_tests/test_dj_strong.py::test_dj_strong
+  Test kind                    : behavioural
+  Mutant Accounting:
+    Total Generated            : 215
+    Filtered Out (Pre-Oracle)  : 53
+      - duplicate            : 7
+      - input_masked         : 46
+    Executed Mutants           : 162
+    Verdicts Copied (twins)    : 50
+
+  Results:
+    Killed Mutants             : 162
+    Survived Mutants           : 0
+
+  Mutation Scores:
+    Raw Mutation Score         : 75.3% (162 / 215)
+    Effective Mutation Score   : 100.0% (162 / 162)
+1 passed in 0.22s

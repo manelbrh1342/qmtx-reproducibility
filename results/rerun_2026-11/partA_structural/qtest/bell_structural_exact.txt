@@ -1,0 +1,24 @@
+.                                                                        [100%]
+=========================== qtest mutation summary ============================
+
+results/rerun_2026-11/partA_structural/pkg/as_tests/test_bell_structural_exact.py::test_bell_structural_exact
+  Test kind                    : structural
+      - iterates over the circuit in a comprehension (line 8)
+      - reads circuit.data (line 8)
+      - reads circuit.find_bit (line 7)
+    Only exact duplicates were filtered (the semantic filter assumes a behavioural test).
+  Mutant Accounting:
+    Total Generated            : 70
+    Filtered Out (Pre-Oracle)  : 2
+      - duplicate            : 2
+    Executed Mutants           : 68
+    Verdicts Copied (twins)    : 0
+
+  Results:
+    Killed Mutants             : 68
+    Survived Mutants           : 0
+
+  Mutation Scores:
+    Raw Mutation Score         : 97.1% (68 / 70)
+    Effective Mutation Score   : 100.0% (68 / 68)
+1 passed in 0.06s

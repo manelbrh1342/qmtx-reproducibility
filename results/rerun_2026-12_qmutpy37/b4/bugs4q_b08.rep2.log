@@ -1,0 +1,827 @@
+[*] Start mutation process:
+   - targets: b4o_tool_src.bugs4q_b08
+   - tests: b4o_qmutpy_tests.test_bugs4q_b08
+[*] 1 tests passed:
+   - b4o_qmutpy_tests.test_bugs4q_b08 [0.00000 s]
+[*] Start mutants generation and execution:
+   - [#   1] QGD b4o_tool_src.bugs4q_b08: 
+--------------------------------------------------------------------------------
+  2: 
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+- 6:     qc.crz(1.5707963267948966, 0, 1)
++ 6:     pass
+  7:     qc.crz(0.7853981633974483, 0, 2)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b08.T)
+   - [#   2] QGD b4o_tool_src.bugs4q_b08: 
+--------------------------------------------------------------------------------
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+  6:     qc.crz(1.5707963267948966, 0, 1)
+- 7:     qc.crz(0.7853981633974483, 0, 2)
++ 7:     pass
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b08.T)
+   - [#   3] QGI b4o_tool_src.bugs4q_b08: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.crz(1.5707963267948966, 0, 1)
+- 7:     qc.crz(0.7853981633974483, 0, 2)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     __qmutpy_qgi_func__(qc, 1.5707963267948966, 0, 1)
++  7:     qc.crz(0.7853981633974483, 0, 2)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 10:     circ.crz(arg1, arg2, arg3)
++ 11:     circ.ccx(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00308 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b08.T)
+   - [#   4] QGI b4o_tool_src.bugs4q_b08: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.crz(1.5707963267948966, 0, 1)
+- 7:     qc.crz(0.7853981633974483, 0, 2)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     __qmutpy_qgi_func__(qc, 1.5707963267948966, 0, 1)
++  7:     qc.crz(0.7853981633974483, 0, 2)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 10:     circ.crz(arg1, arg2, arg3)
++ 11:     circ.cry(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00101 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b08.T)
+   - [#   5] QGI b4o_tool_src.bugs4q_b08: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.crz(1.5707963267948966, 0, 1)
+- 7:     qc.crz(0.7853981633974483, 0, 2)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     __qmutpy_qgi_func__(qc, 1.5707963267948966, 0, 1)
++  7:     qc.crz(0.7853981633974483, 0, 2)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 10:     circ.crz(arg1, arg2, arg3)
++ 11:     circ.ryy(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00092 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b08.T)
+   - [#   6] QGI b4o_tool_src.bugs4q_b08: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.crz(1.5707963267948966, 0, 1)
+- 7:     qc.crz(0.7853981633974483, 0, 2)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     __qmutpy_qgi_func__(qc, 1.5707963267948966, 0, 1)
++  7:     qc.crz(0.7853981633974483, 0, 2)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 10:     circ.crz(arg1, arg2, arg3)
++ 11:     circ.r(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00100 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b08.T)
+   - [#   7] QGI b4o_tool_src.bugs4q_b08: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.crz(1.5707963267948966, 0, 1)
+- 7:     qc.crz(0.7853981633974483, 0, 2)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     __qmutpy_qgi_func__(qc, 1.5707963267948966, 0, 1)
++  7:     qc.crz(0.7853981633974483, 0, 2)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 10:     circ.crz(arg1, arg2, arg3)
++ 11:     circ.rzx(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b08.T)
+   - [#   8] QGI b4o_tool_src.bugs4q_b08: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.crz(1.5707963267948966, 0, 1)
+- 7:     qc.crz(0.7853981633974483, 0, 2)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     __qmutpy_qgi_func__(qc, 1.5707963267948966, 0, 1)
++  7:     qc.crz(0.7853981633974483, 0, 2)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 10:     circ.crz(arg1, arg2, arg3)
++ 11:     circ.crz(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.01585 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b08.T)
+   - [#   9] QGI b4o_tool_src.bugs4q_b08: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.crz(1.5707963267948966, 0, 1)
+- 7:     qc.crz(0.7853981633974483, 0, 2)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     __qmutpy_qgi_func__(qc, 1.5707963267948966, 0, 1)
++  7:     qc.crz(0.7853981633974483, 0, 2)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 10:     circ.crz(arg1, arg2, arg3)
++ 11:     circ.rzz(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b08.T)
+   - [#  10] QGI b4o_tool_src.bugs4q_b08: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.crz(1.5707963267948966, 0, 1)
+- 7:     qc.crz(0.7853981633974483, 0, 2)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     __qmutpy_qgi_func__(qc, 1.5707963267948966, 0, 1)
++  7:     qc.crz(0.7853981633974483, 0, 2)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 10:     circ.crz(arg1, arg2, arg3)
++ 11:     circ.cswap(arg1, arg2, arg3)
++ 12: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 13:     circ.crz(arg1, arg2, arg3)
++ 14:     circ.cswap(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b08.T)
+   - [#  11] QGI b4o_tool_src.bugs4q_b08: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.crz(1.5707963267948966, 0, 1)
+- 7:     qc.crz(0.7853981633974483, 0, 2)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     __qmutpy_qgi_func__(qc, 1.5707963267948966, 0, 1)
++  7:     qc.crz(0.7853981633974483, 0, 2)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 10:     circ.crz(arg1, arg2, arg3)
++ 11:     circ.crx(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b08.T)
+   - [#  12] QGI b4o_tool_src.bugs4q_b08: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.crz(1.5707963267948966, 0, 1)
+- 7:     qc.crz(0.7853981633974483, 0, 2)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     __qmutpy_qgi_func__(qc, 1.5707963267948966, 0, 1)
++  7:     qc.crz(0.7853981633974483, 0, 2)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 10:     circ.crz(arg1, arg2, arg3)
++ 11:     circ.rxx(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b08.T)
+   - [#  13] QGI b4o_tool_src.bugs4q_b08: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.crz(1.5707963267948966, 0, 1)
+- 7:     qc.crz(0.7853981633974483, 0, 2)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     __qmutpy_qgi_func__(qc, 1.5707963267948966, 0, 1)
++  7:     qc.crz(0.7853981633974483, 0, 2)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 10:     circ.crz(arg1, arg2, arg3)
++ 11:     circ.cp(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b08.T)
+   - [#  14] QGI b4o_tool_src.bugs4q_b08: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.crz(1.5707963267948966, 0, 1)
+- 7:     qc.crz(0.7853981633974483, 0, 2)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     qc.crz(1.5707963267948966, 0, 1)
++  7:     __qmutpy_qgi_func__(qc, 0.7853981633974483, 0, 2)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 10:     circ.crz(arg1, arg2, arg3)
++ 11:     circ.ccx(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b08.T)
+   - [#  15] QGI b4o_tool_src.bugs4q_b08: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.crz(1.5707963267948966, 0, 1)
+- 7:     qc.crz(0.7853981633974483, 0, 2)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     qc.crz(1.5707963267948966, 0, 1)
++  7:     __qmutpy_qgi_func__(qc, 0.7853981633974483, 0, 2)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 10:     circ.crz(arg1, arg2, arg3)
++ 11:     circ.cry(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b08.T)
+   - [#  16] QGI b4o_tool_src.bugs4q_b08: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.crz(1.5707963267948966, 0, 1)
+- 7:     qc.crz(0.7853981633974483, 0, 2)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     qc.crz(1.5707963267948966, 0, 1)
++  7:     __qmutpy_qgi_func__(qc, 0.7853981633974483, 0, 2)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 10:     circ.crz(arg1, arg2, arg3)
++ 11:     circ.ryy(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.01214 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b08.T)
+   - [#  17] QGI b4o_tool_src.bugs4q_b08: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.crz(1.5707963267948966, 0, 1)
+- 7:     qc.crz(0.7853981633974483, 0, 2)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     qc.crz(1.5707963267948966, 0, 1)
++  7:     __qmutpy_qgi_func__(qc, 0.7853981633974483, 0, 2)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 10:     circ.crz(arg1, arg2, arg3)
++ 11:     circ.r(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b08.T)
+   - [#  18] QGI b4o_tool_src.bugs4q_b08: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.crz(1.5707963267948966, 0, 1)
+- 7:     qc.crz(0.7853981633974483, 0, 2)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     qc.crz(1.5707963267948966, 0, 1)
++  7:     __qmutpy_qgi_func__(qc, 0.7853981633974483, 0, 2)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 10:     circ.crz(arg1, arg2, arg3)
++ 11:     circ.rzx(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b08.T)
+   - [#  19] QGI b4o_tool_src.bugs4q_b08: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.crz(1.5707963267948966, 0, 1)
+- 7:     qc.crz(0.7853981633974483, 0, 2)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     qc.crz(1.5707963267948966, 0, 1)
++  7:     __qmutpy_qgi_func__(qc, 0.7853981633974483, 0, 2)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 10:     circ.crz(arg1, arg2, arg3)
++ 11:     circ.crz(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b08.T)
+   - [#  20] QGI b4o_tool_src.bugs4q_b08: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.crz(1.5707963267948966, 0, 1)
+- 7:     qc.crz(0.7853981633974483, 0, 2)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     qc.crz(1.5707963267948966, 0, 1)
++  7:     __qmutpy_qgi_func__(qc, 0.7853981633974483, 0, 2)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 10:     circ.crz(arg1, arg2, arg3)
++ 11:     circ.rzz(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.01603 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b08.T)
+   - [#  21] QGI b4o_tool_src.bugs4q_b08: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.crz(1.5707963267948966, 0, 1)
+- 7:     qc.crz(0.7853981633974483, 0, 2)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     qc.crz(1.5707963267948966, 0, 1)
++  7:     __qmutpy_qgi_func__(qc, 0.7853981633974483, 0, 2)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 10:     circ.crz(arg1, arg2, arg3)
++ 11:     circ.cswap(arg1, arg2, arg3)
++ 12: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 13:     circ.crz(arg1, arg2, arg3)
++ 14:     circ.cswap(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b08.T)
+   - [#  22] QGI b4o_tool_src.bugs4q_b08: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.crz(1.5707963267948966, 0, 1)
+- 7:     qc.crz(0.7853981633974483, 0, 2)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     qc.crz(1.5707963267948966, 0, 1)
++  7:     __qmutpy_qgi_func__(qc, 0.7853981633974483, 0, 2)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 10:     circ.crz(arg1, arg2, arg3)
++ 11:     circ.crx(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b08.T)
+   - [#  23] QGI b4o_tool_src.bugs4q_b08: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.crz(1.5707963267948966, 0, 1)
+- 7:     qc.crz(0.7853981633974483, 0, 2)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     qc.crz(1.5707963267948966, 0, 1)
++  7:     __qmutpy_qgi_func__(qc, 0.7853981633974483, 0, 2)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 10:     circ.crz(arg1, arg2, arg3)
++ 11:     circ.rxx(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b08.T)
+   - [#  24] QGI b4o_tool_src.bugs4q_b08: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.crz(1.5707963267948966, 0, 1)
+- 7:     qc.crz(0.7853981633974483, 0, 2)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     qc.crz(1.5707963267948966, 0, 1)
++  7:     __qmutpy_qgi_func__(qc, 0.7853981633974483, 0, 2)
++  8:     return qc
++  9: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 10:     circ.crz(arg1, arg2, arg3)
++ 11:     circ.cp(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b08.T)
+   - [#  25] QGR b4o_tool_src.bugs4q_b08: 
+--------------------------------------------------------------------------------
+  2: 
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+- 6:     qc.crz(1.5707963267948966, 0, 1)
++ 6:     qc.ccx(1.5707963267948966, 0, 1)
+  7:     qc.crz(0.7853981633974483, 0, 2)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b08.T)
+   - [#  26] QGR b4o_tool_src.bugs4q_b08: 
+--------------------------------------------------------------------------------
+  2: 
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+- 6:     qc.crz(1.5707963267948966, 0, 1)
++ 6:     qc.cry(1.5707963267948966, 0, 1)
+  7:     qc.crz(0.7853981633974483, 0, 2)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b08.T)
+   - [#  27] QGR b4o_tool_src.bugs4q_b08: 
+--------------------------------------------------------------------------------
+  2: 
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+- 6:     qc.crz(1.5707963267948966, 0, 1)
++ 6:     qc.ryy(1.5707963267948966, 0, 1)
+  7:     qc.crz(0.7853981633974483, 0, 2)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b08.T)
+   - [#  28] QGR b4o_tool_src.bugs4q_b08: 
+--------------------------------------------------------------------------------
+  2: 
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+- 6:     qc.crz(1.5707963267948966, 0, 1)
++ 6:     qc.r(1.5707963267948966, 0, 1)
+  7:     qc.crz(0.7853981633974483, 0, 2)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00893 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b08.T)
+   - [#  29] QGR b4o_tool_src.bugs4q_b08: 
+--------------------------------------------------------------------------------
+  2: 
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+- 6:     qc.crz(1.5707963267948966, 0, 1)
++ 6:     qc.rzx(1.5707963267948966, 0, 1)
+  7:     qc.crz(0.7853981633974483, 0, 2)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b08.T)
+   - [#  30] QGR b4o_tool_src.bugs4q_b08: 
+--------------------------------------------------------------------------------
+  2: 
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+- 6:     qc.crz(1.5707963267948966, 0, 1)
++ 6:     qc.rzz(1.5707963267948966, 0, 1)
+  7:     qc.crz(0.7853981633974483, 0, 2)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00687 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b08.T)
+   - [#  31] QGR b4o_tool_src.bugs4q_b08: 
+--------------------------------------------------------------------------------
+  2: 
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+- 6:     qc.crz(1.5707963267948966, 0, 1)
++ 6:     qc.cswap(1.5707963267948966, 0, 1)
+  7:     qc.crz(0.7853981633974483, 0, 2)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b08.T)
+   - [#  32] QGR b4o_tool_src.bugs4q_b08: 
+--------------------------------------------------------------------------------
+  2: 
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+- 6:     qc.crz(1.5707963267948966, 0, 1)
++ 6:     qc.crx(1.5707963267948966, 0, 1)
+  7:     qc.crz(0.7853981633974483, 0, 2)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00623 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b08.T)
+   - [#  33] QGR b4o_tool_src.bugs4q_b08: 
+--------------------------------------------------------------------------------
+  2: 
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+- 6:     qc.crz(1.5707963267948966, 0, 1)
++ 6:     qc.rxx(1.5707963267948966, 0, 1)
+  7:     qc.crz(0.7853981633974483, 0, 2)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00177 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b08.T)
+   - [#  34] QGR b4o_tool_src.bugs4q_b08: 
+--------------------------------------------------------------------------------
+  2: 
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+- 6:     qc.crz(1.5707963267948966, 0, 1)
++ 6:     qc.cp(1.5707963267948966, 0, 1)
+  7:     qc.crz(0.7853981633974483, 0, 2)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b08.T)
+   - [#  35] QGR b4o_tool_src.bugs4q_b08: 
+--------------------------------------------------------------------------------
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+  6:     qc.crz(1.5707963267948966, 0, 1)
+- 7:     qc.crz(0.7853981633974483, 0, 2)
++ 7:     qc.ccx(0.7853981633974483, 0, 2)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b08.T)
+   - [#  36] QGR b4o_tool_src.bugs4q_b08: 
+--------------------------------------------------------------------------------
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+  6:     qc.crz(1.5707963267948966, 0, 1)
+- 7:     qc.crz(0.7853981633974483, 0, 2)
++ 7:     qc.cry(0.7853981633974483, 0, 2)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b08.T)
+   - [#  37] QGR b4o_tool_src.bugs4q_b08: 
+--------------------------------------------------------------------------------
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+  6:     qc.crz(1.5707963267948966, 0, 1)
+- 7:     qc.crz(0.7853981633974483, 0, 2)
++ 7:     qc.ryy(0.7853981633974483, 0, 2)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b08.T)
+   - [#  38] QGR b4o_tool_src.bugs4q_b08: 
+--------------------------------------------------------------------------------
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+  6:     qc.crz(1.5707963267948966, 0, 1)
+- 7:     qc.crz(0.7853981633974483, 0, 2)
++ 7:     qc.r(0.7853981633974483, 0, 2)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b08.T)
+   - [#  39] QGR b4o_tool_src.bugs4q_b08: 
+--------------------------------------------------------------------------------
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+  6:     qc.crz(1.5707963267948966, 0, 1)
+- 7:     qc.crz(0.7853981633974483, 0, 2)
++ 7:     qc.rzx(0.7853981633974483, 0, 2)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b08.T)
+   - [#  40] QGR b4o_tool_src.bugs4q_b08: 
+--------------------------------------------------------------------------------
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+  6:     qc.crz(1.5707963267948966, 0, 1)
+- 7:     qc.crz(0.7853981633974483, 0, 2)
++ 7:     qc.rzz(0.7853981633974483, 0, 2)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b08.T)
+   - [#  41] QGR b4o_tool_src.bugs4q_b08: 
+--------------------------------------------------------------------------------
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+  6:     qc.crz(1.5707963267948966, 0, 1)
+- 7:     qc.crz(0.7853981633974483, 0, 2)
++ 7:     qc.cswap(0.7853981633974483, 0, 2)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b08.T)
+   - [#  42] QGR b4o_tool_src.bugs4q_b08: 
+--------------------------------------------------------------------------------
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+  6:     qc.crz(1.5707963267948966, 0, 1)
+- 7:     qc.crz(0.7853981633974483, 0, 2)
++ 7:     qc.crx(0.7853981633974483, 0, 2)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b08.T)
+   - [#  43] QGR b4o_tool_src.bugs4q_b08: 
+--------------------------------------------------------------------------------
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+  6:     qc.crz(1.5707963267948966, 0, 1)
+- 7:     qc.crz(0.7853981633974483, 0, 2)
++ 7:     qc.rxx(0.7853981633974483, 0, 2)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b08.T)
+   - [#  44] QGR b4o_tool_src.bugs4q_b08: 
+--------------------------------------------------------------------------------
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+  6:     qc.crz(1.5707963267948966, 0, 1)
+- 7:     qc.crz(0.7853981633974483, 0, 2)
++ 7:     qc.cp(0.7853981633974483, 0, 2)
+  8:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b08.T)
+   - [#  45] QMI b4o_tool_src.bugs4q_b08: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.crz(1.5707963267948966, 0, 1)
+- 7:     qc.crz(0.7853981633974483, 0, 2)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     __qmutpy_qmi_func__(qc, 1.5707963267948966)
++  7:     qc.crz(0.7853981633974483, 0, 2)
++  8:     return qc
++  9: def __qmutpy_qmi_func__(circ, qubit):
++ 10:     circ.x(qubit)
++ 11:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 12:     circ.add_register(measur_cr)
++ 13:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b08.T)
+   - [#  46] QMI b4o_tool_src.bugs4q_b08: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.crz(1.5707963267948966, 0, 1)
+- 7:     qc.crz(0.7853981633974483, 0, 2)
+- 8:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     qc.crz(1.5707963267948966, 0, 1)
++  7:     __qmutpy_qmi_func__(qc, 0.7853981633974483)
++  8:     return qc
++  9: def __qmutpy_qmi_func__(circ, qubit):
++ 10:     circ.x(qubit)
++ 11:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 12:     circ.add_register(measur_cr)
++ 13:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b08.T)
+[*] Mutation score [0.51972 s]: 100.0%
+   - all: 46
+   - killed: 46 (100.0%)
+   - survived: 0 (0.0%)
+   - incompetent: 0 (0.0%)
+   - timeout: 0 (0.0%)

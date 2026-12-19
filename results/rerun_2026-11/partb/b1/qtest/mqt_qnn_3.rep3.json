@@ -1,0 +1,22 @@
+{
+  "tests/benchmarks/test_mqt_qnn_3.py::test_mqt_qnn_3": {
+    "test_kind": "behavioural",
+    "test_kind_evidence": [],
+    "total_generated": 575,
+    "filtered_out": 79,
+    "excluded_breakdown": {
+      "global_phase": 6,
+      "input_masked": 65,
+      "duplicate": 8
+    },
+    "executed": 496,
+    "killed": 496,
+    "raw_score": 0.8626086956521739,
+    "effective_score": 1.0,
+    "survived": [],
+    "twins_copied": 174,
+    "tested": 496,
+    "stop_reason": null,
+    "eff_range": null
+  }
+}

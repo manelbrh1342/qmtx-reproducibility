@@ -1,0 +1,68 @@
+{
+ "places": 66,
+ "qtest": 1415,
+ "muskit": 1425,
+ "qmutpy": 966,
+ "oracles": {
+  "beh_strong": {
+   "muskit_only_places": 0,
+   "qmutpy_only_places": 0,
+   "muskit_only": [],
+   "qmutpy_only": [],
+   "killed": {
+    "qtest": 1072,
+    "muskit": 831,
+    "qmutpy": 624
+   }
+  },
+  "beh_weak": {
+   "muskit_only_places": 0,
+   "qmutpy_only_places": 0,
+   "muskit_only": [],
+   "qmutpy_only": [],
+   "killed": {
+    "qtest": 222,
+    "muskit": 175,
+    "qmutpy": 142
+   }
+  },
+  "op_strong": {
+   "muskit_only_places": 0,
+   "qmutpy_only_places": 0,
+   "muskit_only": [],
+   "qmutpy_only": [],
+   "killed": {
+    "qtest": 1415,
+    "muskit": 1233,
+    "qmutpy": 806
+   }
+  },
+  "op_weak": {
+   "muskit_only_places": 1,
+   "qmutpy_only_places": 1,
+   "muskit_only": [
+    [
+     "param",
+     2,
+     [
+      "sx on q[0]"
+     ]
+    ]
+   ],
+   "qmutpy_only": [
+    [
+     "param",
+     2,
+     [
+      "rx(1.571,) on q[0]"
+     ]
+    ]
+   ],
+   "killed": {
+    "qtest": 785,
+    "muskit": 653,
+    "qmutpy": 470
+   }
+  }
+ }
+}

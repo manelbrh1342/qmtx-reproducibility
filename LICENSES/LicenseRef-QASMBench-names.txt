@@ -1,0 +1,4 @@
+Names and sizes of circuits of the QASMBench benchmark suite, https://github.com/pnnl/QASMBench
+(BSD-style licence, Copyright (c) 2020, Battelle Memorial Institute). No QASMBench circuit file is
+in this package. Please cite: Li et al., "QASMBench: A Low-Level QASM Benchmark Suite for NISQ
+Evaluation and Simulation", ACM Transactions on Quantum Computing, 2022, doi:10.1145/3550488.

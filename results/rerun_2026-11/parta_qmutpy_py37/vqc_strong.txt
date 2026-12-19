@@ -1,0 +1,4833 @@
+[*] Start mutation process:
+   - targets: bench.circuits_src.vqc
+   - tests: bench.qmutpy_tests.test_vqc_strong
+[*] 1 tests passed:
+   - bench.qmutpy_tests.test_vqc_strong [0.00500 s]
+[*] Start mutants generation and execution:
+   - [#   1] QGD bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.ry(0.5, 0)
++  6:     pass
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+--------------------------------------------------------------------------------
+[0.00300 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#   2] QGD bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+-  7:     qc.ry(1.0, 1)
++  7:     pass
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+--------------------------------------------------------------------------------
+[0.00390 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#   3] QGD bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+-  8:     qc.ry(1.5, 2)
++  8:     pass
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#   4] QGD bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+-  9:     qc.ry(2.0, 3)
++  9:     pass
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+--------------------------------------------------------------------------------
+[0.00682 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#   5] QGD bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+- 10:     qc.rz(0.3, 0)
++ 10:     pass
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+--------------------------------------------------------------------------------
+[0.00197 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#   6] QGD bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+- 11:     qc.rz(0.6, 1)
++ 11:     pass
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#   7] QGD bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+- 12:     qc.rz(0.9, 2)
++ 12:     pass
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+--------------------------------------------------------------------------------
+[0.00123 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#   8] QGD bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+- 13:     qc.rz(1.2, 3)
++ 13:     pass
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00532 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#   9] QGD bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+- 14:     qc.cx(0, 1)
++ 14:     pass
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00302 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  10] QGD bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+- 15:     qc.cx(1, 2)
++ 15:     pass
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  11] QGD bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+- 16:     qc.cx(2, 3)
++ 16:     pass
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00300 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  12] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.ry(0.5, 0)
++  6:     __qmutpy_qgi_func__(qc, 0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.p(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00303 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  13] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.ry(0.5, 0)
++  6:     __qmutpy_qgi_func__(qc, 0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.cx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00292 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  14] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.ry(0.5, 0)
++  6:     __qmutpy_qgi_func__(qc, 0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.rx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00156 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  15] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.ry(0.5, 0)
++  6:     __qmutpy_qgi_func__(qc, 0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.swap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00199 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  16] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.ry(0.5, 0)
++  6:     __qmutpy_qgi_func__(qc, 0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.ry(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00152 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  17] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.ry(0.5, 0)
++  6:     __qmutpy_qgi_func__(qc, 0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.cz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00202 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  18] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.ry(0.5, 0)
++  6:     __qmutpy_qgi_func__(qc, 0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.ch(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00089 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  19] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.ry(0.5, 0)
++  6:     __qmutpy_qgi_func__(qc, 0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.csx(arg1, arg2)
++ 21: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 22:     circ.ry(arg1, arg2)
++ 23:     circ.csx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00201 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  20] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.ry(0.5, 0)
++  6:     __qmutpy_qgi_func__(qc, 0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.cy(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00091 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  21] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.ry(0.5, 0)
++  6:     __qmutpy_qgi_func__(qc, 0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.rz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00286 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  22] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.ry(0.5, 0)
++  6:     __qmutpy_qgi_func__(qc, 0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.iswap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00199 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  23] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.ry(0.5, 0)
++  6:     __qmutpy_qgi_func__(qc, 0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.dcx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00100 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  24] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.ry(0.5, 0)
++  6:     __qmutpy_qgi_func__(qc, 0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.ms(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00095 s] incompetent
+   - [#  25] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+-  7:     qc.ry(1.0, 1)
++  7:     __qmutpy_qgi_func__(qc, 1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.p(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00264 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  26] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+-  7:     qc.ry(1.0, 1)
++  7:     __qmutpy_qgi_func__(qc, 1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.cx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00101 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  27] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+-  7:     qc.ry(1.0, 1)
++  7:     __qmutpy_qgi_func__(qc, 1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.rx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00170 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  28] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+-  7:     qc.ry(1.0, 1)
++  7:     __qmutpy_qgi_func__(qc, 1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.swap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00095 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  29] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+-  7:     qc.ry(1.0, 1)
++  7:     __qmutpy_qgi_func__(qc, 1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.ry(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00270 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  30] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+-  7:     qc.ry(1.0, 1)
++  7:     __qmutpy_qgi_func__(qc, 1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.cz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00102 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  31] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+-  7:     qc.ry(1.0, 1)
++  7:     __qmutpy_qgi_func__(qc, 1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.ch(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00095 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  32] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+-  7:     qc.ry(1.0, 1)
++  7:     __qmutpy_qgi_func__(qc, 1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.csx(arg1, arg2)
++ 21: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 22:     circ.ry(arg1, arg2)
++ 23:     circ.csx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00100 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  33] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+-  7:     qc.ry(1.0, 1)
++  7:     __qmutpy_qgi_func__(qc, 1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.cy(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00100 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  34] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+-  7:     qc.ry(1.0, 1)
++  7:     __qmutpy_qgi_func__(qc, 1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.rz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00476 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  35] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+-  7:     qc.ry(1.0, 1)
++  7:     __qmutpy_qgi_func__(qc, 1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.iswap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00101 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  36] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+-  7:     qc.ry(1.0, 1)
++  7:     __qmutpy_qgi_func__(qc, 1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.dcx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00030 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  37] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+-  7:     qc.ry(1.0, 1)
++  7:     __qmutpy_qgi_func__(qc, 1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.ms(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] incompetent
+   - [#  38] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+-  8:     qc.ry(1.5, 2)
++  8:     __qmutpy_qgi_func__(qc, 1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.p(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00300 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  39] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+-  8:     qc.ry(1.5, 2)
++  8:     __qmutpy_qgi_func__(qc, 1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.cx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00358 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  40] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+-  8:     qc.ry(1.5, 2)
++  8:     __qmutpy_qgi_func__(qc, 1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.rx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00300 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  41] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+-  8:     qc.ry(1.5, 2)
++  8:     __qmutpy_qgi_func__(qc, 1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.swap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  42] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+-  8:     qc.ry(1.5, 2)
++  8:     __qmutpy_qgi_func__(qc, 1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.ry(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00199 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  43] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+-  8:     qc.ry(1.5, 2)
++  8:     __qmutpy_qgi_func__(qc, 1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.cz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  44] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+-  8:     qc.ry(1.5, 2)
++  8:     __qmutpy_qgi_func__(qc, 1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.ch(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00100 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  45] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+-  8:     qc.ry(1.5, 2)
++  8:     __qmutpy_qgi_func__(qc, 1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.csx(arg1, arg2)
++ 21: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 22:     circ.ry(arg1, arg2)
++ 23:     circ.csx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  46] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+-  8:     qc.ry(1.5, 2)
++  8:     __qmutpy_qgi_func__(qc, 1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.cy(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00096 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  47] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+-  8:     qc.ry(1.5, 2)
++  8:     __qmutpy_qgi_func__(qc, 1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.rz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00409 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  48] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+-  8:     qc.ry(1.5, 2)
++  8:     __qmutpy_qgi_func__(qc, 1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.iswap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00198 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  49] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+-  8:     qc.ry(1.5, 2)
++  8:     __qmutpy_qgi_func__(qc, 1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.dcx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00205 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  50] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+-  8:     qc.ry(1.5, 2)
++  8:     __qmutpy_qgi_func__(qc, 1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.ms(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00098 s] incompetent
+   - [#  51] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+-  9:     qc.ry(2.0, 3)
++  9:     __qmutpy_qgi_func__(qc, 2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.p(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00300 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  52] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+-  9:     qc.ry(2.0, 3)
++  9:     __qmutpy_qgi_func__(qc, 2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.cx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  53] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+-  9:     qc.ry(2.0, 3)
++  9:     __qmutpy_qgi_func__(qc, 2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.rx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00301 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  54] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+-  9:     qc.ry(2.0, 3)
++  9:     __qmutpy_qgi_func__(qc, 2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.swap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  55] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+-  9:     qc.ry(2.0, 3)
++  9:     __qmutpy_qgi_func__(qc, 2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.ry(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00301 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  56] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+-  9:     qc.ry(2.0, 3)
++  9:     __qmutpy_qgi_func__(qc, 2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.cz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  57] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+-  9:     qc.ry(2.0, 3)
++  9:     __qmutpy_qgi_func__(qc, 2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.ch(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00095 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  58] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+-  9:     qc.ry(2.0, 3)
++  9:     __qmutpy_qgi_func__(qc, 2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.csx(arg1, arg2)
++ 21: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 22:     circ.ry(arg1, arg2)
++ 23:     circ.csx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00137 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  59] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+-  9:     qc.ry(2.0, 3)
++  9:     __qmutpy_qgi_func__(qc, 2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.cy(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00099 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  60] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+-  9:     qc.ry(2.0, 3)
++  9:     __qmutpy_qgi_func__(qc, 2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.rz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00166 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  61] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+-  9:     qc.ry(2.0, 3)
++  9:     __qmutpy_qgi_func__(qc, 2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.iswap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00202 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  62] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+-  9:     qc.ry(2.0, 3)
++  9:     __qmutpy_qgi_func__(qc, 2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.dcx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00089 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  63] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+-  9:     qc.ry(2.0, 3)
++  9:     __qmutpy_qgi_func__(qc, 2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.ms(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] incompetent
+   - [#  64] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+- 10:     qc.rz(0.3, 0)
++ 10:     __qmutpy_qgi_func__(qc, 0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.p(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00291 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  65] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+- 10:     qc.rz(0.3, 0)
++ 10:     __qmutpy_qgi_func__(qc, 0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.cx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00444 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  66] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+- 10:     qc.rz(0.3, 0)
++ 10:     __qmutpy_qgi_func__(qc, 0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.rx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00300 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  67] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+- 10:     qc.rz(0.3, 0)
++ 10:     __qmutpy_qgi_func__(qc, 0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.swap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00302 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  68] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+- 10:     qc.rz(0.3, 0)
++ 10:     __qmutpy_qgi_func__(qc, 0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.ry(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00198 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  69] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+- 10:     qc.rz(0.3, 0)
++ 10:     __qmutpy_qgi_func__(qc, 0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.cz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00209 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  70] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+- 10:     qc.rz(0.3, 0)
++ 10:     __qmutpy_qgi_func__(qc, 0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.ch(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00095 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  71] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+- 10:     qc.rz(0.3, 0)
++ 10:     __qmutpy_qgi_func__(qc, 0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.csx(arg1, arg2)
++ 21: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 22:     circ.rz(arg1, arg2)
++ 23:     circ.csx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00416 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  72] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+- 10:     qc.rz(0.3, 0)
++ 10:     __qmutpy_qgi_func__(qc, 0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.cy(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  73] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+- 10:     qc.rz(0.3, 0)
++ 10:     __qmutpy_qgi_func__(qc, 0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.rz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00401 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  74] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+- 10:     qc.rz(0.3, 0)
++ 10:     __qmutpy_qgi_func__(qc, 0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.iswap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  75] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+- 10:     qc.rz(0.3, 0)
++ 10:     __qmutpy_qgi_func__(qc, 0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.dcx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00388 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  76] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+- 10:     qc.rz(0.3, 0)
++ 10:     __qmutpy_qgi_func__(qc, 0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.ms(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] incompetent
+   - [#  77] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+- 11:     qc.rz(0.6, 1)
++ 11:     __qmutpy_qgi_func__(qc, 0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.p(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00365 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  78] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+- 11:     qc.rz(0.6, 1)
++ 11:     __qmutpy_qgi_func__(qc, 0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.cx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00100 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  79] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+- 11:     qc.rz(0.6, 1)
++ 11:     __qmutpy_qgi_func__(qc, 0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.rx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00290 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  80] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+- 11:     qc.rz(0.6, 1)
++ 11:     __qmutpy_qgi_func__(qc, 0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.swap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00201 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  81] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+- 11:     qc.rz(0.6, 1)
++ 11:     __qmutpy_qgi_func__(qc, 0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.ry(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00245 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  82] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+- 11:     qc.rz(0.6, 1)
++ 11:     __qmutpy_qgi_func__(qc, 0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.cz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  83] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+- 11:     qc.rz(0.6, 1)
++ 11:     __qmutpy_qgi_func__(qc, 0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.ch(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00198 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  84] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+- 11:     qc.rz(0.6, 1)
++ 11:     __qmutpy_qgi_func__(qc, 0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.csx(arg1, arg2)
++ 21: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 22:     circ.rz(arg1, arg2)
++ 23:     circ.csx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00102 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  85] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+- 11:     qc.rz(0.6, 1)
++ 11:     __qmutpy_qgi_func__(qc, 0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.cy(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00199 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  86] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+- 11:     qc.rz(0.6, 1)
++ 11:     __qmutpy_qgi_func__(qc, 0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.rz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00290 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  87] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+- 11:     qc.rz(0.6, 1)
++ 11:     __qmutpy_qgi_func__(qc, 0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.iswap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00100 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  88] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+- 11:     qc.rz(0.6, 1)
++ 11:     __qmutpy_qgi_func__(qc, 0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.dcx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00100 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  89] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+- 11:     qc.rz(0.6, 1)
++ 11:     __qmutpy_qgi_func__(qc, 0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.ms(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] incompetent
+   - [#  90] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+- 12:     qc.rz(0.9, 2)
++ 12:     __qmutpy_qgi_func__(qc, 0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.p(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00357 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  91] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+- 12:     qc.rz(0.9, 2)
++ 12:     __qmutpy_qgi_func__(qc, 0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.cx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00101 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  92] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+- 12:     qc.rz(0.9, 2)
++ 12:     __qmutpy_qgi_func__(qc, 0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.rx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00251 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  93] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+- 12:     qc.rz(0.9, 2)
++ 12:     __qmutpy_qgi_func__(qc, 0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.swap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00199 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  94] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+- 12:     qc.rz(0.9, 2)
++ 12:     __qmutpy_qgi_func__(qc, 0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.ry(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00282 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  95] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+- 12:     qc.rz(0.9, 2)
++ 12:     __qmutpy_qgi_func__(qc, 0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.cz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00095 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  96] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+- 12:     qc.rz(0.9, 2)
++ 12:     __qmutpy_qgi_func__(qc, 0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.ch(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00092 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  97] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+- 12:     qc.rz(0.9, 2)
++ 12:     __qmutpy_qgi_func__(qc, 0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.csx(arg1, arg2)
++ 21: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 22:     circ.rz(arg1, arg2)
++ 23:     circ.csx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00100 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  98] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+- 12:     qc.rz(0.9, 2)
++ 12:     __qmutpy_qgi_func__(qc, 0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.cy(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [#  99] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+- 12:     qc.rz(0.9, 2)
++ 12:     __qmutpy_qgi_func__(qc, 0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.rz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00300 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 100] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+- 12:     qc.rz(0.9, 2)
++ 12:     __qmutpy_qgi_func__(qc, 0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.iswap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00100 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 101] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+- 12:     qc.rz(0.9, 2)
++ 12:     __qmutpy_qgi_func__(qc, 0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.dcx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00100 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 102] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+- 12:     qc.rz(0.9, 2)
++ 12:     __qmutpy_qgi_func__(qc, 0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.ms(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] incompetent
+   - [# 103] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+- 13:     qc.rz(1.2, 3)
++ 13:     __qmutpy_qgi_func__(qc, 1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.p(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00309 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 104] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+- 13:     qc.rz(1.2, 3)
++ 13:     __qmutpy_qgi_func__(qc, 1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.cx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00100 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 105] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+- 13:     qc.rz(1.2, 3)
++ 13:     __qmutpy_qgi_func__(qc, 1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.rx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00283 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 106] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+- 13:     qc.rz(1.2, 3)
++ 13:     __qmutpy_qgi_func__(qc, 1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.swap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00201 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 107] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+- 13:     qc.rz(1.2, 3)
++ 13:     __qmutpy_qgi_func__(qc, 1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.ry(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00210 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 108] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+- 13:     qc.rz(1.2, 3)
++ 13:     __qmutpy_qgi_func__(qc, 1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.cz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00098 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 109] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+- 13:     qc.rz(1.2, 3)
++ 13:     __qmutpy_qgi_func__(qc, 1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.ch(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00108 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 110] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+- 13:     qc.rz(1.2, 3)
++ 13:     __qmutpy_qgi_func__(qc, 1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.csx(arg1, arg2)
++ 21: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 22:     circ.rz(arg1, arg2)
++ 23:     circ.csx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00201 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 111] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+- 13:     qc.rz(1.2, 3)
++ 13:     __qmutpy_qgi_func__(qc, 1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.cy(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00098 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 112] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+- 13:     qc.rz(1.2, 3)
++ 13:     __qmutpy_qgi_func__(qc, 1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.rz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00309 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 113] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+- 13:     qc.rz(1.2, 3)
++ 13:     __qmutpy_qgi_func__(qc, 1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.iswap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00099 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 114] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+- 13:     qc.rz(1.2, 3)
++ 13:     __qmutpy_qgi_func__(qc, 1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.dcx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00210 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 115] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+- 13:     qc.rz(1.2, 3)
++ 13:     __qmutpy_qgi_func__(qc, 1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.ms(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] incompetent
+   - [# 116] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+- 14:     qc.cx(0, 1)
++ 14:     __qmutpy_qgi_func__(qc, 0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.p(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00077 s] survived
+   - [# 117] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+- 14:     qc.cx(0, 1)
++ 14:     __qmutpy_qgi_func__(qc, 0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.cx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00188 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 118] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+- 14:     qc.cx(0, 1)
++ 14:     __qmutpy_qgi_func__(qc, 0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.rx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00293 s] survived
+   - [# 119] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+- 14:     qc.cx(0, 1)
++ 14:     __qmutpy_qgi_func__(qc, 0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.swap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00299 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 120] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+- 14:     qc.cx(0, 1)
++ 14:     __qmutpy_qgi_func__(qc, 0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.ry(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00268 s] survived
+   - [# 121] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+- 14:     qc.cx(0, 1)
++ 14:     __qmutpy_qgi_func__(qc, 0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.cz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00309 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 122] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+- 14:     qc.cx(0, 1)
++ 14:     __qmutpy_qgi_func__(qc, 0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.ch(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00466 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 123] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+- 14:     qc.cx(0, 1)
++ 14:     __qmutpy_qgi_func__(qc, 0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.csx(arg1, arg2)
++ 21: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 22:     circ.cx(arg1, arg2)
++ 23:     circ.csx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 124] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+- 14:     qc.cx(0, 1)
++ 14:     __qmutpy_qgi_func__(qc, 0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.cy(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00301 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 125] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+- 14:     qc.cx(0, 1)
++ 14:     __qmutpy_qgi_func__(qc, 0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.rz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00301 s] survived
+   - [# 126] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+- 14:     qc.cx(0, 1)
++ 14:     __qmutpy_qgi_func__(qc, 0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.iswap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00300 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 127] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+- 14:     qc.cx(0, 1)
++ 14:     __qmutpy_qgi_func__(qc, 0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.dcx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00300 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 128] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+- 14:     qc.cx(0, 1)
++ 14:     __qmutpy_qgi_func__(qc, 0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.ms(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] incompetent
+   - [# 129] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+- 15:     qc.cx(1, 2)
++ 15:     __qmutpy_qgi_func__(qc, 1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.p(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00191 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 130] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+- 15:     qc.cx(1, 2)
++ 15:     __qmutpy_qgi_func__(qc, 1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.cx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00351 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 131] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+- 15:     qc.cx(1, 2)
++ 15:     __qmutpy_qgi_func__(qc, 1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.rx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00191 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 132] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+- 15:     qc.cx(1, 2)
++ 15:     __qmutpy_qgi_func__(qc, 1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.swap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00298 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 133] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+- 15:     qc.cx(1, 2)
++ 15:     __qmutpy_qgi_func__(qc, 1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.ry(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00301 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 134] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+- 15:     qc.cx(1, 2)
++ 15:     __qmutpy_qgi_func__(qc, 1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.cz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00264 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 135] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+- 15:     qc.cx(1, 2)
++ 15:     __qmutpy_qgi_func__(qc, 1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.ch(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00294 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 136] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+- 15:     qc.cx(1, 2)
++ 15:     __qmutpy_qgi_func__(qc, 1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.csx(arg1, arg2)
++ 21: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 22:     circ.cx(arg1, arg2)
++ 23:     circ.csx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00303 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 137] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+- 15:     qc.cx(1, 2)
++ 15:     __qmutpy_qgi_func__(qc, 1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.cy(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 138] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+- 15:     qc.cx(1, 2)
++ 15:     __qmutpy_qgi_func__(qc, 1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.rz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00292 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 139] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+- 15:     qc.cx(1, 2)
++ 15:     __qmutpy_qgi_func__(qc, 1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.iswap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00209 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 140] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+- 15:     qc.cx(1, 2)
++ 15:     __qmutpy_qgi_func__(qc, 1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.dcx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00290 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 141] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+- 15:     qc.cx(1, 2)
++ 15:     __qmutpy_qgi_func__(qc, 1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.ms(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00100 s] incompetent
+   - [# 142] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+- 16:     qc.cx(2, 3)
++ 16:     __qmutpy_qgi_func__(qc, 2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.p(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00329 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 143] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+- 16:     qc.cx(2, 3)
++ 16:     __qmutpy_qgi_func__(qc, 2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.cx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00198 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 144] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+- 16:     qc.cx(2, 3)
++ 16:     __qmutpy_qgi_func__(qc, 2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.rx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00412 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 145] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+- 16:     qc.cx(2, 3)
++ 16:     __qmutpy_qgi_func__(qc, 2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.swap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00302 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 146] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+- 16:     qc.cx(2, 3)
++ 16:     __qmutpy_qgi_func__(qc, 2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.ry(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00298 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 147] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+- 16:     qc.cx(2, 3)
++ 16:     __qmutpy_qgi_func__(qc, 2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.cz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00196 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 148] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+- 16:     qc.cx(2, 3)
++ 16:     __qmutpy_qgi_func__(qc, 2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.ch(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00290 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 149] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+- 16:     qc.cx(2, 3)
++ 16:     __qmutpy_qgi_func__(qc, 2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.csx(arg1, arg2)
++ 21: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 22:     circ.cx(arg1, arg2)
++ 23:     circ.csx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00302 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 150] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+- 16:     qc.cx(2, 3)
++ 16:     __qmutpy_qgi_func__(qc, 2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.cy(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00300 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 151] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+- 16:     qc.cx(2, 3)
++ 16:     __qmutpy_qgi_func__(qc, 2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.rz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00239 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 152] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+- 16:     qc.cx(2, 3)
++ 16:     __qmutpy_qgi_func__(qc, 2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.iswap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00302 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 153] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+- 16:     qc.cx(2, 3)
++ 16:     __qmutpy_qgi_func__(qc, 2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.dcx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00293 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 154] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+- 16:     qc.cx(2, 3)
++ 16:     __qmutpy_qgi_func__(qc, 2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.ms(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00106 s] incompetent
+   - [# 155] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.ry(0.5, 0)
++  6:     qc.p(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+--------------------------------------------------------------------------------
+[0.00291 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 156] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.ry(0.5, 0)
++  6:     qc.cx(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+--------------------------------------------------------------------------------
+[0.00096 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 157] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.ry(0.5, 0)
++  6:     qc.rx(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+--------------------------------------------------------------------------------
+[0.00391 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 158] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.ry(0.5, 0)
++  6:     qc.swap(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+--------------------------------------------------------------------------------
+[0.00103 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 159] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.ry(0.5, 0)
++  6:     qc.cz(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+--------------------------------------------------------------------------------
+[0.00099 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 160] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.ry(0.5, 0)
++  6:     qc.ch(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+--------------------------------------------------------------------------------
+[0.00101 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 161] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.ry(0.5, 0)
++  6:     qc.csx(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 162] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.ry(0.5, 0)
++  6:     qc.cy(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+--------------------------------------------------------------------------------
+[0.00100 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 163] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.ry(0.5, 0)
++  6:     qc.rz(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+--------------------------------------------------------------------------------
+[0.00199 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 164] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.ry(0.5, 0)
++  6:     qc.iswap(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+--------------------------------------------------------------------------------
+[0.00193 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 165] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.ry(0.5, 0)
++  6:     qc.dcx(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+--------------------------------------------------------------------------------
+[0.00111 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 166] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.ry(0.5, 0)
++  6:     qc.ms(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+--------------------------------------------------------------------------------
+[0.00000 s] incompetent
+   - [# 167] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+-  7:     qc.ry(1.0, 1)
++  7:     qc.p(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+--------------------------------------------------------------------------------
+[0.00291 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 168] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+-  7:     qc.ry(1.0, 1)
++  7:     qc.cx(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+--------------------------------------------------------------------------------
+[0.00160 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 169] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+-  7:     qc.ry(1.0, 1)
++  7:     qc.rx(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+--------------------------------------------------------------------------------
+[0.00299 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 170] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+-  7:     qc.ry(1.0, 1)
++  7:     qc.swap(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 171] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+-  7:     qc.ry(1.0, 1)
++  7:     qc.cz(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+--------------------------------------------------------------------------------
+[0.00202 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 172] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+-  7:     qc.ry(1.0, 1)
++  7:     qc.ch(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+--------------------------------------------------------------------------------
+[0.00099 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 173] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+-  7:     qc.ry(1.0, 1)
++  7:     qc.csx(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+--------------------------------------------------------------------------------
+[0.00111 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 174] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+-  7:     qc.ry(1.0, 1)
++  7:     qc.cy(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+--------------------------------------------------------------------------------
+[0.00201 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 175] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+-  7:     qc.ry(1.0, 1)
++  7:     qc.rz(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+--------------------------------------------------------------------------------
+[0.00355 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 176] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+-  7:     qc.ry(1.0, 1)
++  7:     qc.iswap(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+--------------------------------------------------------------------------------
+[0.00091 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 177] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+-  7:     qc.ry(1.0, 1)
++  7:     qc.dcx(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+--------------------------------------------------------------------------------
+[0.00104 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 178] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+-  7:     qc.ry(1.0, 1)
++  7:     qc.ms(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+--------------------------------------------------------------------------------
+[0.00000 s] incompetent
+   - [# 179] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+-  8:     qc.ry(1.5, 2)
++  8:     qc.p(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+--------------------------------------------------------------------------------
+[0.00289 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 180] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+-  8:     qc.ry(1.5, 2)
++  8:     qc.cx(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+--------------------------------------------------------------------------------
+[0.00099 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 181] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+-  8:     qc.ry(1.5, 2)
++  8:     qc.rx(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+--------------------------------------------------------------------------------
+[0.00199 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 182] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+-  8:     qc.ry(1.5, 2)
++  8:     qc.swap(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+--------------------------------------------------------------------------------
+[0.00198 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 183] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+-  8:     qc.ry(1.5, 2)
++  8:     qc.cz(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+--------------------------------------------------------------------------------
+[0.00153 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 184] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+-  8:     qc.ry(1.5, 2)
++  8:     qc.ch(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+--------------------------------------------------------------------------------
+[0.00101 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 185] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+-  8:     qc.ry(1.5, 2)
++  8:     qc.csx(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+--------------------------------------------------------------------------------
+[0.00091 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 186] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+-  8:     qc.ry(1.5, 2)
++  8:     qc.cy(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+--------------------------------------------------------------------------------
+[0.00091 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 187] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+-  8:     qc.ry(1.5, 2)
++  8:     qc.rz(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+--------------------------------------------------------------------------------
+[0.00299 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 188] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+-  8:     qc.ry(1.5, 2)
++  8:     qc.iswap(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+--------------------------------------------------------------------------------
+[0.00157 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 189] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+-  8:     qc.ry(1.5, 2)
++  8:     qc.dcx(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+--------------------------------------------------------------------------------
+[0.00112 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 190] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+-  8:     qc.ry(1.5, 2)
++  8:     qc.ms(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+--------------------------------------------------------------------------------
+[0.00102 s] incompetent
+   - [# 191] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+-  9:     qc.ry(2.0, 3)
++  9:     qc.p(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+--------------------------------------------------------------------------------
+[0.00221 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 192] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+-  9:     qc.ry(2.0, 3)
++  9:     qc.cx(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+--------------------------------------------------------------------------------
+[0.00099 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 193] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+-  9:     qc.ry(2.0, 3)
++  9:     qc.rx(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+--------------------------------------------------------------------------------
+[0.00291 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 194] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+-  9:     qc.ry(2.0, 3)
++  9:     qc.swap(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+--------------------------------------------------------------------------------
+[0.00203 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 195] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+-  9:     qc.ry(2.0, 3)
++  9:     qc.cz(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+--------------------------------------------------------------------------------
+[0.00109 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 196] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+-  9:     qc.ry(2.0, 3)
++  9:     qc.ch(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+--------------------------------------------------------------------------------
+[0.00037 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 197] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+-  9:     qc.ry(2.0, 3)
++  9:     qc.csx(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+--------------------------------------------------------------------------------
+[0.00189 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 198] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+-  9:     qc.ry(2.0, 3)
++  9:     qc.cy(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+--------------------------------------------------------------------------------
+[0.00109 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 199] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+-  9:     qc.ry(2.0, 3)
++  9:     qc.rz(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+--------------------------------------------------------------------------------
+[0.00201 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 200] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+-  9:     qc.ry(2.0, 3)
++  9:     qc.iswap(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+--------------------------------------------------------------------------------
+[0.00191 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 201] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+-  9:     qc.ry(2.0, 3)
++  9:     qc.dcx(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+--------------------------------------------------------------------------------
+[0.00041 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 202] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+-  9:     qc.ry(2.0, 3)
++  9:     qc.ms(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+--------------------------------------------------------------------------------
+[0.00099 s] incompetent
+   - [# 203] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+- 10:     qc.rz(0.3, 0)
++ 10:     qc.p(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+--------------------------------------------------------------------------------
+[0.00291 s] survived
+   - [# 204] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+- 10:     qc.rz(0.3, 0)
++ 10:     qc.cx(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+--------------------------------------------------------------------------------
+[0.00100 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 205] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+- 10:     qc.rz(0.3, 0)
++ 10:     qc.rx(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+--------------------------------------------------------------------------------
+[0.00289 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 206] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+- 10:     qc.rz(0.3, 0)
++ 10:     qc.swap(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+--------------------------------------------------------------------------------
+[0.00103 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 207] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+- 10:     qc.rz(0.3, 0)
++ 10:     qc.ry(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+--------------------------------------------------------------------------------
+[0.00300 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 208] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+- 10:     qc.rz(0.3, 0)
++ 10:     qc.cz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+--------------------------------------------------------------------------------
+[0.00100 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 209] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+- 10:     qc.rz(0.3, 0)
++ 10:     qc.ch(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+--------------------------------------------------------------------------------
+[0.00109 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 210] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+- 10:     qc.rz(0.3, 0)
++ 10:     qc.csx(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+--------------------------------------------------------------------------------
+[0.00091 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 211] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+- 10:     qc.rz(0.3, 0)
++ 10:     qc.cy(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+--------------------------------------------------------------------------------
+[0.00097 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 212] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+- 10:     qc.rz(0.3, 0)
++ 10:     qc.iswap(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+--------------------------------------------------------------------------------
+[0.00101 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 213] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+- 10:     qc.rz(0.3, 0)
++ 10:     qc.dcx(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+--------------------------------------------------------------------------------
+[0.00094 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 214] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+- 10:     qc.rz(0.3, 0)
++ 10:     qc.ms(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+--------------------------------------------------------------------------------
+[0.00091 s] incompetent
+   - [# 215] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+- 11:     qc.rz(0.6, 1)
++ 11:     qc.p(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+--------------------------------------------------------------------------------
+[0.00200 s] survived
+   - [# 216] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+- 11:     qc.rz(0.6, 1)
++ 11:     qc.cx(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+--------------------------------------------------------------------------------
+[0.00099 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 217] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+- 11:     qc.rz(0.6, 1)
++ 11:     qc.rx(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+--------------------------------------------------------------------------------
+[0.00267 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 218] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+- 11:     qc.rz(0.6, 1)
++ 11:     qc.swap(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 219] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+- 11:     qc.rz(0.6, 1)
++ 11:     qc.ry(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+--------------------------------------------------------------------------------
+[0.00284 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 220] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+- 11:     qc.rz(0.6, 1)
++ 11:     qc.cz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+--------------------------------------------------------------------------------
+[0.00100 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 221] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+- 11:     qc.rz(0.6, 1)
++ 11:     qc.ch(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+--------------------------------------------------------------------------------
+[0.00099 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 222] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+- 11:     qc.rz(0.6, 1)
++ 11:     qc.csx(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+--------------------------------------------------------------------------------
+[0.00099 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 223] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+- 11:     qc.rz(0.6, 1)
++ 11:     qc.cy(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+--------------------------------------------------------------------------------
+[0.00110 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 224] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+- 11:     qc.rz(0.6, 1)
++ 11:     qc.iswap(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+--------------------------------------------------------------------------------
+[0.00196 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 225] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+- 11:     qc.rz(0.6, 1)
++ 11:     qc.dcx(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+--------------------------------------------------------------------------------
+[0.00100 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 226] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+- 11:     qc.rz(0.6, 1)
++ 11:     qc.ms(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+--------------------------------------------------------------------------------
+[0.00000 s] incompetent
+   - [# 227] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+- 12:     qc.rz(0.9, 2)
++ 12:     qc.p(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+--------------------------------------------------------------------------------
+[0.00351 s] survived
+   - [# 228] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+- 12:     qc.rz(0.9, 2)
++ 12:     qc.cx(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+--------------------------------------------------------------------------------
+[0.00100 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 229] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+- 12:     qc.rz(0.9, 2)
++ 12:     qc.rx(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+--------------------------------------------------------------------------------
+[0.00300 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 230] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+- 12:     qc.rz(0.9, 2)
++ 12:     qc.swap(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+--------------------------------------------------------------------------------
+[0.00100 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 231] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+- 12:     qc.rz(0.9, 2)
++ 12:     qc.ry(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+--------------------------------------------------------------------------------
+[0.00301 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 232] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+- 12:     qc.rz(0.9, 2)
++ 12:     qc.cz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+--------------------------------------------------------------------------------
+[0.00101 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 233] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+- 12:     qc.rz(0.9, 2)
++ 12:     qc.ch(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+--------------------------------------------------------------------------------
+[0.00099 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 234] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+- 12:     qc.rz(0.9, 2)
++ 12:     qc.csx(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+--------------------------------------------------------------------------------
+[0.00120 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 235] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+- 12:     qc.rz(0.9, 2)
++ 12:     qc.cy(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+--------------------------------------------------------------------------------
+[0.00100 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 236] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+- 12:     qc.rz(0.9, 2)
++ 12:     qc.iswap(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+--------------------------------------------------------------------------------
+[0.00201 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 237] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+- 12:     qc.rz(0.9, 2)
++ 12:     qc.dcx(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+--------------------------------------------------------------------------------
+[0.00110 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 238] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+- 12:     qc.rz(0.9, 2)
++ 12:     qc.ms(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+--------------------------------------------------------------------------------
+[0.00000 s] incompetent
+   - [# 239] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+- 13:     qc.rz(1.2, 3)
++ 13:     qc.p(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00294 s] survived
+   - [# 240] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+- 13:     qc.rz(1.2, 3)
++ 13:     qc.cx(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00192 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 241] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+- 13:     qc.rz(1.2, 3)
++ 13:     qc.rx(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00212 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 242] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+- 13:     qc.rz(1.2, 3)
++ 13:     qc.swap(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00202 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 243] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+- 13:     qc.rz(1.2, 3)
++ 13:     qc.ry(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00302 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 244] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+- 13:     qc.rz(1.2, 3)
++ 13:     qc.cz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00138 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 245] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+- 13:     qc.rz(1.2, 3)
++ 13:     qc.ch(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00217 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 246] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+- 13:     qc.rz(1.2, 3)
++ 13:     qc.csx(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00100 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 247] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+- 13:     qc.rz(1.2, 3)
++ 13:     qc.cy(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00093 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 248] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+- 13:     qc.rz(1.2, 3)
++ 13:     qc.iswap(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00100 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 249] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+- 13:     qc.rz(1.2, 3)
++ 13:     qc.dcx(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00096 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 250] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+- 13:     qc.rz(1.2, 3)
++ 13:     qc.ms(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00101 s] incompetent
+   - [# 251] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+- 14:     qc.cx(0, 1)
++ 14:     qc.p(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00291 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 252] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+- 14:     qc.cx(0, 1)
++ 14:     qc.rx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00195 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 253] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+- 14:     qc.cx(0, 1)
++ 14:     qc.swap(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00311 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 254] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+- 14:     qc.cx(0, 1)
++ 14:     qc.ry(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00317 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 255] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+- 14:     qc.cx(0, 1)
++ 14:     qc.cz(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00289 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 256] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+- 14:     qc.cx(0, 1)
++ 14:     qc.ch(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00250 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 257] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+- 14:     qc.cx(0, 1)
++ 14:     qc.csx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00300 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 258] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+- 14:     qc.cx(0, 1)
++ 14:     qc.cy(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00306 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 259] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+- 14:     qc.cx(0, 1)
++ 14:     qc.rz(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00302 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 260] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+- 14:     qc.cx(0, 1)
++ 14:     qc.iswap(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00295 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 261] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+- 14:     qc.cx(0, 1)
++ 14:     qc.dcx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00300 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 262] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+- 14:     qc.cx(0, 1)
++ 14:     qc.ms(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00035 s] incompetent
+   - [# 263] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+- 15:     qc.cx(1, 2)
++ 15:     qc.p(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00295 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 264] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+- 15:     qc.cx(1, 2)
++ 15:     qc.rx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00300 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 265] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+- 15:     qc.cx(1, 2)
++ 15:     qc.swap(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00292 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 266] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+- 15:     qc.cx(1, 2)
++ 15:     qc.ry(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00194 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 267] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+- 15:     qc.cx(1, 2)
++ 15:     qc.cz(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00207 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 268] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+- 15:     qc.cx(1, 2)
++ 15:     qc.ch(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00309 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 269] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+- 15:     qc.cx(1, 2)
++ 15:     qc.csx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00192 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 270] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+- 15:     qc.cx(1, 2)
++ 15:     qc.cy(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00309 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 271] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+- 15:     qc.cx(1, 2)
++ 15:     qc.rz(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00290 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 272] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+- 15:     qc.cx(1, 2)
++ 15:     qc.iswap(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00192 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 273] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+- 15:     qc.cx(1, 2)
++ 15:     qc.dcx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00233 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 274] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+- 15:     qc.cx(1, 2)
++ 15:     qc.ms(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] incompetent
+   - [# 275] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+- 16:     qc.cx(2, 3)
++ 16:     qc.p(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00291 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 276] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+- 16:     qc.cx(2, 3)
++ 16:     qc.rx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00308 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 277] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+- 16:     qc.cx(2, 3)
++ 16:     qc.swap(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00294 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 278] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+- 16:     qc.cx(2, 3)
++ 16:     qc.ry(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00310 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 279] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+- 16:     qc.cx(2, 3)
++ 16:     qc.cz(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00309 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 280] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+- 16:     qc.cx(2, 3)
++ 16:     qc.ch(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00292 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 281] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+- 16:     qc.cx(2, 3)
++ 16:     qc.csx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00300 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 282] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+- 16:     qc.cx(2, 3)
++ 16:     qc.cy(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 283] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+- 16:     qc.cx(2, 3)
++ 16:     qc.rz(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 284] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+- 16:     qc.cx(2, 3)
++ 16:     qc.iswap(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 285] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+- 16:     qc.cx(2, 3)
++ 16:     qc.dcx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00201 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 286] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+- 16:     qc.cx(2, 3)
++ 16:     qc.ms(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] incompetent
+   - [# 287] QMI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.ry(0.5, 0)
++  6:     __qmutpy_qmi_func__(qc, 0.5)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qmi_func__(circ, qubit):
++ 19:     circ.x(qubit)
++ 20:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 21:     circ.add_register(measur_cr)
++ 22:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00147 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 288] QMI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+-  7:     qc.ry(1.0, 1)
++  7:     __qmutpy_qmi_func__(qc, 1.0)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qmi_func__(circ, qubit):
++ 19:     circ.x(qubit)
++ 20:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 21:     circ.add_register(measur_cr)
++ 22:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 289] QMI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+-  8:     qc.ry(1.5, 2)
++  8:     __qmutpy_qmi_func__(qc, 1.5)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qmi_func__(circ, qubit):
++ 19:     circ.x(qubit)
++ 20:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 21:     circ.add_register(measur_cr)
++ 22:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 290] QMI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+-  9:     qc.ry(2.0, 3)
++  9:     __qmutpy_qmi_func__(qc, 2.0)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qmi_func__(circ, qubit):
++ 19:     circ.x(qubit)
++ 20:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 21:     circ.add_register(measur_cr)
++ 22:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 291] QMI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+- 10:     qc.rz(0.3, 0)
++ 10:     __qmutpy_qmi_func__(qc, 0.3)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qmi_func__(circ, qubit):
++ 19:     circ.x(qubit)
++ 20:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 21:     circ.add_register(measur_cr)
++ 22:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00198 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 292] QMI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+- 11:     qc.rz(0.6, 1)
++ 11:     __qmutpy_qmi_func__(qc, 0.6)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qmi_func__(circ, qubit):
++ 19:     circ.x(qubit)
++ 20:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 21:     circ.add_register(measur_cr)
++ 22:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 293] QMI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+- 12:     qc.rz(0.9, 2)
++ 12:     __qmutpy_qmi_func__(qc, 0.9)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qmi_func__(circ, qubit):
++ 19:     circ.x(qubit)
++ 20:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 21:     circ.add_register(measur_cr)
++ 22:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00637 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 294] QMI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+- 13:     qc.rz(1.2, 3)
++ 13:     __qmutpy_qmi_func__(qc, 1.2)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qmi_func__(circ, qubit):
++ 19:     circ.x(qubit)
++ 20:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 21:     circ.add_register(measur_cr)
++ 22:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 295] QMI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+- 14:     qc.cx(0, 1)
++ 14:     __qmutpy_qmi_func__(qc, 0)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qmi_func__(circ, qubit):
++ 19:     circ.x(qubit)
++ 20:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 21:     circ.add_register(measur_cr)
++ 22:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 296] QMI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+- 15:     qc.cx(1, 2)
++ 15:     __qmutpy_qmi_func__(qc, 1)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qmi_func__(circ, qubit):
++ 19:     circ.x(qubit)
++ 20:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 21:     circ.add_register(measur_cr)
++ 22:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00565 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+   - [# 297] QMI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+- 16:     qc.cx(2, 3)
++ 16:     __qmutpy_qmi_func__(qc, 2)
+  17:     return qc
++ 18: def __qmutpy_qmi_func__(circ, qubit):
++ 19:     circ.x(qubit)
++ 20:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 21:     circ.add_register(measur_cr)
++ 22:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_vqc_strong (bench.qmutpy_tests.test_vqc_strong.T)
+[*] Mutation score [3.75268 s]: 97.1%
+   - all: 297
+   - killed: 267 (89.9%)
+   - survived: 8 (2.7%)
+   - incompetent: 22 (7.4%)
+   - timeout: 0 (0.0%)

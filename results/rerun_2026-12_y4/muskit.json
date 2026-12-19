@@ -1,0 +1,179 @@
+{
+ "b08": {},
+ "b23": {
+  "1": {
+   "operator": [],
+   "state": [
+    "AddMutations/102AddGate_y_inGap_6_.py",
+    "AddMutations/104AddGate_rx_inGap_6_.py",
+    "AddMutations/105AddGate_ry_inGap_6_.py",
+    "AddMutations/111AddGate_cx_inGap_6_.py",
+    "AddMutations/113AddGate_ccx_inGap_6_.py",
+    "AddMutations/57AddGate_cswap_inGap_3_.py",
+    "AddMutations/96AddGate_x_inGap_6_.py"
+   ],
+   "no": 133,
+   "width": 0,
+   "error": 0
+  },
+  "2": {
+   "operator": [],
+   "state": [
+    "AddMutations/102AddGate_y_inGap_6_.py",
+    "AddMutations/105AddGate_ry_inGap_6_.py",
+    "AddMutations/111AddGate_cx_inGap_6_.py",
+    "AddMutations/113AddGate_ccx_inGap_6_.py",
+    "AddMutations/57AddGate_cswap_inGap_3_.py",
+    "AddMutations/96AddGate_x_inGap_6_.py"
+   ],
+   "no": 134,
+   "width": 0,
+   "error": 0
+  },
+  "3": {
+   "operator": [],
+   "state": [
+    "AddMutations/102AddGate_y_inGap_6_.py",
+    "AddMutations/104AddGate_rx_inGap_6_.py",
+    "AddMutations/105AddGate_ry_inGap_6_.py",
+    "AddMutations/111AddGate_cx_inGap_6_.py",
+    "AddMutations/113AddGate_ccx_inGap_6_.py",
+    "AddMutations/57AddGate_cswap_inGap_3_.py",
+    "AddMutations/96AddGate_x_inGap_6_.py"
+   ],
+   "no": 133,
+   "width": 0,
+   "error": 0
+  }
+ },
+ "b24": {
+  "1": {
+   "operator": [
+    "ReplaceMutations/12ReplaceGate.py"
+   ],
+   "state": [
+    "AddMutations/21AddGate_h_inGap_2_.py"
+   ],
+   "no": 112,
+   "width": 0,
+   "error": 0
+  },
+  "2": {
+   "operator": [
+    "AddMutations/48AddGate_ry_inGap_3_.py",
+    "ReplaceMutations/12ReplaceGate.py"
+   ],
+   "state": [
+    "AddMutations/21AddGate_h_inGap_2_.py"
+   ],
+   "no": 111,
+   "width": 0,
+   "error": 0
+  },
+  "3": {
+   "operator": [
+    "ReplaceMutations/12ReplaceGate.py"
+   ],
+   "state": [
+    "AddMutations/21AddGate_h_inGap_2_.py",
+    "ReplaceMutations/20ReplaceGate.py"
+   ],
+   "no": 111,
+   "width": 0,
+   "error": 0
+  }
+ },
+ "b25": {
+  "1": {
+   "operator": [],
+   "state": [
+    "AddMutations/241AddGate_swap_inGap_13_.py",
+    "AddMutations/260AddGate_swap_inGap_14_.py"
+   ],
+   "no": 389,
+   "width": 0,
+   "error": 0
+  },
+  "2": {
+   "operator": [],
+   "state": [
+    "AddMutations/241AddGate_swap_inGap_13_.py",
+    "AddMutations/260AddGate_swap_inGap_14_.py"
+   ],
+   "no": 389,
+   "width": 0,
+   "error": 0
+  },
+  "3": {
+   "operator": [],
+   "state": [
+    "AddMutations/241AddGate_swap_inGap_13_.py",
+    "AddMutations/243AddGate_rxx_inGap_13_.py",
+    "AddMutations/260AddGate_swap_inGap_14_.py"
+   ],
+   "no": 388,
+   "width": 0,
+   "error": 0
+  }
+ },
+ "b40": {
+  "1": {
+   "operator": [],
+   "state": [],
+   "no": 341,
+   "width": 0,
+   "error": 0
+  },
+  "2": {
+   "operator": [],
+   "state": [],
+   "no": 341,
+   "width": 0,
+   "error": 0
+  },
+  "3": {
+   "operator": [],
+   "state": [],
+   "no": 341,
+   "width": 0,
+   "error": 0
+  }
+ },
+ "b43": {
+  "1": {
+   "operator": [],
+   "state": [
+    "AddMutations/32AddGate_swap_inGap_2_.py",
+    "AddMutations/64AddGate_y_inGap_4_.py",
+    "AddMutations/83AddGate_y_inGap_5_.py"
+   ],
+   "no": 111,
+   "width": 0,
+   "error": 0
+  },
+  "2": {
+   "operator": [],
+   "state": [
+    "AddMutations/32AddGate_swap_inGap_2_.py",
+    "AddMutations/64AddGate_y_inGap_4_.py",
+    "AddMutations/83AddGate_y_inGap_5_.py"
+   ],
+   "no": 111,
+   "width": 0,
+   "error": 0
+  },
+  "3": {
+   "operator": [
+    "AddMutations/34AddGate_rxx_inGap_2_.py"
+   ],
+   "state": [
+    "AddMutations/32AddGate_swap_inGap_2_.py",
+    "AddMutations/64AddGate_y_inGap_4_.py",
+    "AddMutations/83AddGate_y_inGap_5_.py"
+   ],
+   "no": 110,
+   "width": 0,
+   "error": 0
+  }
+ }
+}

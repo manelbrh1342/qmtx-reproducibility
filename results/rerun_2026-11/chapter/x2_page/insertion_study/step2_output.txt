@@ -1,0 +1,9 @@
+mutants per circuit (Muskit executed insertions, qtest insertions): {'bell': (68, 36), 'qrng': (114, 60), 'ghz': (114, 76), 'dj': (190, 136), 'grover': (238, 156), 'qft': (133, 184), 'param': (36, 15), 'shor': (247, 440), 'vqc': (285, 312)}
+Muskit executed insertions: 1425  identity: 192  same gate as a qtest insertion at the same place (up to phase): 590
+qtest insertions: 1415
+beh_strong killed: Muskit 831/1425, qtest 1072/1415 | positions: both 61, Muskit-only 0, qtest-only 5, none 0 | Muskit kills at positions qtest kills nothing: 0
+beh_weak   killed: Muskit 175/1425, qtest 222/1415 | positions: both 25, Muskit-only 0, qtest-only 6, none 35 | Muskit kills at positions qtest kills nothing: 0
+op_strong  killed: Muskit 1233/1425, qtest 1415/1415 | positions: both 61, Muskit-only 0, qtest-only 5, none 0 | Muskit kills at positions qtest kills nothing: 0
+op_weak    killed: Muskit 653/1425, qtest 785/1415 | positions: both 58, Muskit-only 1, qtest-only 6, none 1 | Muskit kills at positions qtest kills nothing: 1
+    Muskit-only: ('param', 2, ['sx on q[0]'])
+

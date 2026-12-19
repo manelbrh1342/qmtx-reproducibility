@@ -1,0 +1,1487 @@
+{
+  "tests/benchmarks/test_mqt_qpeinexact_3.py::test_mqt_qpeinexact_3": {
+    "test_kind": "behavioural",
+    "test_kind_evidence": [],
+    "total_generated": 350,
+    "filtered_out": 81,
+    "excluded_breakdown": {
+      "input_masked": 72,
+      "equivalent_circuit": 4,
+      "duplicate": 5
+    },
+    "executed": 269,
+    "killed": 86,
+    "raw_score": 0.24571428571428572,
+    "effective_score": 0.31970260223048325,
+    "survived": [
+      {
+        "operator": "deletion",
+        "location": 1,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "deletion",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "deletion",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "deletion",
+        "location": 6,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "deletion",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "replacement",
+        "location": 0,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "replacement",
+        "location": 1,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 1,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 1,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "replacement",
+        "location": 1,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 1,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 1,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 1,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 1,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 3,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "replacement",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "replacement",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "replacement",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "replacement",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "replacement",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "replacement",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "replacement",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "replacement",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "replacement",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "replacement",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "replacement",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "replacement",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "replacement",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "replacement",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "replacement",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "replacement",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "replacement",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "replacement",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "replacement",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "replacement",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "replacement",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "replacement",
+        "location": 6,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 6,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 6,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "replacement",
+        "location": 6,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 6,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 6,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "replacement",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "replacement",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "replacement",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "replacement",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "replacement",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "replacement",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "replacement",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "replacement",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "replacement",
+        "location": 8,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "param_negation",
+        "location": 3,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "param_negation",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "param_negation",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "param_perturbation",
+        "location": 3,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "param_perturbation",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "param_perturbation",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 0,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 0,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 0,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 0,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 0,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 1,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 1,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 1,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 1,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 1,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 1,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 1,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 2,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 2,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 2,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 2,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 2,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 2,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 2,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 2,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 3,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 3,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 3,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 3,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 3,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 3,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 3,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 3,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 3,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 3,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 3,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 6,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 6,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 6,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 6,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 6,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 6,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 6,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 6,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 6,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 6,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 6,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 6,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 6,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 6,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 6,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 8,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 8,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 8,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 8,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 8,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 8,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 8,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 8,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 8,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 8,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 8,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 8,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 8,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 8,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 8,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 9,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 9,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 9,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 9,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 9,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 9,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 9,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 9,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 9,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 9,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 9,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 9,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 9,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 9,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 9,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 9,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "control_flip",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      },
+      {
+        "operator": "control_flip",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_fully_blind",
+        "explanation": "This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).",
+        "suggestion": "Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance."
+      }
+    ],
+    "twins_copied": 58,
+    "tested": 269,
+    "stop_reason": null,
+    "eff_range": null
+  }
+}

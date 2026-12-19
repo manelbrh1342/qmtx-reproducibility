@@ -1,0 +1,1469 @@
+[*] Start mutation process:
+   - targets: bench.circuits_src.ghz
+   - tests: bench.qmutpy_tests.test_ghz_operator_strong
+[*] 1 tests passed:
+   - bench.qmutpy_tests.test_ghz_operator_strong [0.00000 s]
+[*] Start mutants generation and execution:
+   - [#   1] QGD bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+  2: 
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+- 6:     qc.h(0)
++ 6:     pass
+  7:     qc.cx(0, 1)
+  8:     qc.cx(1, 2)
+  9:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#   2] QGD bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+  6:     qc.h(0)
+- 7:     qc.cx(0, 1)
++ 7:     pass
+  8:     qc.cx(1, 2)
+  9:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#   3] QGD bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+  6:     qc.h(0)
+  7:     qc.cx(0, 1)
+- 8:     qc.cx(1, 2)
++ 8:     pass
+  9:     return qc
+--------------------------------------------------------------------------------
+[0.00232 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#   4] QGI bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     qc.cx(1, 2)
+- 9:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     __qmutpy_qgi_func__(qc, 0)
++  7:     qc.cx(0, 1)
++  8:     qc.cx(1, 2)
++  9:     return qc
++ 10: def __qmutpy_qgi_func__(circ, qubit):
++ 11:     circ.h(qubit)
++ 12:     circ.x(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#   5] QGI bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     qc.cx(1, 2)
+- 9:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     __qmutpy_qgi_func__(qc, 0)
++  7:     qc.cx(0, 1)
++  8:     qc.cx(1, 2)
++  9:     return qc
++ 10: def __qmutpy_qgi_func__(circ, qubit):
++ 11:     circ.h(qubit)
++ 12:     circ.y(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#   6] QGI bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     qc.cx(1, 2)
+- 9:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     __qmutpy_qgi_func__(qc, 0)
++  7:     qc.cx(0, 1)
++  8:     qc.cx(1, 2)
++  9:     return qc
++ 10: def __qmutpy_qgi_func__(circ, qubit):
++ 11:     circ.h(qubit)
++ 12:     circ.sdg(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#   7] QGI bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     qc.cx(1, 2)
+- 9:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     __qmutpy_qgi_func__(qc, 0)
++  7:     qc.cx(0, 1)
++  8:     qc.cx(1, 2)
++  9:     return qc
++ 10: def __qmutpy_qgi_func__(circ, qubit):
++ 11:     circ.h(qubit)
++ 12:     circ.s(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#   8] QGI bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     qc.cx(1, 2)
+- 9:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     __qmutpy_qgi_func__(qc, 0)
++  7:     qc.cx(0, 1)
++  8:     qc.cx(1, 2)
++  9:     return qc
++ 10: def __qmutpy_qgi_func__(circ, qubit):
++ 11:     circ.h(qubit)
++ 12:     circ.z(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#   9] QGI bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     qc.cx(1, 2)
+- 9:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     __qmutpy_qgi_func__(qc, 0)
++  7:     qc.cx(0, 1)
++  8:     qc.cx(1, 2)
++  9:     return qc
++ 10: def __qmutpy_qgi_func__(circ, qubit):
++ 11:     circ.h(qubit)
++ 12:     circ.id(qubit)
+--------------------------------------------------------------------------------
+[0.01600 s] survived
+   - [#  10] QGI bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     qc.cx(1, 2)
+- 9:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     __qmutpy_qgi_func__(qc, 0)
++  7:     qc.cx(0, 1)
++  8:     qc.cx(1, 2)
++  9:     return qc
++ 10: def __qmutpy_qgi_func__(circ, qubit):
++ 11:     circ.h(qubit)
++ 12:     circ.i(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  11] QGI bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     qc.cx(1, 2)
+- 9:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     __qmutpy_qgi_func__(qc, 0)
++  7:     qc.cx(0, 1)
++  8:     qc.cx(1, 2)
++  9:     return qc
++ 10: def __qmutpy_qgi_func__(circ, qubit):
++ 11:     circ.h(qubit)
++ 12:     circ.sx(qubit)
++ 13: def __qmutpy_qgi_func__(circ, qubit):
++ 14:     circ.h(qubit)
++ 15:     circ.sx(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  12] QGI bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     qc.cx(1, 2)
+- 9:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     __qmutpy_qgi_func__(qc, 0)
++  7:     qc.cx(0, 1)
++  8:     qc.cx(1, 2)
++  9:     return qc
++ 10: def __qmutpy_qgi_func__(circ, qubit):
++ 11:     circ.h(qubit)
++ 12:     circ.tdg(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  13] QGI bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     qc.cx(1, 2)
+- 9:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     __qmutpy_qgi_func__(qc, 0)
++  7:     qc.cx(0, 1)
++  8:     qc.cx(1, 2)
++  9:     return qc
++ 10: def __qmutpy_qgi_func__(circ, qubit):
++ 11:     circ.h(qubit)
++ 12:     circ.t(qubit)
+--------------------------------------------------------------------------------
+[0.00070 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  14] QGI bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     qc.cx(1, 2)
+- 9:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     __qmutpy_qgi_func__(qc, 0)
++  7:     qc.cx(0, 1)
++  8:     qc.cx(1, 2)
++  9:     return qc
++ 10: def __qmutpy_qgi_func__(circ, qubit):
++ 11:     circ.h(qubit)
++ 12:     circ.h(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  15] QGI bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     qc.cx(1, 2)
+- 9:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     qc.h(0)
++  7:     __qmutpy_qgi_func__(qc, 0, 1)
++  8:     qc.cx(1, 2)
++  9:     return qc
++ 10: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 11:     circ.cx(arg1, arg2)
++ 12:     circ.rz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  16] QGI bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     qc.cx(1, 2)
+- 9:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     qc.h(0)
++  7:     __qmutpy_qgi_func__(qc, 0, 1)
++  8:     qc.cx(1, 2)
++  9:     return qc
++ 10: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 11:     circ.cx(arg1, arg2)
++ 12:     circ.cz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  17] QGI bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     qc.cx(1, 2)
+- 9:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     qc.h(0)
++  7:     __qmutpy_qgi_func__(qc, 0, 1)
++  8:     qc.cx(1, 2)
++  9:     return qc
++ 10: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 11:     circ.cx(arg1, arg2)
++ 12:     circ.iswap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  18] QGI bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     qc.cx(1, 2)
+- 9:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     qc.h(0)
++  7:     __qmutpy_qgi_func__(qc, 0, 1)
++  8:     qc.cx(1, 2)
++  9:     return qc
++ 10: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 11:     circ.cx(arg1, arg2)
++ 12:     circ.p(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00070 s] survived
+   - [#  19] QGI bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     qc.cx(1, 2)
+- 9:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     qc.h(0)
++  7:     __qmutpy_qgi_func__(qc, 0, 1)
++  8:     qc.cx(1, 2)
++  9:     return qc
++ 10: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 11:     circ.cx(arg1, arg2)
++ 12:     circ.swap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00548 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  20] QGI bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     qc.cx(1, 2)
+- 9:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     qc.h(0)
++  7:     __qmutpy_qgi_func__(qc, 0, 1)
++  8:     qc.cx(1, 2)
++  9:     return qc
++ 10: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 11:     circ.cx(arg1, arg2)
++ 12:     circ.rx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  21] QGI bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     qc.cx(1, 2)
+- 9:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     qc.h(0)
++  7:     __qmutpy_qgi_func__(qc, 0, 1)
++  8:     qc.cx(1, 2)
++  9:     return qc
++ 10: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 11:     circ.cx(arg1, arg2)
++ 12:     circ.cx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  22] QGI bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     qc.cx(1, 2)
+- 9:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     qc.h(0)
++  7:     __qmutpy_qgi_func__(qc, 0, 1)
++  8:     qc.cx(1, 2)
++  9:     return qc
++ 10: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 11:     circ.cx(arg1, arg2)
++ 12:     circ.csx(arg1, arg2)
++ 13: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 14:     circ.cx(arg1, arg2)
++ 15:     circ.csx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  23] QGI bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     qc.cx(1, 2)
+- 9:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     qc.h(0)
++  7:     __qmutpy_qgi_func__(qc, 0, 1)
++  8:     qc.cx(1, 2)
++  9:     return qc
++ 10: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 11:     circ.cx(arg1, arg2)
++ 12:     circ.cy(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  24] QGI bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     qc.cx(1, 2)
+- 9:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     qc.h(0)
++  7:     __qmutpy_qgi_func__(qc, 0, 1)
++  8:     qc.cx(1, 2)
++  9:     return qc
++ 10: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 11:     circ.cx(arg1, arg2)
++ 12:     circ.dcx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.01658 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  25] QGI bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     qc.cx(1, 2)
+- 9:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     qc.h(0)
++  7:     __qmutpy_qgi_func__(qc, 0, 1)
++  8:     qc.cx(1, 2)
++  9:     return qc
++ 10: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 11:     circ.cx(arg1, arg2)
++ 12:     circ.ch(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00168 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  26] QGI bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     qc.cx(1, 2)
+- 9:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     qc.h(0)
++  7:     __qmutpy_qgi_func__(qc, 0, 1)
++  8:     qc.cx(1, 2)
++  9:     return qc
++ 10: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 11:     circ.cx(arg1, arg2)
++ 12:     circ.ms(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] incompetent
+   - [#  27] QGI bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     qc.cx(1, 2)
+- 9:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     qc.h(0)
++  7:     __qmutpy_qgi_func__(qc, 0, 1)
++  8:     qc.cx(1, 2)
++  9:     return qc
++ 10: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 11:     circ.cx(arg1, arg2)
++ 12:     circ.ry(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  28] QGI bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     qc.cx(1, 2)
+- 9:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     qc.h(0)
++  7:     qc.cx(0, 1)
++  8:     __qmutpy_qgi_func__(qc, 1, 2)
++  9:     return qc
++ 10: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 11:     circ.cx(arg1, arg2)
++ 12:     circ.rz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  29] QGI bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     qc.cx(1, 2)
+- 9:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     qc.h(0)
++  7:     qc.cx(0, 1)
++  8:     __qmutpy_qgi_func__(qc, 1, 2)
++  9:     return qc
++ 10: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 11:     circ.cx(arg1, arg2)
++ 12:     circ.cz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00311 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  30] QGI bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     qc.cx(1, 2)
+- 9:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     qc.h(0)
++  7:     qc.cx(0, 1)
++  8:     __qmutpy_qgi_func__(qc, 1, 2)
++  9:     return qc
++ 10: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 11:     circ.cx(arg1, arg2)
++ 12:     circ.iswap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  31] QGI bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     qc.cx(1, 2)
+- 9:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     qc.h(0)
++  7:     qc.cx(0, 1)
++  8:     __qmutpy_qgi_func__(qc, 1, 2)
++  9:     return qc
++ 10: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 11:     circ.cx(arg1, arg2)
++ 12:     circ.p(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  32] QGI bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     qc.cx(1, 2)
+- 9:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     qc.h(0)
++  7:     qc.cx(0, 1)
++  8:     __qmutpy_qgi_func__(qc, 1, 2)
++  9:     return qc
++ 10: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 11:     circ.cx(arg1, arg2)
++ 12:     circ.swap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.01376 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  33] QGI bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     qc.cx(1, 2)
+- 9:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     qc.h(0)
++  7:     qc.cx(0, 1)
++  8:     __qmutpy_qgi_func__(qc, 1, 2)
++  9:     return qc
++ 10: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 11:     circ.cx(arg1, arg2)
++ 12:     circ.rx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  34] QGI bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     qc.cx(1, 2)
+- 9:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     qc.h(0)
++  7:     qc.cx(0, 1)
++  8:     __qmutpy_qgi_func__(qc, 1, 2)
++  9:     return qc
++ 10: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 11:     circ.cx(arg1, arg2)
++ 12:     circ.cx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00201 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  35] QGI bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     qc.cx(1, 2)
+- 9:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     qc.h(0)
++  7:     qc.cx(0, 1)
++  8:     __qmutpy_qgi_func__(qc, 1, 2)
++  9:     return qc
++ 10: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 11:     circ.cx(arg1, arg2)
++ 12:     circ.csx(arg1, arg2)
++ 13: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 14:     circ.cx(arg1, arg2)
++ 15:     circ.csx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00277 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  36] QGI bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     qc.cx(1, 2)
+- 9:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     qc.h(0)
++  7:     qc.cx(0, 1)
++  8:     __qmutpy_qgi_func__(qc, 1, 2)
++  9:     return qc
++ 10: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 11:     circ.cx(arg1, arg2)
++ 12:     circ.cy(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  37] QGI bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     qc.cx(1, 2)
+- 9:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     qc.h(0)
++  7:     qc.cx(0, 1)
++  8:     __qmutpy_qgi_func__(qc, 1, 2)
++  9:     return qc
++ 10: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 11:     circ.cx(arg1, arg2)
++ 12:     circ.dcx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  38] QGI bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     qc.cx(1, 2)
+- 9:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     qc.h(0)
++  7:     qc.cx(0, 1)
++  8:     __qmutpy_qgi_func__(qc, 1, 2)
++  9:     return qc
++ 10: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 11:     circ.cx(arg1, arg2)
++ 12:     circ.ch(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  39] QGI bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     qc.cx(1, 2)
+- 9:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     qc.h(0)
++  7:     qc.cx(0, 1)
++  8:     __qmutpy_qgi_func__(qc, 1, 2)
++  9:     return qc
++ 10: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 11:     circ.cx(arg1, arg2)
++ 12:     circ.ms(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] incompetent
+   - [#  40] QGI bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     qc.cx(1, 2)
+- 9:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     qc.h(0)
++  7:     qc.cx(0, 1)
++  8:     __qmutpy_qgi_func__(qc, 1, 2)
++  9:     return qc
++ 10: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 11:     circ.cx(arg1, arg2)
++ 12:     circ.ry(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  41] QGR bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+  2: 
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+- 6:     qc.h(0)
++ 6:     qc.x(0)
+  7:     qc.cx(0, 1)
+  8:     qc.cx(1, 2)
+  9:     return qc
+--------------------------------------------------------------------------------
+[0.00212 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  42] QGR bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+  2: 
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+- 6:     qc.h(0)
++ 6:     qc.y(0)
+  7:     qc.cx(0, 1)
+  8:     qc.cx(1, 2)
+  9:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  43] QGR bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+  2: 
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+- 6:     qc.h(0)
++ 6:     qc.sdg(0)
+  7:     qc.cx(0, 1)
+  8:     qc.cx(1, 2)
+  9:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  44] QGR bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+  2: 
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+- 6:     qc.h(0)
++ 6:     qc.s(0)
+  7:     qc.cx(0, 1)
+  8:     qc.cx(1, 2)
+  9:     return qc
+--------------------------------------------------------------------------------
+[0.00055 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  45] QGR bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+  2: 
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+- 6:     qc.h(0)
++ 6:     qc.z(0)
+  7:     qc.cx(0, 1)
+  8:     qc.cx(1, 2)
+  9:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  46] QGR bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+  2: 
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+- 6:     qc.h(0)
++ 6:     qc.id(0)
+  7:     qc.cx(0, 1)
+  8:     qc.cx(1, 2)
+  9:     return qc
+--------------------------------------------------------------------------------
+[0.00201 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  47] QGR bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+  2: 
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+- 6:     qc.h(0)
++ 6:     qc.i(0)
+  7:     qc.cx(0, 1)
+  8:     qc.cx(1, 2)
+  9:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  48] QGR bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+  2: 
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+- 6:     qc.h(0)
++ 6:     qc.sx(0)
+  7:     qc.cx(0, 1)
+  8:     qc.cx(1, 2)
+  9:     return qc
+--------------------------------------------------------------------------------
+[0.00709 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  49] QGR bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+  2: 
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+- 6:     qc.h(0)
++ 6:     qc.tdg(0)
+  7:     qc.cx(0, 1)
+  8:     qc.cx(1, 2)
+  9:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  50] QGR bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+  2: 
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+- 6:     qc.h(0)
++ 6:     qc.t(0)
+  7:     qc.cx(0, 1)
+  8:     qc.cx(1, 2)
+  9:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  51] QGR bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+  6:     qc.h(0)
+- 7:     qc.cx(0, 1)
++ 7:     qc.rz(0, 1)
+  8:     qc.cx(1, 2)
+  9:     return qc
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  52] QGR bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+  6:     qc.h(0)
+- 7:     qc.cx(0, 1)
++ 7:     qc.cz(0, 1)
+  8:     qc.cx(1, 2)
+  9:     return qc
+--------------------------------------------------------------------------------
+[0.00150 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  53] QGR bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+  6:     qc.h(0)
+- 7:     qc.cx(0, 1)
++ 7:     qc.iswap(0, 1)
+  8:     qc.cx(1, 2)
+  9:     return qc
+--------------------------------------------------------------------------------
+[0.00202 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  54] QGR bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+  6:     qc.h(0)
+- 7:     qc.cx(0, 1)
++ 7:     qc.p(0, 1)
+  8:     qc.cx(1, 2)
+  9:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  55] QGR bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+  6:     qc.h(0)
+- 7:     qc.cx(0, 1)
++ 7:     qc.swap(0, 1)
+  8:     qc.cx(1, 2)
+  9:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  56] QGR bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+  6:     qc.h(0)
+- 7:     qc.cx(0, 1)
++ 7:     qc.rx(0, 1)
+  8:     qc.cx(1, 2)
+  9:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  57] QGR bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+  6:     qc.h(0)
+- 7:     qc.cx(0, 1)
++ 7:     qc.csx(0, 1)
+  8:     qc.cx(1, 2)
+  9:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  58] QGR bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+  6:     qc.h(0)
+- 7:     qc.cx(0, 1)
++ 7:     qc.cy(0, 1)
+  8:     qc.cx(1, 2)
+  9:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  59] QGR bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+  6:     qc.h(0)
+- 7:     qc.cx(0, 1)
++ 7:     qc.dcx(0, 1)
+  8:     qc.cx(1, 2)
+  9:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  60] QGR bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+  6:     qc.h(0)
+- 7:     qc.cx(0, 1)
++ 7:     qc.ch(0, 1)
+  8:     qc.cx(1, 2)
+  9:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  61] QGR bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+  6:     qc.h(0)
+- 7:     qc.cx(0, 1)
++ 7:     qc.ms(0, 1)
+  8:     qc.cx(1, 2)
+  9:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] incompetent
+   - [#  62] QGR bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+  3: 
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+  6:     qc.h(0)
+- 7:     qc.cx(0, 1)
++ 7:     qc.ry(0, 1)
+  8:     qc.cx(1, 2)
+  9:     return qc
+--------------------------------------------------------------------------------
+[0.01620 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  63] QGR bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+  6:     qc.h(0)
+  7:     qc.cx(0, 1)
+- 8:     qc.cx(1, 2)
++ 8:     qc.rz(1, 2)
+  9:     return qc
+--------------------------------------------------------------------------------
+[0.01562 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  64] QGR bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+  6:     qc.h(0)
+  7:     qc.cx(0, 1)
+- 8:     qc.cx(1, 2)
++ 8:     qc.cz(1, 2)
+  9:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  65] QGR bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+  6:     qc.h(0)
+  7:     qc.cx(0, 1)
+- 8:     qc.cx(1, 2)
++ 8:     qc.iswap(1, 2)
+  9:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  66] QGR bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+  6:     qc.h(0)
+  7:     qc.cx(0, 1)
+- 8:     qc.cx(1, 2)
++ 8:     qc.p(1, 2)
+  9:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  67] QGR bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+  6:     qc.h(0)
+  7:     qc.cx(0, 1)
+- 8:     qc.cx(1, 2)
++ 8:     qc.swap(1, 2)
+  9:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  68] QGR bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+  6:     qc.h(0)
+  7:     qc.cx(0, 1)
+- 8:     qc.cx(1, 2)
++ 8:     qc.rx(1, 2)
+  9:     return qc
+--------------------------------------------------------------------------------
+[0.00048 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  69] QGR bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+  6:     qc.h(0)
+  7:     qc.cx(0, 1)
+- 8:     qc.cx(1, 2)
++ 8:     qc.csx(1, 2)
+  9:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  70] QGR bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+  6:     qc.h(0)
+  7:     qc.cx(0, 1)
+- 8:     qc.cx(1, 2)
++ 8:     qc.cy(1, 2)
+  9:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  71] QGR bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+  6:     qc.h(0)
+  7:     qc.cx(0, 1)
+- 8:     qc.cx(1, 2)
++ 8:     qc.dcx(1, 2)
+  9:     return qc
+--------------------------------------------------------------------------------
+[0.00201 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  72] QGR bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+  6:     qc.h(0)
+  7:     qc.cx(0, 1)
+- 8:     qc.cx(1, 2)
++ 8:     qc.ch(1, 2)
+  9:     return qc
+--------------------------------------------------------------------------------
+[0.00499 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  73] QGR bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+  6:     qc.h(0)
+  7:     qc.cx(0, 1)
+- 8:     qc.cx(1, 2)
++ 8:     qc.ms(1, 2)
+  9:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] incompetent
+   - [#  74] QGR bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+  4: def build():
+  5:     qc = QuantumCircuit(3)
+  6:     qc.h(0)
+  7:     qc.cx(0, 1)
+- 8:     qc.cx(1, 2)
++ 8:     qc.ry(1, 2)
+  9:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  75] QMI bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     qc.cx(1, 2)
+- 9:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     __qmutpy_qmi_func__(qc, 0)
++  7:     qc.cx(0, 1)
++  8:     qc.cx(1, 2)
++  9:     return qc
++ 10: def __qmutpy_qmi_func__(circ, qubit):
++ 11:     circ.x(qubit)
++ 12:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 13:     circ.add_register(measur_cr)
++ 14:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  76] QMI bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     qc.cx(1, 2)
+- 9:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     qc.h(0)
++  7:     __qmutpy_qmi_func__(qc, 0)
++  8:     qc.cx(1, 2)
++  9:     return qc
++ 10: def __qmutpy_qmi_func__(circ, qubit):
++ 11:     circ.x(qubit)
++ 12:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 13:     circ.add_register(measur_cr)
++ 14:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00091 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+   - [#  77] QMI bench.circuits_src.ghz: 
+--------------------------------------------------------------------------------
+- 1: from qiskit import QuantumCircuit
+- 2: 
+- 3: 
+- 4: def build():
+- 5:     qc = QuantumCircuit(3)
+- 6:     qc.h(0)
+- 7:     qc.cx(0, 1)
+- 8:     qc.cx(1, 2)
+- 9:     return qc
++  1: from qiskit import QuantumCircuit
++  2: 
++  3: 
++  4: def build():
++  5:     qc = QuantumCircuit(3)
++  6:     qc.h(0)
++  7:     qc.cx(0, 1)
++  8:     __qmutpy_qmi_func__(qc, 1)
++  9:     return qc
++ 10: def __qmutpy_qmi_func__(circ, qubit):
++ 11:     circ.x(qubit)
++ 12:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 13:     circ.add_register(measur_cr)
++ 14:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_ghz_operator_strong (bench.qmutpy_tests.test_ghz_operator_strong.T)
+[*] Mutation score [0.87427 s]: 91.8%
+   - all: 77
+   - killed: 67 (87.0%)
+   - survived: 6 (7.8%)
+   - incompetent: 4 (5.2%)
+   - timeout: 0 (0.0%)

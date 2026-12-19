@@ -1,0 +1,22 @@
+{
+  "tests/benchmarks/test_mqt_qaoa_5.py::test_mqt_qaoa_5": {
+    "test_kind": "behavioural",
+    "test_kind_evidence": [],
+    "total_generated": 1333,
+    "filtered_out": 127,
+    "excluded_breakdown": {
+      "equivalent_circuit": 12,
+      "input_masked": 110,
+      "duplicate": 5
+    },
+    "executed": 1206,
+    "killed": 1206,
+    "raw_score": 0.9047261815453863,
+    "effective_score": 1.0,
+    "survived": [],
+    "twins_copied": 563,
+    "tested": 1206,
+    "stop_reason": null,
+    "eff_range": null
+  }
+}

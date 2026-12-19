@@ -1,0 +1,29 @@
+.                                                                        [100%]
+=========================== qtest mutation summary ============================
+
+bench/qtest_tests/test_param_operator_strong.py::test_param_operator_strong
+  Test kind                    : operator
+      - compares full operators via Operator (line 3)
+    Only exact duplicates were filtered (the semantic filter assumes a behavioural test).
+  Mutant Accounting:
+    Total Generated            : 30
+    Filtered Out (Pre-Oracle)  : 1
+      - duplicate            : 1
+    Executed Mutants           : 29
+    Verdicts Copied (twins)    : 0
+
+  Results:
+    Killed Mutants             : 28
+    Survived Mutants           : 1
+
+  Mutation Scores:
+    Raw Mutation Score         : 93.3% (28 / 30)
+    Effective Mutation Score   : 96.6% (28 / 29)
+
+  Survived Mutants (from Executed Set):
+    By reason: global_phase: 1
+    - replacement at gate 1
+      Reason: global_phase
+      Explanation: This mutant differs from the original only by a global phase factor. Global phase is physically undetectable, so no measurement or assertion can distinguish these two circuits.
+      Suggestion: No action needed. This mutant is unkillable by physics: global phase cannot be observed.
+1 passed in 0.08s

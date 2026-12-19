@@ -1,0 +1,22 @@
+{
+  "tests/benchmarks/test_mqt_grover_3.py::test_mqt_grover_3": {
+    "test_kind": "behavioural",
+    "test_kind_evidence": [],
+    "total_generated": 814,
+    "filtered_out": 143,
+    "excluded_breakdown": {
+      "input_masked": 120,
+      "global_phase": 5,
+      "duplicate": 18
+    },
+    "executed": 671,
+    "killed": 671,
+    "raw_score": 0.8243243243243243,
+    "effective_score": 1.0,
+    "survived": [],
+    "twins_copied": 184,
+    "tested": 671,
+    "stop_reason": null,
+    "eff_range": null
+  }
+}

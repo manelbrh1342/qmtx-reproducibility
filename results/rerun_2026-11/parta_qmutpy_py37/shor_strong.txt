@@ -1,0 +1,927 @@
+[*] Start mutation process:
+   - targets: bench.circuits_src.shor
+   - tests: bench.qmutpy_tests.test_shor_strong
+[*] 1 tests passed:
+   - bench.qmutpy_tests.test_shor_strong [0.21264 s]
+[*] Start mutants generation and execution:
+   - [#   1] QGD bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     pass
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+--------------------------------------------------------------------------------
+[0.08034 s] killed by test_shor_strong (bench.qmutpy_tests.test_shor_strong.T)
+   - [#   2] QGD bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+  10:     qc.h(range(n_count))
+- 11:     qc.x(n_count)
++ 11:     pass
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+--------------------------------------------------------------------------------
+[0.10780 s] killed by test_shor_strong (bench.qmutpy_tests.test_shor_strong.T)
+   - [#   3] QGI bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     __qmutpy_qgi_func__(qc, range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+  16:     qft_inv = QFT(n_count, inverse=True).to_gate()
+  17:     qc.append(qft_inv, range(n_count))
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.y(qubit)
+--------------------------------------------------------------------------------
+[0.07911 s] killed by test_shor_strong (bench.qmutpy_tests.test_shor_strong.T)
+   - [#   4] QGI bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     __qmutpy_qgi_func__(qc, range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+  16:     qft_inv = QFT(n_count, inverse=True).to_gate()
+  17:     qc.append(qft_inv, range(n_count))
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.y(qubit)
+--------------------------------------------------------------------------------
+[0.07781 s] killed by test_shor_strong (bench.qmutpy_tests.test_shor_strong.T)
+   - [#   5] QGI bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     __qmutpy_qgi_func__(qc, range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+  16:     qft_inv = QFT(n_count, inverse=True).to_gate()
+  17:     qc.append(qft_inv, range(n_count))
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.y(qubit)
+--------------------------------------------------------------------------------
+[0.08032 s] killed by test_shor_strong (bench.qmutpy_tests.test_shor_strong.T)
+   - [#   6] QGI bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     __qmutpy_qgi_func__(qc, range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+  16:     qft_inv = QFT(n_count, inverse=True).to_gate()
+  17:     qc.append(qft_inv, range(n_count))
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.y(qubit)
+--------------------------------------------------------------------------------
+[0.09099 s] killed by test_shor_strong (bench.qmutpy_tests.test_shor_strong.T)
+   - [#   7] QGI bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     __qmutpy_qgi_func__(qc, range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+  16:     qft_inv = QFT(n_count, inverse=True).to_gate()
+  17:     qc.append(qft_inv, range(n_count))
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.y(qubit)
+--------------------------------------------------------------------------------
+[0.08232 s] killed by test_shor_strong (bench.qmutpy_tests.test_shor_strong.T)
+   - [#   8] QGI bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     __qmutpy_qgi_func__(qc, range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+  16:     qft_inv = QFT(n_count, inverse=True).to_gate()
+  17:     qc.append(qft_inv, range(n_count))
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.y(qubit)
+--------------------------------------------------------------------------------
+[0.08020 s] killed by test_shor_strong (bench.qmutpy_tests.test_shor_strong.T)
+   - [#   9] QGI bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     __qmutpy_qgi_func__(qc, range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+  16:     qft_inv = QFT(n_count, inverse=True).to_gate()
+  17:     qc.append(qft_inv, range(n_count))
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.y(qubit)
+--------------------------------------------------------------------------------
+[0.09519 s] killed by test_shor_strong (bench.qmutpy_tests.test_shor_strong.T)
+   - [#  10] QGI bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     __qmutpy_qgi_func__(qc, range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+  16:     qft_inv = QFT(n_count, inverse=True).to_gate()
+  17:     qc.append(qft_inv, range(n_count))
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.y(qubit)
++ 22: def __qmutpy_qgi_func__(circ, qubit):
++ 23:     circ.h(qubit)
++ 24:     circ.y(qubit)
+--------------------------------------------------------------------------------
+[0.06406 s] killed by test_shor_strong (bench.qmutpy_tests.test_shor_strong.T)
+   - [#  11] QGI bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     __qmutpy_qgi_func__(qc, range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+  16:     qft_inv = QFT(n_count, inverse=True).to_gate()
+  17:     qc.append(qft_inv, range(n_count))
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.y(qubit)
+--------------------------------------------------------------------------------
+[0.06649 s] killed by test_shor_strong (bench.qmutpy_tests.test_shor_strong.T)
+   - [#  12] QGI bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     __qmutpy_qgi_func__(qc, range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+  16:     qft_inv = QFT(n_count, inverse=True).to_gate()
+  17:     qc.append(qft_inv, range(n_count))
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.y(qubit)
+--------------------------------------------------------------------------------
+[0.08333 s] killed by test_shor_strong (bench.qmutpy_tests.test_shor_strong.T)
+   - [#  13] QGI bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     __qmutpy_qgi_func__(qc, range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+  16:     qft_inv = QFT(n_count, inverse=True).to_gate()
+  17:     qc.append(qft_inv, range(n_count))
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.y(qubit)
+--------------------------------------------------------------------------------
+[0.08345 s] killed by test_shor_strong (bench.qmutpy_tests.test_shor_strong.T)
+   - [#  14] QGI bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     __qmutpy_qgi_func__(qc, range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+  16:     qft_inv = QFT(n_count, inverse=True).to_gate()
+  17:     qc.append(qft_inv, range(n_count))
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.y(qubit)
+--------------------------------------------------------------------------------
+[0.08335 s] killed by test_shor_strong (bench.qmutpy_tests.test_shor_strong.T)
+   - [#  15] QGI bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     __qmutpy_qgi_func__(qc, range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+  16:     qft_inv = QFT(n_count, inverse=True).to_gate()
+  17:     qc.append(qft_inv, range(n_count))
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.y(qubit)
+--------------------------------------------------------------------------------
+[0.08258 s] killed by test_shor_strong (bench.qmutpy_tests.test_shor_strong.T)
+   - [#  16] QGI bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     __qmutpy_qgi_func__(qc, range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+  16:     qft_inv = QFT(n_count, inverse=True).to_gate()
+  17:     qc.append(qft_inv, range(n_count))
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.y(qubit)
+--------------------------------------------------------------------------------
+[0.07442 s] killed by test_shor_strong (bench.qmutpy_tests.test_shor_strong.T)
+   - [#  17] QGI bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+  10:     qc.h(range(n_count))
+- 11:     qc.x(n_count)
++ 11:     __qmutpy_qgi_func__(qc, n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+  16:     qft_inv = QFT(n_count, inverse=True).to_gate()
+  17:     qc.append(qft_inv, range(n_count))
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.y(qubit)
+--------------------------------------------------------------------------------
+[0.11575 s] killed by test_shor_strong (bench.qmutpy_tests.test_shor_strong.T)
+   - [#  18] QGI bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+  10:     qc.h(range(n_count))
+- 11:     qc.x(n_count)
++ 11:     __qmutpy_qgi_func__(qc, n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+  16:     qft_inv = QFT(n_count, inverse=True).to_gate()
+  17:     qc.append(qft_inv, range(n_count))
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.tdg(qubit)
+--------------------------------------------------------------------------------
+[0.13357 s] survived
+   - [#  19] QGI bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+  10:     qc.h(range(n_count))
+- 11:     qc.x(n_count)
++ 11:     __qmutpy_qgi_func__(qc, n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+  16:     qft_inv = QFT(n_count, inverse=True).to_gate()
+  17:     qc.append(qft_inv, range(n_count))
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.h(qubit)
+--------------------------------------------------------------------------------
+[0.09384 s] killed by test_shor_strong (bench.qmutpy_tests.test_shor_strong.T)
+   - [#  20] QGI bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+  10:     qc.h(range(n_count))
+- 11:     qc.x(n_count)
++ 11:     __qmutpy_qgi_func__(qc, n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+  16:     qft_inv = QFT(n_count, inverse=True).to_gate()
+  17:     qc.append(qft_inv, range(n_count))
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.sdg(qubit)
+--------------------------------------------------------------------------------
+[0.10001 s] survived
+   - [#  21] QGI bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+  10:     qc.h(range(n_count))
+- 11:     qc.x(n_count)
++ 11:     __qmutpy_qgi_func__(qc, n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+  16:     qft_inv = QFT(n_count, inverse=True).to_gate()
+  17:     qc.append(qft_inv, range(n_count))
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.t(qubit)
+--------------------------------------------------------------------------------
+[0.09969 s] survived
+   - [#  22] QGI bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+  10:     qc.h(range(n_count))
+- 11:     qc.x(n_count)
++ 11:     __qmutpy_qgi_func__(qc, n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+  16:     qft_inv = QFT(n_count, inverse=True).to_gate()
+  17:     qc.append(qft_inv, range(n_count))
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.sx(qubit)
+--------------------------------------------------------------------------------
+[0.10229 s] killed by test_shor_strong (bench.qmutpy_tests.test_shor_strong.T)
+   - [#  23] QGI bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+  10:     qc.h(range(n_count))
+- 11:     qc.x(n_count)
++ 11:     __qmutpy_qgi_func__(qc, n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+  16:     qft_inv = QFT(n_count, inverse=True).to_gate()
+  17:     qc.append(qft_inv, range(n_count))
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.s(qubit)
+--------------------------------------------------------------------------------
+[0.09999 s] survived
+   - [#  24] QGI bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+  10:     qc.h(range(n_count))
+- 11:     qc.x(n_count)
++ 11:     __qmutpy_qgi_func__(qc, n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+  16:     qft_inv = QFT(n_count, inverse=True).to_gate()
+  17:     qc.append(qft_inv, range(n_count))
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.id(qubit)
++ 22: def __qmutpy_qgi_func__(circ, qubit):
++ 23:     circ.x(qubit)
++ 24:     circ.id(qubit)
+--------------------------------------------------------------------------------
+[0.10121 s] survived
+   - [#  25] QGI bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+  10:     qc.h(range(n_count))
+- 11:     qc.x(n_count)
++ 11:     __qmutpy_qgi_func__(qc, n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+  16:     qft_inv = QFT(n_count, inverse=True).to_gate()
+  17:     qc.append(qft_inv, range(n_count))
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.z(qubit)
+--------------------------------------------------------------------------------
+[0.14272 s] survived
+   - [#  26] QGI bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+  10:     qc.h(range(n_count))
+- 11:     qc.x(n_count)
++ 11:     __qmutpy_qgi_func__(qc, n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+  16:     qft_inv = QFT(n_count, inverse=True).to_gate()
+  17:     qc.append(qft_inv, range(n_count))
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.x(qubit)
+--------------------------------------------------------------------------------
+[0.09393 s] killed by test_shor_strong (bench.qmutpy_tests.test_shor_strong.T)
+   - [#  27] QGI bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+  10:     qc.h(range(n_count))
+- 11:     qc.x(n_count)
++ 11:     __qmutpy_qgi_func__(qc, n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+  16:     qft_inv = QFT(n_count, inverse=True).to_gate()
+  17:     qc.append(qft_inv, range(n_count))
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.i(qubit)
+--------------------------------------------------------------------------------
+[0.10015 s] survived
+   - [#  28] QGR bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     qc.y(range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+--------------------------------------------------------------------------------
+[0.07220 s] killed by test_shor_strong (bench.qmutpy_tests.test_shor_strong.T)
+   - [#  29] QGR bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     qc.y(range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+--------------------------------------------------------------------------------
+[0.07345 s] killed by test_shor_strong (bench.qmutpy_tests.test_shor_strong.T)
+   - [#  30] QGR bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     qc.y(range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+--------------------------------------------------------------------------------
+[0.08199 s] killed by test_shor_strong (bench.qmutpy_tests.test_shor_strong.T)
+   - [#  31] QGR bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     qc.y(range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+--------------------------------------------------------------------------------
+[0.07735 s] killed by test_shor_strong (bench.qmutpy_tests.test_shor_strong.T)
+   - [#  32] QGR bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     qc.y(range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+--------------------------------------------------------------------------------
+[0.06902 s] killed by test_shor_strong (bench.qmutpy_tests.test_shor_strong.T)
+   - [#  33] QGR bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     qc.y(range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+--------------------------------------------------------------------------------
+[0.07672 s] killed by test_shor_strong (bench.qmutpy_tests.test_shor_strong.T)
+   - [#  34] QGR bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     qc.y(range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+--------------------------------------------------------------------------------
+[0.09913 s] killed by test_shor_strong (bench.qmutpy_tests.test_shor_strong.T)
+   - [#  35] QGR bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     qc.y(range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+--------------------------------------------------------------------------------
+[0.07177 s] killed by test_shor_strong (bench.qmutpy_tests.test_shor_strong.T)
+   - [#  36] QGR bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     qc.y(range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+--------------------------------------------------------------------------------
+[0.08334 s] killed by test_shor_strong (bench.qmutpy_tests.test_shor_strong.T)
+   - [#  37] QGR bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     qc.y(range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+--------------------------------------------------------------------------------
+[0.07830 s] killed by test_shor_strong (bench.qmutpy_tests.test_shor_strong.T)
+   - [#  38] QGR bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     qc.y(range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+--------------------------------------------------------------------------------
+[0.06824 s] killed by test_shor_strong (bench.qmutpy_tests.test_shor_strong.T)
+   - [#  39] QGR bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     qc.y(range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+--------------------------------------------------------------------------------
+[0.08277 s] killed by test_shor_strong (bench.qmutpy_tests.test_shor_strong.T)
+   - [#  40] QGR bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     qc.y(range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+--------------------------------------------------------------------------------
+[0.08041 s] killed by test_shor_strong (bench.qmutpy_tests.test_shor_strong.T)
+   - [#  41] QGR bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+  10:     qc.h(range(n_count))
+- 11:     qc.x(n_count)
++ 11:     qc.y(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+--------------------------------------------------------------------------------
+[0.10095 s] survived
+   - [#  42] QGR bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+  10:     qc.h(range(n_count))
+- 11:     qc.x(n_count)
++ 11:     qc.tdg(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+--------------------------------------------------------------------------------
+[0.10072 s] killed by test_shor_strong (bench.qmutpy_tests.test_shor_strong.T)
+   - [#  43] QGR bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+  10:     qc.h(range(n_count))
+- 11:     qc.x(n_count)
++ 11:     qc.h(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+--------------------------------------------------------------------------------
+[0.10258 s] killed by test_shor_strong (bench.qmutpy_tests.test_shor_strong.T)
+   - [#  44] QGR bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+  10:     qc.h(range(n_count))
+- 11:     qc.x(n_count)
++ 11:     qc.sdg(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+--------------------------------------------------------------------------------
+[0.10975 s] killed by test_shor_strong (bench.qmutpy_tests.test_shor_strong.T)
+   - [#  45] QGR bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+  10:     qc.h(range(n_count))
+- 11:     qc.x(n_count)
++ 11:     qc.t(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+--------------------------------------------------------------------------------
+[0.10015 s] killed by test_shor_strong (bench.qmutpy_tests.test_shor_strong.T)
+   - [#  46] QGR bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+  10:     qc.h(range(n_count))
+- 11:     qc.x(n_count)
++ 11:     qc.sx(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+--------------------------------------------------------------------------------
+[0.10156 s] killed by test_shor_strong (bench.qmutpy_tests.test_shor_strong.T)
+   - [#  47] QGR bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+  10:     qc.h(range(n_count))
+- 11:     qc.x(n_count)
++ 11:     qc.s(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+--------------------------------------------------------------------------------
+[0.10088 s] killed by test_shor_strong (bench.qmutpy_tests.test_shor_strong.T)
+   - [#  48] QGR bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+  10:     qc.h(range(n_count))
+- 11:     qc.x(n_count)
++ 11:     qc.id(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+--------------------------------------------------------------------------------
+[0.09307 s] killed by test_shor_strong (bench.qmutpy_tests.test_shor_strong.T)
+   - [#  49] QGR bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+  10:     qc.h(range(n_count))
+- 11:     qc.x(n_count)
++ 11:     qc.z(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+--------------------------------------------------------------------------------
+[0.10204 s] killed by test_shor_strong (bench.qmutpy_tests.test_shor_strong.T)
+   - [#  50] QGR bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+  10:     qc.h(range(n_count))
+- 11:     qc.x(n_count)
++ 11:     qc.i(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+--------------------------------------------------------------------------------
+[0.10025 s] killed by test_shor_strong (bench.qmutpy_tests.test_shor_strong.T)
+   - [#  51] QMI bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   6: def build():
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+- 10:     qc.h(range(n_count))
++ 10:     __qmutpy_qmi_func__(qc, range(n_count))
+  11:     qc.x(n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+  16:     qft_inv = QFT(n_count, inverse=True).to_gate()
+  17:     qc.append(qft_inv, range(n_count))
+  18:     return qc
++ 19: def __qmutpy_qmi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 22:     circ.add_register(measur_cr)
++ 23:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00158 s] killed by test_shor_strong (bench.qmutpy_tests.test_shor_strong.T)
+   - [#  52] QMI bench.circuits_src.shor: 
+--------------------------------------------------------------------------------
+   7:     n_count = 4
+   8:     n_work = 4
+   9:     qc = QuantumCircuit(n_count + n_work)
+  10:     qc.h(range(n_count))
+- 11:     qc.x(n_count)
++ 11:     __qmutpy_qmi_func__(qc, n_count)
+  12:     a = 7
+  13:     for i in range(n_count):
+  14:         exponent = 2 ** i
+  15:         qc.append(c_amod15(a, exponent), [i, n_count + 0, n_count + 1, n_count + 2, n_count + 3])
+  16:     qft_inv = QFT(n_count, inverse=True).to_gate()
+  17:     qc.append(qft_inv, range(n_count))
+  18:     return qc
++ 19: def __qmutpy_qmi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 22:     circ.add_register(measur_cr)
++ 23:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00090 s] killed by test_shor_strong (bench.qmutpy_tests.test_shor_strong.T)
+[*] Mutation score [9.26768 s]: 84.6%
+   - all: 52
+   - killed: 44 (84.6%)
+   - survived: 8 (15.4%)
+   - incompetent: 0 (0.0%)
+   - timeout: 0 (0.0%)

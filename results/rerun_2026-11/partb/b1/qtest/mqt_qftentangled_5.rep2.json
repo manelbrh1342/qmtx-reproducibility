@@ -1,0 +1,22 @@
+{
+  "tests/benchmarks/test_mqt_qftentangled_5.py::test_mqt_qftentangled_5": {
+    "test_kind": "behavioural",
+    "test_kind_evidence": [],
+    "total_generated": 1499,
+    "filtered_out": 131,
+    "excluded_breakdown": {
+      "equivalent_circuit": 12,
+      "input_masked": 109,
+      "duplicate": 10
+    },
+    "executed": 1368,
+    "killed": 1368,
+    "raw_score": 0.9126084056037358,
+    "effective_score": 1.0,
+    "survived": [],
+    "twins_copied": 512,
+    "tested": 1368,
+    "stop_reason": null,
+    "eff_range": null
+  }
+}

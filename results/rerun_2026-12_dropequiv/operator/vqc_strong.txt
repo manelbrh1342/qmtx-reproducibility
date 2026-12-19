@@ -1,0 +1,41 @@
+.                                                                        [100%]
+=========================== qtest mutation summary ============================
+
+bench/qtest_tests/test_vqc_operator_strong.py::test_vqc_operator_strong
+  Test kind                    : operator
+      - compares full operators via Operator (line 3)
+    Only exact duplicates were filtered (the semantic filter assumes a behavioural test).
+  Mutant Accounting:
+    Total Generated            : 435
+    Filtered Out (Pre-Oracle)  : 3
+      - duplicate            : 3
+    Executed Mutants           : 432
+    Verdicts Copied (twins)    : 178
+
+  Results:
+    Killed Mutants             : 428
+    Survived Mutants           : 4
+
+  Mutation Scores:
+    Raw Mutation Score         : 98.4% (428 / 435)
+    Effective Mutation Score   : 99.1% (428 / 432)
+
+  Survived Mutants (from Executed Set):
+    By reason: global_phase: 4
+    - replacement at gate 4
+      Reason: global_phase
+      Explanation: This mutant differs from the original only by a global phase factor. Global phase is physically undetectable, so no measurement or assertion can distinguish these two circuits.
+      Suggestion: No action needed. This mutant is unkillable by physics: global phase cannot be observed.
+    - replacement at gate 5
+      Reason: global_phase
+      Explanation: This mutant differs from the original only by a global phase factor. Global phase is physically undetectable, so no measurement or assertion can distinguish these two circuits.
+      Suggestion: No action needed. This mutant is unkillable by physics: global phase cannot be observed.
+    - replacement at gate 6
+      Reason: global_phase
+      Explanation: This mutant differs from the original only by a global phase factor. Global phase is physically undetectable, so no measurement or assertion can distinguish these two circuits.
+      Suggestion: No action needed. This mutant is unkillable by physics: global phase cannot be observed.
+    - replacement at gate 7
+      Reason: global_phase
+      Explanation: This mutant differs from the original only by a global phase factor. Global phase is physically undetectable, so no measurement or assertion can distinguish these two circuits.
+      Suggestion: No action needed. This mutant is unkillable by physics: global phase cannot be observed.
+1 passed in 1.45s

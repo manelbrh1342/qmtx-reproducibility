@@ -1,0 +1,120 @@
+# Benchmark test index (first-line comment of each test file = property and why)
+
+- `test_bugs4q_b08.py`: Controlled-RZ ladder: circuit operator equals diag with phase e^{-i(pi/4)(-1)^b1} e^{-i(pi/8)(-1)^b2} when control bit b0=1 (Bug_5 intent: control is qubit 0, targets 1 and 2); compared as an operator, not from |0>.
+- `test_bugs4q_b23.py`: Toffoli on |110> (q0=q1=1, q2=0) must leave the register unchanged: the script's expected output is '011' (target is q0, control q2=0 blocks the flip).
+- `test_bugs4q_b24.py`: H(0), X(1), CX(0,1) gives the Bell-type state (|01>+|10>)/sqrt2: only two outcomes at 50% each (the SO question complained about 25% on all four).
+- `test_bugs4q_b25.py`: Spec taken from the FIXED script (library-style QFT(n, inverse=True) composed in): prepared product state is mapped by the DFT matrix F[j,k]=w^(jk)/sqrt(8); NOT an independent spec (see results note).
+- `test_bugs4q_b40.py`: Reversible CX/CCX network applied to the uniform superposition (Hadamards on all 4 qubits) stays uniform: each of the 16 outcomes has probability 1/16 (buggy omits the Hadamards and only ever yields 0000).
+- `test_bugs4q_b43.py`: Bell state Psi+ = (|01>+|10>)/sqrt2 is what the circuit should produce from the fixed input label '10' (the buggy label '01' yields Phi- instead); the bug is in the input state, not the circuit.
+- `test_mqt_ae_10.py`: GOLDEN regression (not an independent spec): output state must equal the state of the unmutated benchmark circuit, fidelity > 1-1e-9; fixed MQT parameters (seeded).
+- `test_mqt_ae_12.py`: GOLDEN regression (not an independent spec): output state must equal the state of the unmutated benchmark circuit, fidelity > 1-1e-9; fixed MQT parameters (seeded).
+- `test_mqt_ae_3.py`: GOLDEN regression (not an independent spec): output state must equal the state of the unmutated benchmark circuit, fidelity > 1-1e-9; fixed MQT parameters (seeded).
+- `test_mqt_ae_4.py`: GOLDEN regression (not an independent spec): output state must equal the state of the unmutated benchmark circuit, fidelity > 1-1e-9; fixed MQT parameters (seeded).
+- `test_mqt_ae_5.py`: GOLDEN regression (not an independent spec): output state must equal the state of the unmutated benchmark circuit, fidelity > 1-1e-9; fixed MQT parameters (seeded).
+- `test_mqt_ae_6.py`: GOLDEN regression (not an independent spec): output state must equal the state of the unmutated benchmark circuit, fidelity > 1-1e-9; fixed MQT parameters (seeded).
+- `test_mqt_ae_7.py`: GOLDEN regression (not an independent spec): output state must equal the state of the unmutated benchmark circuit, fidelity > 1-1e-9; fixed MQT parameters (seeded).
+- `test_mqt_ae_8.py`: GOLDEN regression (not an independent spec): output state must equal the state of the unmutated benchmark circuit, fidelity > 1-1e-9; fixed MQT parameters (seeded).
+- `test_mqt_bv_10.py`: Bernstein-Vazirani: output is one deterministic basis state (hidden string read off the CZ partners, ancilla |1>); probability 1 on it.
+- `test_mqt_bv_12.py`: Bernstein-Vazirani: output is one deterministic basis state (hidden string read off the CZ partners, ancilla |1>); probability 1 on it.
+- `test_mqt_bv_3.py`: Bernstein-Vazirani: output is one deterministic basis state (hidden string read off the CZ partners, ancilla |1>); probability 1 on it.
+- `test_mqt_bv_4.py`: Bernstein-Vazirani: output is one deterministic basis state (hidden string read off the CZ partners, ancilla |1>); probability 1 on it.
+- `test_mqt_bv_5.py`: Bernstein-Vazirani: output is one deterministic basis state (hidden string read off the CZ partners, ancilla |1>); probability 1 on it.
+- `test_mqt_bv_6.py`: Bernstein-Vazirani: output is one deterministic basis state (hidden string read off the CZ partners, ancilla |1>); probability 1 on it.
+- `test_mqt_bv_7.py`: Bernstein-Vazirani: output is one deterministic basis state (hidden string read off the CZ partners, ancilla |1>); probability 1 on it.
+- `test_mqt_bv_8.py`: Bernstein-Vazirani: output is one deterministic basis state (hidden string read off the CZ partners, ancilla |1>); probability 1 on it.
+- `test_mqt_dj_10.py`: Deutsch-Jozsa with the balanced oracle: data register measures one deterministic string that is never all-zeros (all-zeros would mean constant).
+- `test_mqt_dj_12.py`: Deutsch-Jozsa with the balanced oracle: data register measures one deterministic string that is never all-zeros (all-zeros would mean constant).
+- `test_mqt_dj_3.py`: Deutsch-Jozsa with the balanced oracle: data register measures one deterministic string that is never all-zeros (all-zeros would mean constant).
+- `test_mqt_dj_4.py`: Deutsch-Jozsa with the balanced oracle: data register measures one deterministic string that is never all-zeros (all-zeros would mean constant).
+- `test_mqt_dj_5.py`: Deutsch-Jozsa with the balanced oracle: data register measures one deterministic string that is never all-zeros (all-zeros would mean constant).
+- `test_mqt_dj_6.py`: Deutsch-Jozsa with the balanced oracle: data register measures one deterministic string that is never all-zeros (all-zeros would mean constant).
+- `test_mqt_dj_7.py`: Deutsch-Jozsa with the balanced oracle: data register measures one deterministic string that is never all-zeros (all-zeros would mean constant).
+- `test_mqt_dj_8.py`: Deutsch-Jozsa with the balanced oracle: data register measures one deterministic string that is never all-zeros (all-zeros would mean constant).
+- `test_mqt_ghz_10.py`: GHZ state: amplitude 1/sqrt2 on |0..0> and |1..1> with equal sign, nothing elsewhere (checks populations and the relative phase).
+- `test_mqt_ghz_12.py`: GHZ state: amplitude 1/sqrt2 on |0..0> and |1..1> with equal sign, nothing elsewhere (checks populations and the relative phase).
+- `test_mqt_ghz_3.py`: GHZ state: amplitude 1/sqrt2 on |0..0> and |1..1> with equal sign, nothing elsewhere (checks populations and the relative phase).
+- `test_mqt_ghz_4.py`: GHZ state: amplitude 1/sqrt2 on |0..0> and |1..1> with equal sign, nothing elsewhere (checks populations and the relative phase).
+- `test_mqt_ghz_5.py`: GHZ state: amplitude 1/sqrt2 on |0..0> and |1..1> with equal sign, nothing elsewhere (checks populations and the relative phase).
+- `test_mqt_ghz_6.py`: GHZ state: amplitude 1/sqrt2 on |0..0> and |1..1> with equal sign, nothing elsewhere (checks populations and the relative phase).
+- `test_mqt_ghz_7.py`: GHZ state: amplitude 1/sqrt2 on |0..0> and |1..1> with equal sign, nothing elsewhere (checks populations and the relative phase).
+- `test_mqt_ghz_8.py`: GHZ state: amplitude 1/sqrt2 on |0..0> and |1..1> with equal sign, nothing elsewhere (checks populations and the relative phase).
+- `test_mqt_graphstate_10.py`: Graph state of the circuit's edge set: uniform magnitudes 1/sqrt(2^n) with sign (-1)^(number of edges whose endpoints are both 1) (checks every CZ).
+- `test_mqt_graphstate_12.py`: Graph state of the circuit's edge set: uniform magnitudes 1/sqrt(2^n) with sign (-1)^(number of edges whose endpoints are both 1) (checks every CZ).
+- `test_mqt_graphstate_3.py`: Graph state of the circuit's edge set: uniform magnitudes 1/sqrt(2^n) with sign (-1)^(number of edges whose endpoints are both 1) (checks every CZ).
+- `test_mqt_graphstate_4.py`: Graph state of the circuit's edge set: uniform magnitudes 1/sqrt(2^n) with sign (-1)^(number of edges whose endpoints are both 1) (checks every CZ).
+- `test_mqt_graphstate_5.py`: Graph state of the circuit's edge set: uniform magnitudes 1/sqrt(2^n) with sign (-1)^(number of edges whose endpoints are both 1) (checks every CZ).
+- `test_mqt_graphstate_6.py`: Graph state of the circuit's edge set: uniform magnitudes 1/sqrt(2^n) with sign (-1)^(number of edges whose endpoints are both 1) (checks every CZ).
+- `test_mqt_graphstate_7.py`: Graph state of the circuit's edge set: uniform magnitudes 1/sqrt(2^n) with sign (-1)^(number of edges whose endpoints are both 1) (checks every CZ).
+- `test_mqt_graphstate_8.py`: Graph state of the circuit's edge set: uniform magnitudes 1/sqrt(2^n) with sign (-1)^(number of edges whose endpoints are both 1) (checks every CZ).
+- `test_mqt_grover_10.py`: Grover search for the all-ones item: P(marked) equals sin^2((2k+1)asin(1/sqrt(N))) for the textbook iteration count k, and the flag qubit ends |1>.
+- `test_mqt_grover_12.py`: Grover search for the all-ones item: P(marked) equals sin^2((2k+1)asin(1/sqrt(N))) for the textbook iteration count k, and the flag qubit ends |1>.
+- `test_mqt_grover_3.py`: Grover search for the all-ones item: P(marked) equals sin^2((2k+1)asin(1/sqrt(N))) for the textbook iteration count k, and the flag qubit ends |1>.
+- `test_mqt_grover_4.py`: Grover search for the all-ones item: P(marked) equals sin^2((2k+1)asin(1/sqrt(N))) for the textbook iteration count k, and the flag qubit ends |1>.
+- `test_mqt_grover_5.py`: Grover search for the all-ones item: P(marked) equals sin^2((2k+1)asin(1/sqrt(N))) for the textbook iteration count k, and the flag qubit ends |1>.
+- `test_mqt_grover_6.py`: Grover search for the all-ones item: P(marked) equals sin^2((2k+1)asin(1/sqrt(N))) for the textbook iteration count k, and the flag qubit ends |1>.
+- `test_mqt_grover_7.py`: Grover search for the all-ones item: P(marked) equals sin^2((2k+1)asin(1/sqrt(N))) for the textbook iteration count k, and the flag qubit ends |1>.
+- `test_mqt_grover_8.py`: Grover search for the all-ones item: P(marked) equals sin^2((2k+1)asin(1/sqrt(N))) for the textbook iteration count k, and the flag qubit ends |1>.
+- `test_mqt_qaoa_10.py`: GOLDEN regression (not an independent spec): output state must equal the state of the unmutated benchmark circuit, fidelity > 1-1e-9; fixed MQT parameters (seeded).
+- `test_mqt_qaoa_12.py`: GOLDEN regression (not an independent spec): output state must equal the state of the unmutated benchmark circuit, fidelity > 1-1e-9; fixed MQT parameters (seeded).
+- `test_mqt_qaoa_3.py`: GOLDEN regression (not an independent spec): output state must equal the state of the unmutated benchmark circuit, fidelity > 1-1e-9; fixed MQT parameters (seeded).
+- `test_mqt_qaoa_4.py`: GOLDEN regression (not an independent spec): output state must equal the state of the unmutated benchmark circuit, fidelity > 1-1e-9; fixed MQT parameters (seeded).
+- `test_mqt_qaoa_5.py`: GOLDEN regression (not an independent spec): output state must equal the state of the unmutated benchmark circuit, fidelity > 1-1e-9; fixed MQT parameters (seeded).
+- `test_mqt_qaoa_6.py`: GOLDEN regression (not an independent spec): output state must equal the state of the unmutated benchmark circuit, fidelity > 1-1e-9; fixed MQT parameters (seeded).
+- `test_mqt_qaoa_7.py`: GOLDEN regression (not an independent spec): output state must equal the state of the unmutated benchmark circuit, fidelity > 1-1e-9; fixed MQT parameters (seeded).
+- `test_mqt_qaoa_8.py`: GOLDEN regression (not an independent spec): output state must equal the state of the unmutated benchmark circuit, fidelity > 1-1e-9; fixed MQT parameters (seeded).
+- `test_mqt_qft_10.py`: QFT of |0..0>: uniform magnitudes 1/sqrt(2^n) with identical phase (checks every Hadamard / controlled phase as far as |0> exercises them).
+- `test_mqt_qft_12.py`: QFT of |0..0>: uniform magnitudes 1/sqrt(2^n) with identical phase (checks every Hadamard / controlled phase as far as |0> exercises them).
+- `test_mqt_qft_3.py`: QFT of |0..0>: uniform magnitudes 1/sqrt(2^n) with identical phase (checks every Hadamard / controlled phase as far as |0> exercises them).
+- `test_mqt_qft_4.py`: QFT of |0..0>: uniform magnitudes 1/sqrt(2^n) with identical phase (checks every Hadamard / controlled phase as far as |0> exercises them).
+- `test_mqt_qft_5.py`: QFT of |0..0>: uniform magnitudes 1/sqrt(2^n) with identical phase (checks every Hadamard / controlled phase as far as |0> exercises them).
+- `test_mqt_qft_6.py`: QFT of |0..0>: uniform magnitudes 1/sqrt(2^n) with identical phase (checks every Hadamard / controlled phase as far as |0> exercises them).
+- `test_mqt_qft_7.py`: QFT of |0..0>: uniform magnitudes 1/sqrt(2^n) with identical phase (checks every Hadamard / controlled phase as far as |0> exercises them).
+- `test_mqt_qft_8.py`: QFT of |0..0>: uniform magnitudes 1/sqrt(2^n) with identical phase (checks every Hadamard / controlled phase as far as |0> exercises them).
+- `test_mqt_qftentangled_10.py`: QFT of the GHZ state: amplitude[j] = (1 + w^(j(2^n-1)))/sqrt(2*2^n) with w = e^(2 pi i/2^n) (analytic DFT of the GHZ vector, checks phases).
+- `test_mqt_qftentangled_12.py`: QFT of the GHZ state: amplitude[j] = (1 + w^(j(2^n-1)))/sqrt(2*2^n) with w = e^(2 pi i/2^n) (analytic DFT of the GHZ vector, checks phases).
+- `test_mqt_qftentangled_3.py`: QFT of the GHZ state: amplitude[j] = (1 + w^(j(2^n-1)))/sqrt(2*2^n) with w = e^(2 pi i/2^n) (analytic DFT of the GHZ vector, checks phases).
+- `test_mqt_qftentangled_4.py`: QFT of the GHZ state: amplitude[j] = (1 + w^(j(2^n-1)))/sqrt(2*2^n) with w = e^(2 pi i/2^n) (analytic DFT of the GHZ vector, checks phases).
+- `test_mqt_qftentangled_5.py`: QFT of the GHZ state: amplitude[j] = (1 + w^(j(2^n-1)))/sqrt(2*2^n) with w = e^(2 pi i/2^n) (analytic DFT of the GHZ vector, checks phases).
+- `test_mqt_qftentangled_6.py`: QFT of the GHZ state: amplitude[j] = (1 + w^(j(2^n-1)))/sqrt(2*2^n) with w = e^(2 pi i/2^n) (analytic DFT of the GHZ vector, checks phases).
+- `test_mqt_qftentangled_7.py`: QFT of the GHZ state: amplitude[j] = (1 + w^(j(2^n-1)))/sqrt(2*2^n) with w = e^(2 pi i/2^n) (analytic DFT of the GHZ vector, checks phases).
+- `test_mqt_qftentangled_8.py`: QFT of the GHZ state: amplitude[j] = (1 + w^(j(2^n-1)))/sqrt(2*2^n) with w = e^(2 pi i/2^n) (analytic DFT of the GHZ vector, checks phases).
+- `test_mqt_qnn_10.py`: GOLDEN regression (not an independent spec): output state must equal the state of the unmutated benchmark circuit, fidelity > 1-1e-9; fixed MQT parameters (seeded).
+- `test_mqt_qnn_12.py`: GOLDEN regression (not an independent spec): output state must equal the state of the unmutated benchmark circuit, fidelity > 1-1e-9; fixed MQT parameters (seeded).
+- `test_mqt_qnn_3.py`: GOLDEN regression (not an independent spec): output state must equal the state of the unmutated benchmark circuit, fidelity > 1-1e-9; fixed MQT parameters (seeded).
+- `test_mqt_qnn_4.py`: GOLDEN regression (not an independent spec): output state must equal the state of the unmutated benchmark circuit, fidelity > 1-1e-9; fixed MQT parameters (seeded).
+- `test_mqt_qnn_5.py`: GOLDEN regression (not an independent spec): output state must equal the state of the unmutated benchmark circuit, fidelity > 1-1e-9; fixed MQT parameters (seeded).
+- `test_mqt_qnn_6.py`: GOLDEN regression (not an independent spec): output state must equal the state of the unmutated benchmark circuit, fidelity > 1-1e-9; fixed MQT parameters (seeded).
+- `test_mqt_qnn_7.py`: GOLDEN regression (not an independent spec): output state must equal the state of the unmutated benchmark circuit, fidelity > 1-1e-9; fixed MQT parameters (seeded).
+- `test_mqt_qnn_8.py`: GOLDEN regression (not an independent spec): output state must equal the state of the unmutated benchmark circuit, fidelity > 1-1e-9; fixed MQT parameters (seeded).
+- `test_mqt_qpeexact_10.py`: Exact QPE: the phase-bit register is one deterministic basis state (the phase integer theta drawn by MQT's seeded generator) and the eigenstate qubit stays |1>.
+- `test_mqt_qpeexact_12.py`: Exact QPE: the phase-bit register is one deterministic basis state (the phase integer theta drawn by MQT's seeded generator) and the eigenstate qubit stays |1>.
+- `test_mqt_qpeexact_3.py`: Exact QPE: the phase-bit register is one deterministic basis state (the phase integer theta drawn by MQT's seeded generator) and the eigenstate qubit stays |1>.
+- `test_mqt_qpeexact_4.py`: Exact QPE: the phase-bit register is one deterministic basis state (the phase integer theta drawn by MQT's seeded generator) and the eigenstate qubit stays |1>.
+- `test_mqt_qpeexact_5.py`: Exact QPE: the phase-bit register is one deterministic basis state (the phase integer theta drawn by MQT's seeded generator) and the eigenstate qubit stays |1>.
+- `test_mqt_qpeexact_6.py`: Exact QPE: the phase-bit register is one deterministic basis state (the phase integer theta drawn by MQT's seeded generator) and the eigenstate qubit stays |1>.
+- `test_mqt_qpeexact_7.py`: Exact QPE: the phase-bit register is one deterministic basis state (the phase integer theta drawn by MQT's seeded generator) and the eigenstate qubit stays |1>.
+- `test_mqt_qpeexact_8.py`: Exact QPE: the phase-bit register is one deterministic basis state (the phase integer theta drawn by MQT's seeded generator) and the eigenstate qubit stays |1>.
+- `test_mqt_qpeinexact_10.py`: Inexact QPE: the two phase estimates adjacent to the true phase hold >= 8/pi^2 of the probability and the best one >= 4/pi^2 (textbook bound); eigenstate stays |1>.
+- `test_mqt_qpeinexact_12.py`: Inexact QPE: the two phase estimates adjacent to the true phase hold >= 8/pi^2 of the probability and the best one >= 4/pi^2 (textbook bound); eigenstate stays |1>.
+- `test_mqt_qpeinexact_3.py`: Inexact QPE: the two phase estimates adjacent to the true phase hold >= 8/pi^2 of the probability and the best one >= 4/pi^2 (textbook bound); eigenstate stays |1>.
+- `test_mqt_qpeinexact_4.py`: Inexact QPE: the two phase estimates adjacent to the true phase hold >= 8/pi^2 of the probability and the best one >= 4/pi^2 (textbook bound); eigenstate stays |1>.
+- `test_mqt_qpeinexact_5.py`: Inexact QPE: the two phase estimates adjacent to the true phase hold >= 8/pi^2 of the probability and the best one >= 4/pi^2 (textbook bound); eigenstate stays |1>.
+- `test_mqt_qpeinexact_6.py`: Inexact QPE: the two phase estimates adjacent to the true phase hold >= 8/pi^2 of the probability and the best one >= 4/pi^2 (textbook bound); eigenstate stays |1>.
+- `test_mqt_qpeinexact_7.py`: Inexact QPE: the two phase estimates adjacent to the true phase hold >= 8/pi^2 of the probability and the best one >= 4/pi^2 (textbook bound); eigenstate stays |1>.
+- `test_mqt_qpeinexact_8.py`: Inexact QPE: the two phase estimates adjacent to the true phase hold >= 8/pi^2 of the probability and the best one >= 4/pi^2 (textbook bound); eigenstate stays |1>.
+- `test_mqt_vqe_real_amp_10.py`: GOLDEN regression (not an independent spec): output state must equal the state of the unmutated benchmark circuit, fidelity > 1-1e-9; fixed MQT parameters (seeded).
+- `test_mqt_vqe_real_amp_12.py`: GOLDEN regression (not an independent spec): output state must equal the state of the unmutated benchmark circuit, fidelity > 1-1e-9; fixed MQT parameters (seeded).
+- `test_mqt_vqe_real_amp_3.py`: GOLDEN regression (not an independent spec): output state must equal the state of the unmutated benchmark circuit, fidelity > 1-1e-9; fixed MQT parameters (seeded).
+- `test_mqt_vqe_real_amp_4.py`: GOLDEN regression (not an independent spec): output state must equal the state of the unmutated benchmark circuit, fidelity > 1-1e-9; fixed MQT parameters (seeded).
+- `test_mqt_vqe_real_amp_5.py`: GOLDEN regression (not an independent spec): output state must equal the state of the unmutated benchmark circuit, fidelity > 1-1e-9; fixed MQT parameters (seeded).
+- `test_mqt_vqe_real_amp_6.py`: GOLDEN regression (not an independent spec): output state must equal the state of the unmutated benchmark circuit, fidelity > 1-1e-9; fixed MQT parameters (seeded).
+- `test_mqt_vqe_real_amp_7.py`: GOLDEN regression (not an independent spec): output state must equal the state of the unmutated benchmark circuit, fidelity > 1-1e-9; fixed MQT parameters (seeded).
+- `test_mqt_vqe_real_amp_8.py`: GOLDEN regression (not an independent spec): output state must equal the state of the unmutated benchmark circuit, fidelity > 1-1e-9; fixed MQT parameters (seeded).
+- `test_mqt_wstate_10.py`: W state: equal weight 1/n on each one-hot basis state with the same sign, zero on every other state.
+- `test_mqt_wstate_12.py`: W state: equal weight 1/n on each one-hot basis state with the same sign, zero on every other state.
+- `test_mqt_wstate_3.py`: W state: equal weight 1/n on each one-hot basis state with the same sign, zero on every other state.
+- `test_mqt_wstate_4.py`: W state: equal weight 1/n on each one-hot basis state with the same sign, zero on every other state.
+- `test_mqt_wstate_5.py`: W state: equal weight 1/n on each one-hot basis state with the same sign, zero on every other state.
+- `test_mqt_wstate_6.py`: W state: equal weight 1/n on each one-hot basis state with the same sign, zero on every other state.
+- `test_mqt_wstate_7.py`: W state: equal weight 1/n on each one-hot basis state with the same sign, zero on every other state.
+- `test_mqt_wstate_8.py`: W state: equal weight 1/n on each one-hot basis state with the same sign, zero on every other state.

@@ -1,0 +1,21 @@
+.                                                                        [100%]
+=========================== qtest mutation summary ============================
+
+bench/qtest_tests/test_ghz_strong.py::test_ghz_strong
+  Test kind                    : behavioural
+  Mutant Accounting:
+    Total Generated            : 135
+    Filtered Out (Pre-Oracle)  : 24
+      - duplicate            : 3
+      - input_masked         : 21
+    Executed Mutants           : 111
+    Verdicts Copied (twins)    : 14
+
+  Results:
+    Killed Mutants             : 111
+    Survived Mutants           : 0
+
+  Mutation Scores:
+    Raw Mutation Score         : 82.2% (111 / 135)
+    Effective Mutation Score   : 100.0% (111 / 111)
+1 passed in 0.12s

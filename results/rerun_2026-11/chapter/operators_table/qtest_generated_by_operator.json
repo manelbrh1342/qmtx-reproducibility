@@ -1,0 +1,9 @@
+{
+ "deletion": 57,
+ "replacement": 523,
+ "qubit_swap": 13,
+ "gate_insertion": 1415,
+ "control_flip": 12,
+ "param_negation": 12,
+ "param_perturbation": 12
+}

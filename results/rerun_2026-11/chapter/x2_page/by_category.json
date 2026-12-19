@@ -1,0 +1,434 @@
+{
+"bell|beh|Muskit|DR": [
+17,
+14
+],
+"bell|beh|Muskit|I": [
+68,
+24
+],
+"bell|beh|QMutPy|DR": [
+23,
+21
+],
+"bell|beh|QMutPy|I": [
+23,
+6
+],
+"bell|beh|qtest|DR": [
+34,
+32
+],
+"bell|beh|qtest|I": [
+24,
+14
+],
+"bell|op|Muskit|DR": [
+17,
+14
+],
+"bell|op|Muskit|I": [
+68,
+25
+],
+"bell|op|QMutPy|DR": [
+23,
+21
+],
+"bell|op|QMutPy|I": [
+23,
+6
+],
+"bell|op|qtest|DR": [
+34,
+32
+],
+"bell|op|qtest|I": [
+34,
+15
+],
+"dj|beh|Muskit|DR": [
+77,
+10
+],
+"dj|beh|Muskit|I": [
+190,
+16
+],
+"dj|beh|QMutPy|DR": [
+78,
+13
+],
+"dj|beh|QMutPy|I": [
+78,
+10
+],
+"dj|beh|qtest|DR": [
+75,
+19
+],
+"dj|beh|qtest|I": [
+87,
+28
+],
+"dj|op|Muskit|DR": [
+77,
+74
+],
+"dj|op|Muskit|I": [
+190,
+101
+],
+"dj|op|QMutPy|DR": [
+78,
+76
+],
+"dj|op|QMutPy|I": [
+78,
+41
+],
+"dj|op|qtest|DR": [
+79,
+77
+],
+"dj|op|qtest|I": [
+129,
+78
+],
+"ghz|beh|Muskit|DR": [
+22,
+21
+],
+"ghz|beh|Muskit|I": [
+114,
+45
+],
+"ghz|beh|QMutPy|DR": [
+35,
+32
+],
+"ghz|beh|QMutPy|I": [
+35,
+13
+],
+"ghz|beh|qtest|DR": [
+59,
+56
+],
+"ghz|beh|qtest|I": [
+52,
+34
+],
+"ghz|op|Muskit|DR": [
+22,
+21
+],
+"ghz|op|Muskit|I": [
+114,
+55
+],
+"ghz|op|QMutPy|DR": [
+35,
+32
+],
+"ghz|op|QMutPy|I": [
+35,
+15
+],
+"ghz|op|qtest|DR": [
+59,
+56
+],
+"ghz|op|qtest|I": [
+73,
+37
+],
+"grover|beh|Muskit|DR": [
+130,
+52
+],
+"grover|beh|Muskit|I": [
+238,
+77
+],
+"grover|beh|QMutPy|DR": [
+134,
+60
+],
+"grover|beh|QMutPy|I": [
+134,
+38
+],
+"grover|beh|qtest|DR": [
+134,
+74
+],
+"grover|beh|qtest|I": [
+116,
+84
+],
+"grover|op|Muskit|DR": [
+130,
+118
+],
+"grover|op|Muskit|I": [
+238,
+160
+],
+"grover|op|QMutPy|DR": [
+134,
+126
+],
+"grover|op|QMutPy|I": [
+134,
+88
+],
+"grover|op|qtest|DR": [
+140,
+134
+],
+"grover|op|qtest|I": [
+144,
+121
+],
+"param|beh|Muskit|DR": [
+24,
+4
+],
+"param|beh|Muskit|I": [
+36,
+0
+],
+"param|beh|QMutPy|DR": [
+15,
+3
+],
+"param|beh|QMutPy|I": [
+15,
+0
+],
+"param|beh|qtest|DR": [
+14,
+3
+],
+"param|beh|qtest|I": [
+10,
+0
+],
+"param|op|Muskit|DR": [
+24,
+12
+],
+"param|op|Muskit|I": [
+36,
+3
+],
+"param|op|QMutPy|DR": [
+15,
+11
+],
+"param|op|QMutPy|I": [
+15,
+2
+],
+"param|op|qtest|DR": [
+15,
+9
+],
+"param|op|qtest|I": [
+14,
+1
+],
+"qft|beh|Muskit|DR": [
+41,
+0
+],
+"qft|beh|Muskit|I": [
+133,
+0
+],
+"qft|beh|QMutPy|DR": [
+72,
+0
+],
+"qft|beh|QMutPy|I": [
+72,
+0
+],
+"qft|beh|qtest|DR": [
+65,
+0
+],
+"qft|beh|qtest|I": [
+97,
+0
+],
+"qft|op|Muskit|DR": [
+41,
+31
+],
+"qft|op|Muskit|I": [
+133,
+18
+],
+"qft|op|QMutPy|DR": [
+72,
+41
+],
+"qft|op|QMutPy|I": [
+72,
+21
+],
+"qft|op|qtest|DR": [
+102,
+40
+],
+"qft|op|qtest|I": [
+181,
+21
+],
+"qrng|beh|Muskit|DR": [
+36,
+0
+],
+"qrng|beh|Muskit|I": [
+114,
+0
+],
+"qrng|beh|QMutPy|DR": [
+33,
+0
+],
+"qrng|beh|QMutPy|I": [
+33,
+0
+],
+"qrng|beh|qtest|DR": [
+27,
+0
+],
+"qrng|beh|qtest|I": [
+39,
+0
+],
+"qrng|op|Muskit|DR": [
+36,
+31
+],
+"qrng|op|Muskit|I": [
+114,
+12
+],
+"qrng|op|QMutPy|DR": [
+33,
+30
+],
+"qrng|op|QMutPy|I": [
+33,
+3
+],
+"qrng|op|qtest|DR": [
+27,
+24
+],
+"qrng|op|qtest|I": [
+57,
+9
+],
+"shor|beh|Muskit|DR": [
+60,
+22
+],
+"shor|beh|Muskit|I": [
+247,
+29
+],
+"shor|beh|QMutPy|DR": [
+25,
+14
+],
+"shor|beh|QMutPy|I": [
+25,
+14
+],
+"shor|beh|qtest|DR": [
+47,
+19
+],
+"shor|beh|qtest|I": [
+336,
+77
+],
+"shor|op|Muskit|DR": [
+60,
+56
+],
+"shor|op|Muskit|I": [
+247,
+126
+],
+"shor|op|QMutPy|DR": [
+25,
+24
+],
+"shor|op|QMutPy|I": [
+25,
+18
+],
+"shor|op|qtest|DR": [
+50,
+47
+],
+"shor|op|qtest|I": [
+435,
+289
+],
+"vqc|beh|Muskit|DR": [
+111,
+0
+],
+"vqc|beh|Muskit|I": [
+285,
+0
+],
+"vqc|beh|QMutPy|DR": [
+68,
+0
+],
+"vqc|beh|QMutPy|I": [
+68,
+0
+],
+"vqc|beh|qtest|DR": [
+119,
+0
+],
+"vqc|beh|qtest|I": [
+274,
+0
+],
+"vqc|op|Muskit|DR": [
+111,
+83
+],
+"vqc|op|Muskit|I": [
+285,
+153
+],
+"vqc|op|QMutPy|DR": [
+68,
+53
+],
+"vqc|op|QMutPy|I": [
+68,
+41
+],
+"vqc|op|qtest|DR": [
+123,
+96
+],
+"vqc|op|qtest|I": [
+309,
+177
+]
+}

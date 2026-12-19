@@ -1,0 +1,513 @@
+{
+ "adder_n10": {
+  "category": "small",
+  "qubits_raw": 10,
+  "qubits": 10,
+  "depth": 23,
+  "size": 30,
+  "type": "deterministic",
+  "status": "test written"
+ },
+ "adder_n4": {
+  "category": "small",
+  "qubits_raw": 4,
+  "qubits": 4,
+  "depth": 11,
+  "size": 23,
+  "type": "deterministic",
+  "status": "test written"
+ },
+ "basis_change_n3": {
+  "category": "small",
+  "qubits_raw": 3,
+  "qubits": 3,
+  "depth": 65,
+  "size": 125,
+  "type": "deterministic",
+  "status": "test written"
+ },
+ "basis_trotter_n4": {
+  "category": "small",
+  "qubits_raw": 4,
+  "qubits": 4,
+  "depth": 1102,
+  "size": 2370,
+  "type": "deterministic",
+  "status": "test written"
+ },
+ "bb84_n8": {
+  "category": "small",
+  "qubits_raw": 8,
+  "status": "incompatible with qtest (unitary-only): mid-circuit measurement"
+ },
+ "bell_n4": {
+  "category": "small",
+  "qubits_raw": 4,
+  "qubits": 4,
+  "depth": 21,
+  "size": 65,
+  "type": "golden",
+  "status": "test written"
+ },
+ "cat_state_n4": {
+  "category": "small",
+  "qubits_raw": 4,
+  "qubits": 4,
+  "depth": 4,
+  "size": 4,
+  "type": "analytic",
+  "status": "test written"
+ },
+ "deutsch_n2": {
+  "category": "small",
+  "qubits_raw": 2,
+  "qubits": 2,
+  "depth": 4,
+  "size": 5,
+  "type": "golden",
+  "status": "test written"
+ },
+ "dnn_n2": {
+  "category": "small",
+  "qubits_raw": 2,
+  "qubits": 2,
+  "depth": 266,
+  "size": 450,
+  "type": "golden",
+  "status": "test written"
+ },
+ "dnn_n8": {
+  "category": "small",
+  "qubits_raw": 8,
+  "qubits": 8,
+  "depth": 300,
+  "size": 2032,
+  "type": "golden",
+  "status": "test written"
+ },
+ "error_correctiond3_n5": {
+  "category": "small",
+  "qubits_raw": 5,
+  "qubits": 5,
+  "depth": 77,
+  "size": 114,
+  "type": "golden",
+  "status": "test written"
+ },
+ "fredkin_n3": {
+  "category": "small",
+  "qubits_raw": 3,
+  "qubits": 3,
+  "depth": 11,
+  "size": 19,
+  "type": "deterministic",
+  "status": "test written"
+ },
+ "grover_n2": {
+  "category": "small",
+  "qubits_raw": 2,
+  "qubits": 2,
+  "depth": 11,
+  "size": 16,
+  "type": "deterministic",
+  "status": "test written"
+ },
+ "hhl_n10": {
+  "category": "small",
+  "status": "failed: qasm2 load error: \"hhl_n10.qasm:186801,8: 'q' is not defined in this scope\""
+ },
+ "hhl_n7": {
+  "category": "small",
+  "qubits_raw": 7,
+  "qubits": 7,
+  "depth": 550,
+  "size": 689,
+  "type": "golden",
+  "status": "test written"
+ },
+ "hs4_n4": {
+  "category": "small",
+  "qubits_raw": 4,
+  "qubits": 4,
+  "depth": 9,
+  "size": 28,
+  "type": "deterministic",
+  "status": "test written"
+ },
+ "inverseqft_n4": {
+  "category": "small",
+  "qubits_raw": 4,
+  "status": "incompatible with qtest (unitary-only): if_else"
+ },
+ "ipea_n2": {
+  "category": "small",
+  "qubits_raw": 2,
+  "status": "incompatible with qtest (unitary-only): if_else, reset"
+ },
+ "ising_n10": {
+  "category": "small",
+  "qubits_raw": 10,
+  "qubits": 10,
+  "depth": 70,
+  "size": 480,
+  "type": "golden",
+  "status": "test written"
+ },
+ "iswap_n2": {
+  "category": "small",
+  "qubits_raw": 2,
+  "qubits": 2,
+  "depth": 7,
+  "size": 9,
+  "type": "deterministic",
+  "status": "test written"
+ },
+ "linearsolver_n3": {
+  "category": "small",
+  "qubits_raw": 3,
+  "qubits": 3,
+  "depth": 18,
+  "size": 27,
+  "type": "golden",
+  "status": "test written"
+ },
+ "lpn_n5": {
+  "category": "small",
+  "qubits_raw": 5,
+  "qubits": 5,
+  "depth": 4,
+  "size": 11,
+  "type": "golden",
+  "status": "test written"
+ },
+ "pea_n5": {
+  "category": "small",
+  "qubits_raw": 5,
+  "qubits": 5,
+  "depth": 83,
+  "size": 98,
+  "type": "deterministic",
+  "status": "test written"
+ },
+ "qaoa_n3": {
+  "category": "small",
+  "qubits_raw": 3,
+  "qubits": 3,
+  "depth": 11,
+  "size": 15,
+  "type": "golden",
+  "status": "test written"
+ },
+ "qaoa_n6": {
+  "category": "small",
+  "qubits_raw": 6,
+  "qubits": 6,
+  "depth": 197,
+  "size": 558,
+  "type": "golden",
+  "status": "test written"
+ },
+ "qec_en_n5": {
+  "category": "small",
+  "qubits_raw": 5,
+  "qubits": 5,
+  "depth": 17,
+  "size": 25,
+  "type": "golden",
+  "status": "test written"
+ },
+ "qec_sm_n5": {
+  "category": "small",
+  "qubits_raw": 5,
+  "status": "incompatible with qtest (unitary-only): if_else"
+ },
+ "qft_n4": {
+  "category": "small",
+  "qubits_raw": 4,
+  "qubits": 4,
+  "depth": 22,
+  "size": 36,
+  "type": "golden",
+  "status": "test written"
+ },
+ "qpe_n9": {
+  "category": "small",
+  "qubits_raw": 9,
+  "qubits": 9,
+  "depth": 70,
+  "size": 93,
+  "type": "golden",
+  "status": "test written"
+ },
+ "qrng_n4": {
+  "category": "small",
+  "qubits_raw": 4,
+  "qubits": 4,
+  "depth": 1,
+  "size": 4,
+  "type": "analytic",
+  "status": "test written"
+ },
+ "quantumwalks_n2": {
+  "category": "small",
+  "qubits_raw": 2,
+  "qubits": 2,
+  "depth": 23,
+  "size": 43,
+  "type": "golden",
+  "status": "test written"
+ },
+ "sat_n7": {
+  "category": "small",
+  "qubits_raw": 7,
+  "qubits": 7,
+  "depth": 21,
+  "size": 40,
+  "type": "golden",
+  "status": "test written"
+ },
+ "shor_n5": {
+  "category": "small",
+  "qubits_raw": 5,
+  "status": "incompatible with qtest (unitary-only): if_else, reset"
+ },
+ "simon_n6": {
+  "category": "small",
+  "qubits_raw": 6,
+  "qubits": 6,
+  "depth": 8,
+  "size": 16,
+  "type": "golden",
+  "status": "test written"
+ },
+ "teleportation_n3": {
+  "category": "small",
+  "qubits_raw": 3,
+  "qubits": 3,
+  "depth": 6,
+  "size": 8,
+  "type": "golden",
+  "status": "test written"
+ },
+ "toffoli_n3": {
+  "category": "small",
+  "qubits_raw": 3,
+  "qubits": 3,
+  "depth": 12,
+  "size": 18,
+  "type": "deterministic",
+  "status": "test written"
+ },
+ "variational_n4": {
+  "category": "small",
+  "qubits_raw": 4,
+  "qubits": 4,
+  "depth": 33,
+  "size": 54,
+  "type": "golden",
+  "status": "test written"
+ },
+ "vqe_n4": {
+  "category": "small",
+  "qubits_raw": 4,
+  "qubits": 4,
+  "depth": 27,
+  "size": 89,
+  "type": "golden",
+  "status": "test written"
+ },
+ "vqe_uccsd_n4": {
+  "category": "small",
+  "status": "failed: qasm2 load error: \"vqe_uccsd_n4.qasm:225,8: 'q' is not defined in this scope\""
+ },
+ "vqe_uccsd_n6": {
+  "category": "small",
+  "status": "failed: qasm2 load error: \"vqe_uccsd_n6.qasm:2286,8: 'q' is not defined in this scope\""
+ },
+ "vqe_uccsd_n8": {
+  "category": "small",
+  "status": "failed: qasm2 load error: \"vqe_uccsd_n8.qasm:10813,8: 'q' is not defined in this scope\""
+ },
+ "wstate_n3": {
+  "category": "small",
+  "qubits_raw": 3,
+  "qubits": 3,
+  "depth": 16,
+  "size": 20,
+  "type": "analytic",
+  "status": "test written"
+ },
+ "bigadder_n18": {
+  "category": "medium",
+  "qubits_raw": 18,
+  "qubits": 18,
+  "depth": 36,
+  "size": 60,
+  "type": "deterministic",
+  "status": "test written"
+ },
+ "bv_n14": {
+  "category": "medium",
+  "qubits_raw": 14,
+  "qubits": 14,
+  "depth": 16,
+  "size": 41,
+  "type": "deterministic",
+  "status": "test written"
+ },
+ "bv_n19": {
+  "category": "medium",
+  "qubits_raw": 19,
+  "qubits": 19,
+  "depth": 21,
+  "size": 56,
+  "type": "deterministic",
+  "status": "test written"
+ },
+ "bwt_n21": {
+  "category": "medium",
+  "qubits_raw": 21,
+  "status": "incompatible with qtest (unitary-only): reset"
+ },
+ "cat_state_n22": {
+  "category": "medium",
+  "qubits_raw": 22,
+  "qubits": 22,
+  "depth": 22,
+  "size": 22,
+  "type": "analytic",
+  "status": "test written"
+ },
+ "cc_n12": {
+  "category": "medium",
+  "qubits_raw": 12,
+  "status": "incompatible with qtest (unitary-only): if_else"
+ },
+ "dnn_n16": {
+  "category": "medium",
+  "qubits_raw": 16,
+  "qubits": 16,
+  "depth": 300,
+  "size": 4064,
+  "status": "failed: no test written (>14 qubits, no analytic property, golden too large)"
+ },
+ "factor247_n15": {
+  "category": "medium",
+  "qubits_raw": 15,
+  "status": "skipped: 660573 gates in the raw circuit (> 20000; transpile + mutant generation infeasible within the 30 min rule, no estimate attempted)",
+  "gates_raw": 660573
+ },
+ "gcm_n13": {
+  "category": "medium",
+  "status": "out of scope: no .qasm file in benchmark directory"
+ },
+ "ghz_state_n23": {
+  "category": "medium",
+  "qubits_raw": 23,
+  "qubits": 23,
+  "depth": 23,
+  "size": 23,
+  "type": "analytic",
+  "status": "test written"
+ },
+ "hhl_n14": {
+  "category": "medium",
+  "status": "failed: qasm2 load error: \"hhl_n14.qasm:3726512,8: 'q' is not defined in this scope\""
+ },
+ "ising_n26": {
+  "category": "medium",
+  "qubits_raw": 26,
+  "status": "out of scope: 26 qubits > 24 simulation limit"
+ },
+ "knn_n25": {
+  "category": "medium",
+  "qubits_raw": 25,
+  "status": "out of scope: 25 qubits > 24 simulation limit"
+ },
+ "multiplier_n15": {
+  "category": "medium",
+  "qubits_raw": 15,
+  "qubits": 15,
+  "depth": 48,
+  "size": 70,
+  "type": "deterministic",
+  "status": "test written"
+ },
+ "multiply_n13": {
+  "category": "medium",
+  "qubits_raw": 13,
+  "qubits": 13,
+  "depth": 7,
+  "size": 14,
+  "type": "deterministic",
+  "status": "test written"
+ },
+ "qec9xz_n17": {
+  "category": "medium",
+  "qubits_raw": 17,
+  "qubits": 17,
+  "depth": 16,
+  "size": 53,
+  "status": "failed: no test written (>14 qubits, no analytic property, golden too large)"
+ },
+ "qf21_n15": {
+  "category": "medium",
+  "qubits_raw": 15,
+  "qubits": 15,
+  "depth": 196,
+  "size": 253,
+  "status": "failed: no test written (>14 qubits, no analytic property, golden too large)"
+ },
+ "qft_n18": {
+  "category": "medium",
+  "qubits_raw": 18,
+  "qubits": 18,
+  "depth": 133,
+  "size": 783,
+  "status": "failed: no test written (>14 qubits, no analytic property, golden too large)"
+ },
+ "qram_n20": {
+  "category": "medium",
+  "qubits_raw": 20,
+  "qubits": 20,
+  "depth": 23,
+  "size": 41,
+  "type": "deterministic",
+  "status": "test written"
+ },
+ "sat_n11": {
+  "category": "medium",
+  "qubits_raw": 11,
+  "qubits": 11,
+  "depth": 50,
+  "size": 91,
+  "type": "golden",
+  "status": "test written"
+ },
+ "seca_n11": {
+  "category": "medium",
+  "qubits_raw": 11,
+  "status": "incompatible with qtest (unitary-only): mid-circuit measurement"
+ },
+ "square_root_n18": {
+  "category": "medium",
+  "qubits_raw": 18,
+  "status": "incompatible with qtest (unitary-only): reset"
+ },
+ "swap_test_n25": {
+  "category": "medium",
+  "qubits_raw": 25,
+  "status": "out of scope: 25 qubits > 24 simulation limit"
+ },
+ "vqe_n24": {
+  "category": "medium",
+  "qubits_raw": 24,
+  "status": "skipped: 2306096 gates in the raw circuit (> 20000; transpile + mutant generation infeasible within the 30 min rule, no estimate attempted)",
+  "gates_raw": 2306096
+ },
+ "wstate_n27": {
+  "category": "medium",
+  "qubits_raw": 27,
+  "status": "out of scope: 27 qubits > 24 simulation limit"
+ }
+}

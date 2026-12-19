@@ -1,0 +1,23 @@
+.                                                                        [100%]
+=========================== qtest mutation summary ============================
+
+results/rerun_2026-11/partA_structural/pkg/as_tests/test_qrng_structural_loose.py::test_qrng_structural_loose
+  Test kind                    : structural
+      - reads circuit.count_ops (line 4)
+      - reads circuit.depth (line 5)
+    Only exact duplicates were filtered (the semantic filter assumes a behavioural test).
+  Mutant Accounting:
+    Total Generated            : 87
+    Filtered Out (Pre-Oracle)  : 3
+      - duplicate            : 3
+    Executed Mutants           : 84
+    Verdicts Copied (twins)    : 0
+
+  Results:
+    Killed Mutants             : 84
+    Survived Mutants           : 0
+
+  Mutation Scores:
+    Raw Mutation Score         : 96.6% (84 / 87)
+    Effective Mutation Score   : 100.0% (84 / 84)
+1 passed in 0.09s

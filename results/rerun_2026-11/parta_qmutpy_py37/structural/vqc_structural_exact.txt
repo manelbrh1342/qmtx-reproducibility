@@ -1,0 +1,4833 @@
+[*] Start mutation process:
+   - targets: bench.circuits_src.vqc
+   - tests: as_qmutpy_tests.test_vqc_structural_exact
+[*] 1 tests passed:
+   - as_qmutpy_tests.test_vqc_structural_exact [0.00113 s]
+[*] Start mutants generation and execution:
+   - [#   1] QGD bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.ry(0.5, 0)
++  6:     pass
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+--------------------------------------------------------------------------------
+[0.00218 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#   2] QGD bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+-  7:     qc.ry(1.0, 1)
++  7:     pass
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+--------------------------------------------------------------------------------
+[0.00361 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#   3] QGD bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+-  8:     qc.ry(1.5, 2)
++  8:     pass
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+--------------------------------------------------------------------------------
+[0.00277 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#   4] QGD bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+-  9:     qc.ry(2.0, 3)
++  9:     pass
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+--------------------------------------------------------------------------------
+[0.00110 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#   5] QGD bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+- 10:     qc.rz(0.3, 0)
++ 10:     pass
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+--------------------------------------------------------------------------------
+[0.00237 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#   6] QGD bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+- 11:     qc.rz(0.6, 1)
++ 11:     pass
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+--------------------------------------------------------------------------------
+[0.00240 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#   7] QGD bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+- 12:     qc.rz(0.9, 2)
++ 12:     pass
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+--------------------------------------------------------------------------------
+[0.00217 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#   8] QGD bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+- 13:     qc.rz(1.2, 3)
++ 13:     pass
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00162 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#   9] QGD bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+- 14:     qc.cx(0, 1)
++ 14:     pass
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00313 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  10] QGD bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+- 15:     qc.cx(1, 2)
++ 15:     pass
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00237 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  11] QGD bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+- 16:     qc.cx(2, 3)
++ 16:     pass
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00123 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  12] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.ry(0.5, 0)
++  6:     __qmutpy_qgi_func__(qc, 0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.ms(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00112 s] incompetent
+   - [#  13] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.ry(0.5, 0)
++  6:     __qmutpy_qgi_func__(qc, 0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.iswap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00338 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  14] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.ry(0.5, 0)
++  6:     __qmutpy_qgi_func__(qc, 0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.p(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00238 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  15] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.ry(0.5, 0)
++  6:     __qmutpy_qgi_func__(qc, 0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.cx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00429 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  16] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.ry(0.5, 0)
++  6:     __qmutpy_qgi_func__(qc, 0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.ry(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00233 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  17] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.ry(0.5, 0)
++  6:     __qmutpy_qgi_func__(qc, 0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.cz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00318 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  18] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.ry(0.5, 0)
++  6:     __qmutpy_qgi_func__(qc, 0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.rx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00217 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  19] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.ry(0.5, 0)
++  6:     __qmutpy_qgi_func__(qc, 0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.cy(arg1, arg2)
++ 21: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 22:     circ.ry(arg1, arg2)
++ 23:     circ.cy(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00221 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  20] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.ry(0.5, 0)
++  6:     __qmutpy_qgi_func__(qc, 0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.dcx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00345 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  21] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.ry(0.5, 0)
++  6:     __qmutpy_qgi_func__(qc, 0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.swap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00224 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  22] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.ry(0.5, 0)
++  6:     __qmutpy_qgi_func__(qc, 0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.rz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00130 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  23] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.ry(0.5, 0)
++  6:     __qmutpy_qgi_func__(qc, 0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.csx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00321 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  24] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.ry(0.5, 0)
++  6:     __qmutpy_qgi_func__(qc, 0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.ch(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00359 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  25] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+-  7:     qc.ry(1.0, 1)
++  7:     __qmutpy_qgi_func__(qc, 1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.ms(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00130 s] incompetent
+   - [#  26] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+-  7:     qc.ry(1.0, 1)
++  7:     __qmutpy_qgi_func__(qc, 1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.iswap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00214 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  27] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+-  7:     qc.ry(1.0, 1)
++  7:     __qmutpy_qgi_func__(qc, 1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.p(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00108 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  28] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+-  7:     qc.ry(1.0, 1)
++  7:     __qmutpy_qgi_func__(qc, 1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.cx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00342 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  29] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+-  7:     qc.ry(1.0, 1)
++  7:     __qmutpy_qgi_func__(qc, 1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.ry(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00219 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  30] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+-  7:     qc.ry(1.0, 1)
++  7:     __qmutpy_qgi_func__(qc, 1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.cz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00312 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  31] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+-  7:     qc.ry(1.0, 1)
++  7:     __qmutpy_qgi_func__(qc, 1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.rx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00103 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  32] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+-  7:     qc.ry(1.0, 1)
++  7:     __qmutpy_qgi_func__(qc, 1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.cy(arg1, arg2)
++ 21: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 22:     circ.ry(arg1, arg2)
++ 23:     circ.cy(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00207 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  33] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+-  7:     qc.ry(1.0, 1)
++  7:     __qmutpy_qgi_func__(qc, 1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.dcx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00268 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  34] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+-  7:     qc.ry(1.0, 1)
++  7:     __qmutpy_qgi_func__(qc, 1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.swap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00309 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  35] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+-  7:     qc.ry(1.0, 1)
++  7:     __qmutpy_qgi_func__(qc, 1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.rz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00213 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  36] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+-  7:     qc.ry(1.0, 1)
++  7:     __qmutpy_qgi_func__(qc, 1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.csx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00416 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  37] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+-  7:     qc.ry(1.0, 1)
++  7:     __qmutpy_qgi_func__(qc, 1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.ch(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00214 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  38] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+-  8:     qc.ry(1.5, 2)
++  8:     __qmutpy_qgi_func__(qc, 1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.ms(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00102 s] incompetent
+   - [#  39] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+-  8:     qc.ry(1.5, 2)
++  8:     __qmutpy_qgi_func__(qc, 1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.iswap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00213 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  40] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+-  8:     qc.ry(1.5, 2)
++  8:     __qmutpy_qgi_func__(qc, 1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.p(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00132 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  41] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+-  8:     qc.ry(1.5, 2)
++  8:     __qmutpy_qgi_func__(qc, 1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.cx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00227 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  42] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+-  8:     qc.ry(1.5, 2)
++  8:     __qmutpy_qgi_func__(qc, 1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.ry(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00111 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  43] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+-  8:     qc.ry(1.5, 2)
++  8:     __qmutpy_qgi_func__(qc, 1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.cz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00345 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  44] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+-  8:     qc.ry(1.5, 2)
++  8:     __qmutpy_qgi_func__(qc, 1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.rx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00228 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  45] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+-  8:     qc.ry(1.5, 2)
++  8:     __qmutpy_qgi_func__(qc, 1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.cy(arg1, arg2)
++ 21: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 22:     circ.ry(arg1, arg2)
++ 23:     circ.cy(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00224 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  46] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+-  8:     qc.ry(1.5, 2)
++  8:     __qmutpy_qgi_func__(qc, 1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.dcx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00230 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  47] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+-  8:     qc.ry(1.5, 2)
++  8:     __qmutpy_qgi_func__(qc, 1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.swap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00171 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  48] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+-  8:     qc.ry(1.5, 2)
++  8:     __qmutpy_qgi_func__(qc, 1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.rz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00208 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  49] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+-  8:     qc.ry(1.5, 2)
++  8:     __qmutpy_qgi_func__(qc, 1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.csx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00202 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  50] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+-  8:     qc.ry(1.5, 2)
++  8:     __qmutpy_qgi_func__(qc, 1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.ch(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00213 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  51] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+-  9:     qc.ry(2.0, 3)
++  9:     __qmutpy_qgi_func__(qc, 2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.ms(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] incompetent
+   - [#  52] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+-  9:     qc.ry(2.0, 3)
++  9:     __qmutpy_qgi_func__(qc, 2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.iswap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00323 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  53] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+-  9:     qc.ry(2.0, 3)
++  9:     __qmutpy_qgi_func__(qc, 2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.p(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00208 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  54] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+-  9:     qc.ry(2.0, 3)
++  9:     __qmutpy_qgi_func__(qc, 2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.cx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00451 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  55] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+-  9:     qc.ry(2.0, 3)
++  9:     __qmutpy_qgi_func__(qc, 2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.ry(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00112 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  56] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+-  9:     qc.ry(2.0, 3)
++  9:     __qmutpy_qgi_func__(qc, 2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.cz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00355 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  57] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+-  9:     qc.ry(2.0, 3)
++  9:     __qmutpy_qgi_func__(qc, 2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.rx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00223 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  58] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+-  9:     qc.ry(2.0, 3)
++  9:     __qmutpy_qgi_func__(qc, 2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.cy(arg1, arg2)
++ 21: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 22:     circ.ry(arg1, arg2)
++ 23:     circ.cy(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00204 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  59] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+-  9:     qc.ry(2.0, 3)
++  9:     __qmutpy_qgi_func__(qc, 2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.dcx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00220 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  60] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+-  9:     qc.ry(2.0, 3)
++  9:     __qmutpy_qgi_func__(qc, 2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.swap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00232 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  61] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+-  9:     qc.ry(2.0, 3)
++  9:     __qmutpy_qgi_func__(qc, 2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.rz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00249 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  62] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+-  9:     qc.ry(2.0, 3)
++  9:     __qmutpy_qgi_func__(qc, 2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.csx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00233 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  63] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+-  9:     qc.ry(2.0, 3)
++  9:     __qmutpy_qgi_func__(qc, 2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.ry(arg1, arg2)
++ 20:     circ.ch(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00223 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  64] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+- 10:     qc.rz(0.3, 0)
++ 10:     __qmutpy_qgi_func__(qc, 0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.ms(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] incompetent
+   - [#  65] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+- 10:     qc.rz(0.3, 0)
++ 10:     __qmutpy_qgi_func__(qc, 0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.iswap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00311 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  66] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+- 10:     qc.rz(0.3, 0)
++ 10:     __qmutpy_qgi_func__(qc, 0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.p(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00241 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  67] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+- 10:     qc.rz(0.3, 0)
++ 10:     __qmutpy_qgi_func__(qc, 0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.cx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00227 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  68] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+- 10:     qc.rz(0.3, 0)
++ 10:     __qmutpy_qgi_func__(qc, 0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.cz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00212 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  69] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+- 10:     qc.rz(0.3, 0)
++ 10:     __qmutpy_qgi_func__(qc, 0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.rx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00151 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  70] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+- 10:     qc.rz(0.3, 0)
++ 10:     __qmutpy_qgi_func__(qc, 0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.ry(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00233 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  71] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+- 10:     qc.rz(0.3, 0)
++ 10:     __qmutpy_qgi_func__(qc, 0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.cy(arg1, arg2)
++ 21: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 22:     circ.rz(arg1, arg2)
++ 23:     circ.cy(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00215 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  72] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+- 10:     qc.rz(0.3, 0)
++ 10:     __qmutpy_qgi_func__(qc, 0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.dcx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00222 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  73] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+- 10:     qc.rz(0.3, 0)
++ 10:     __qmutpy_qgi_func__(qc, 0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.swap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00345 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  74] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+- 10:     qc.rz(0.3, 0)
++ 10:     __qmutpy_qgi_func__(qc, 0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.rz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00206 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  75] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+- 10:     qc.rz(0.3, 0)
++ 10:     __qmutpy_qgi_func__(qc, 0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.csx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00668 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  76] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+- 10:     qc.rz(0.3, 0)
++ 10:     __qmutpy_qgi_func__(qc, 0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.ch(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00339 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  77] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+- 11:     qc.rz(0.6, 1)
++ 11:     __qmutpy_qgi_func__(qc, 0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.ms(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00052 s] incompetent
+   - [#  78] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+- 11:     qc.rz(0.6, 1)
++ 11:     __qmutpy_qgi_func__(qc, 0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.iswap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00204 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  79] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+- 11:     qc.rz(0.6, 1)
++ 11:     __qmutpy_qgi_func__(qc, 0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.p(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00111 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  80] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+- 11:     qc.rz(0.6, 1)
++ 11:     __qmutpy_qgi_func__(qc, 0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.cx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00433 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  81] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+- 11:     qc.rz(0.6, 1)
++ 11:     __qmutpy_qgi_func__(qc, 0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.cz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  82] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+- 11:     qc.rz(0.6, 1)
++ 11:     __qmutpy_qgi_func__(qc, 0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.rx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00107 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  83] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+- 11:     qc.rz(0.6, 1)
++ 11:     __qmutpy_qgi_func__(qc, 0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.ry(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00212 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  84] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+- 11:     qc.rz(0.6, 1)
++ 11:     __qmutpy_qgi_func__(qc, 0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.cy(arg1, arg2)
++ 21: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 22:     circ.rz(arg1, arg2)
++ 23:     circ.cy(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00340 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  85] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+- 11:     qc.rz(0.6, 1)
++ 11:     __qmutpy_qgi_func__(qc, 0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.dcx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  86] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+- 11:     qc.rz(0.6, 1)
++ 11:     __qmutpy_qgi_func__(qc, 0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.swap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00205 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  87] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+- 11:     qc.rz(0.6, 1)
++ 11:     __qmutpy_qgi_func__(qc, 0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.rz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00220 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  88] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+- 11:     qc.rz(0.6, 1)
++ 11:     __qmutpy_qgi_func__(qc, 0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.csx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00223 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  89] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+- 11:     qc.rz(0.6, 1)
++ 11:     __qmutpy_qgi_func__(qc, 0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.ch(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00299 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  90] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+- 12:     qc.rz(0.9, 2)
++ 12:     __qmutpy_qgi_func__(qc, 0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.ms(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00116 s] incompetent
+   - [#  91] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+- 12:     qc.rz(0.9, 2)
++ 12:     __qmutpy_qgi_func__(qc, 0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.iswap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00316 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  92] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+- 12:     qc.rz(0.9, 2)
++ 12:     __qmutpy_qgi_func__(qc, 0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.p(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00249 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  93] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+- 12:     qc.rz(0.9, 2)
++ 12:     __qmutpy_qgi_func__(qc, 0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.cx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00238 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  94] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+- 12:     qc.rz(0.9, 2)
++ 12:     __qmutpy_qgi_func__(qc, 0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.cz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00340 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  95] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+- 12:     qc.rz(0.9, 2)
++ 12:     __qmutpy_qgi_func__(qc, 0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.rx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00225 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  96] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+- 12:     qc.rz(0.9, 2)
++ 12:     __qmutpy_qgi_func__(qc, 0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.ry(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00271 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  97] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+- 12:     qc.rz(0.9, 2)
++ 12:     __qmutpy_qgi_func__(qc, 0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.cy(arg1, arg2)
++ 21: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 22:     circ.rz(arg1, arg2)
++ 23:     circ.cy(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00296 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  98] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+- 12:     qc.rz(0.9, 2)
++ 12:     __qmutpy_qgi_func__(qc, 0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.dcx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00226 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [#  99] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+- 12:     qc.rz(0.9, 2)
++ 12:     __qmutpy_qgi_func__(qc, 0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.swap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00286 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 100] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+- 12:     qc.rz(0.9, 2)
++ 12:     __qmutpy_qgi_func__(qc, 0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.rz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00225 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 101] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+- 12:     qc.rz(0.9, 2)
++ 12:     __qmutpy_qgi_func__(qc, 0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.csx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00449 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 102] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+- 12:     qc.rz(0.9, 2)
++ 12:     __qmutpy_qgi_func__(qc, 0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.ch(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00218 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 103] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+- 13:     qc.rz(1.2, 3)
++ 13:     __qmutpy_qgi_func__(qc, 1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.ms(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00215 s] incompetent
+   - [# 104] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+- 13:     qc.rz(1.2, 3)
++ 13:     __qmutpy_qgi_func__(qc, 1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.iswap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00424 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 105] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+- 13:     qc.rz(1.2, 3)
++ 13:     __qmutpy_qgi_func__(qc, 1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.p(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00232 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 106] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+- 13:     qc.rz(1.2, 3)
++ 13:     __qmutpy_qgi_func__(qc, 1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.cx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00345 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 107] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+- 13:     qc.rz(1.2, 3)
++ 13:     __qmutpy_qgi_func__(qc, 1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.cz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00205 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 108] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+- 13:     qc.rz(1.2, 3)
++ 13:     __qmutpy_qgi_func__(qc, 1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.rx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00158 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 109] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+- 13:     qc.rz(1.2, 3)
++ 13:     __qmutpy_qgi_func__(qc, 1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.ry(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00213 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 110] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+- 13:     qc.rz(1.2, 3)
++ 13:     __qmutpy_qgi_func__(qc, 1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.cy(arg1, arg2)
++ 21: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 22:     circ.rz(arg1, arg2)
++ 23:     circ.cy(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00357 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 111] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+- 13:     qc.rz(1.2, 3)
++ 13:     __qmutpy_qgi_func__(qc, 1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.dcx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00344 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 112] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+- 13:     qc.rz(1.2, 3)
++ 13:     __qmutpy_qgi_func__(qc, 1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.swap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00207 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 113] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+- 13:     qc.rz(1.2, 3)
++ 13:     __qmutpy_qgi_func__(qc, 1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.rz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00210 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 114] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+- 13:     qc.rz(1.2, 3)
++ 13:     __qmutpy_qgi_func__(qc, 1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.csx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00397 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 115] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+- 13:     qc.rz(1.2, 3)
++ 13:     __qmutpy_qgi_func__(qc, 1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.rz(arg1, arg2)
++ 20:     circ.ch(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00202 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 116] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+- 14:     qc.cx(0, 1)
++ 14:     __qmutpy_qgi_func__(qc, 0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.ms(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00186 s] incompetent
+   - [# 117] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+- 14:     qc.cx(0, 1)
++ 14:     __qmutpy_qgi_func__(qc, 0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.iswap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00257 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 118] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+- 14:     qc.cx(0, 1)
++ 14:     __qmutpy_qgi_func__(qc, 0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.p(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00265 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 119] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+- 14:     qc.cx(0, 1)
++ 14:     __qmutpy_qgi_func__(qc, 0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.cx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00212 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 120] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+- 14:     qc.cx(0, 1)
++ 14:     __qmutpy_qgi_func__(qc, 0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.cz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00203 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 121] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+- 14:     qc.cx(0, 1)
++ 14:     __qmutpy_qgi_func__(qc, 0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.rx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00159 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 122] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+- 14:     qc.cx(0, 1)
++ 14:     __qmutpy_qgi_func__(qc, 0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.ry(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00206 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 123] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+- 14:     qc.cx(0, 1)
++ 14:     __qmutpy_qgi_func__(qc, 0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.cy(arg1, arg2)
++ 21: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 22:     circ.cx(arg1, arg2)
++ 23:     circ.cy(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00103 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 124] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+- 14:     qc.cx(0, 1)
++ 14:     __qmutpy_qgi_func__(qc, 0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.dcx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00202 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 125] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+- 14:     qc.cx(0, 1)
++ 14:     __qmutpy_qgi_func__(qc, 0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.swap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00298 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 126] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+- 14:     qc.cx(0, 1)
++ 14:     __qmutpy_qgi_func__(qc, 0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.rz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 127] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+- 14:     qc.cx(0, 1)
++ 14:     __qmutpy_qgi_func__(qc, 0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.csx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00152 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 128] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+- 14:     qc.cx(0, 1)
++ 14:     __qmutpy_qgi_func__(qc, 0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.ch(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00161 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 129] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+- 15:     qc.cx(1, 2)
++ 15:     __qmutpy_qgi_func__(qc, 1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.ms(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00060 s] incompetent
+   - [# 130] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+- 15:     qc.cx(1, 2)
++ 15:     __qmutpy_qgi_func__(qc, 1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.iswap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00171 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 131] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+- 15:     qc.cx(1, 2)
++ 15:     __qmutpy_qgi_func__(qc, 1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.p(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00213 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 132] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+- 15:     qc.cx(1, 2)
++ 15:     __qmutpy_qgi_func__(qc, 1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.cx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00112 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 133] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+- 15:     qc.cx(1, 2)
++ 15:     __qmutpy_qgi_func__(qc, 1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.cz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00102 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 134] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+- 15:     qc.cx(1, 2)
++ 15:     __qmutpy_qgi_func__(qc, 1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.rx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00213 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 135] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+- 15:     qc.cx(1, 2)
++ 15:     __qmutpy_qgi_func__(qc, 1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.ry(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00112 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 136] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+- 15:     qc.cx(1, 2)
++ 15:     __qmutpy_qgi_func__(qc, 1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.cy(arg1, arg2)
++ 21: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 22:     circ.cx(arg1, arg2)
++ 23:     circ.cy(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00110 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 137] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+- 15:     qc.cx(1, 2)
++ 15:     __qmutpy_qgi_func__(qc, 1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.dcx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00318 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 138] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+- 15:     qc.cx(1, 2)
++ 15:     __qmutpy_qgi_func__(qc, 1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.swap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 139] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+- 15:     qc.cx(1, 2)
++ 15:     __qmutpy_qgi_func__(qc, 1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.rz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00204 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 140] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+- 15:     qc.cx(1, 2)
++ 15:     __qmutpy_qgi_func__(qc, 1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.csx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.01039 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 141] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+- 15:     qc.cx(1, 2)
++ 15:     __qmutpy_qgi_func__(qc, 1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.ch(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00203 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 142] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+- 16:     qc.cx(2, 3)
++ 16:     __qmutpy_qgi_func__(qc, 2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.ms(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00153 s] incompetent
+   - [# 143] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+- 16:     qc.cx(2, 3)
++ 16:     __qmutpy_qgi_func__(qc, 2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.iswap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00205 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 144] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+- 16:     qc.cx(2, 3)
++ 16:     __qmutpy_qgi_func__(qc, 2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.p(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00103 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 145] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+- 16:     qc.cx(2, 3)
++ 16:     __qmutpy_qgi_func__(qc, 2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.cx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00103 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 146] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+- 16:     qc.cx(2, 3)
++ 16:     __qmutpy_qgi_func__(qc, 2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.cz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00110 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 147] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+- 16:     qc.cx(2, 3)
++ 16:     __qmutpy_qgi_func__(qc, 2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.rx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00229 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 148] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+- 16:     qc.cx(2, 3)
++ 16:     __qmutpy_qgi_func__(qc, 2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.ry(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00203 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 149] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+- 16:     qc.cx(2, 3)
++ 16:     __qmutpy_qgi_func__(qc, 2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.cy(arg1, arg2)
++ 21: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 22:     circ.cx(arg1, arg2)
++ 23:     circ.cy(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00111 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 150] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+- 16:     qc.cx(2, 3)
++ 16:     __qmutpy_qgi_func__(qc, 2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.dcx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00211 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 151] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+- 16:     qc.cx(2, 3)
++ 16:     __qmutpy_qgi_func__(qc, 2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.swap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00212 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 152] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+- 16:     qc.cx(2, 3)
++ 16:     __qmutpy_qgi_func__(qc, 2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.rz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00110 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 153] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+- 16:     qc.cx(2, 3)
++ 16:     __qmutpy_qgi_func__(qc, 2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.csx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00104 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 154] QGI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+- 16:     qc.cx(2, 3)
++ 16:     __qmutpy_qgi_func__(qc, 2, 3)
+  17:     return qc
++ 18: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 19:     circ.cx(arg1, arg2)
++ 20:     circ.ch(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00220 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 155] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.ry(0.5, 0)
++  6:     qc.ms(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+--------------------------------------------------------------------------------
+[0.00000 s] incompetent
+   - [# 156] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.ry(0.5, 0)
++  6:     qc.iswap(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+--------------------------------------------------------------------------------
+[0.00211 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 157] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.ry(0.5, 0)
++  6:     qc.p(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+--------------------------------------------------------------------------------
+[0.00104 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 158] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.ry(0.5, 0)
++  6:     qc.cx(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+--------------------------------------------------------------------------------
+[0.00217 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 159] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.ry(0.5, 0)
++  6:     qc.cz(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+--------------------------------------------------------------------------------
+[0.00203 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 160] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.ry(0.5, 0)
++  6:     qc.rx(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+--------------------------------------------------------------------------------
+[0.00101 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 161] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.ry(0.5, 0)
++  6:     qc.cy(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+--------------------------------------------------------------------------------
+[0.00202 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 162] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.ry(0.5, 0)
++  6:     qc.dcx(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 163] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.ry(0.5, 0)
++  6:     qc.swap(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+--------------------------------------------------------------------------------
+[0.00154 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 164] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.ry(0.5, 0)
++  6:     qc.rz(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+--------------------------------------------------------------------------------
+[0.00239 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 165] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.ry(0.5, 0)
++  6:     qc.csx(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+--------------------------------------------------------------------------------
+[0.00228 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 166] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.ry(0.5, 0)
++  6:     qc.ch(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+--------------------------------------------------------------------------------
+[0.00106 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 167] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+-  7:     qc.ry(1.0, 1)
++  7:     qc.ms(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+--------------------------------------------------------------------------------
+[0.00101 s] incompetent
+   - [# 168] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+-  7:     qc.ry(1.0, 1)
++  7:     qc.iswap(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+--------------------------------------------------------------------------------
+[0.00124 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 169] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+-  7:     qc.ry(1.0, 1)
++  7:     qc.p(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+--------------------------------------------------------------------------------
+[0.00161 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 170] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+-  7:     qc.ry(1.0, 1)
++  7:     qc.cx(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+--------------------------------------------------------------------------------
+[0.00118 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 171] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+-  7:     qc.ry(1.0, 1)
++  7:     qc.cz(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 172] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+-  7:     qc.ry(1.0, 1)
++  7:     qc.rx(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+--------------------------------------------------------------------------------
+[0.00096 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 173] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+-  7:     qc.ry(1.0, 1)
++  7:     qc.cy(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+--------------------------------------------------------------------------------
+[0.00174 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 174] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+-  7:     qc.ry(1.0, 1)
++  7:     qc.dcx(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 175] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+-  7:     qc.ry(1.0, 1)
++  7:     qc.swap(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+--------------------------------------------------------------------------------
+[0.00211 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 176] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+-  7:     qc.ry(1.0, 1)
++  7:     qc.rz(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+--------------------------------------------------------------------------------
+[0.00102 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 177] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+-  7:     qc.ry(1.0, 1)
++  7:     qc.csx(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+--------------------------------------------------------------------------------
+[0.00214 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 178] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+-  7:     qc.ry(1.0, 1)
++  7:     qc.ch(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+--------------------------------------------------------------------------------
+[0.00111 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 179] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+-  8:     qc.ry(1.5, 2)
++  8:     qc.ms(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+--------------------------------------------------------------------------------
+[0.00101 s] incompetent
+   - [# 180] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+-  8:     qc.ry(1.5, 2)
++  8:     qc.iswap(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+--------------------------------------------------------------------------------
+[0.00197 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 181] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+-  8:     qc.ry(1.5, 2)
++  8:     qc.p(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 182] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+-  8:     qc.ry(1.5, 2)
++  8:     qc.cx(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+--------------------------------------------------------------------------------
+[0.01157 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 183] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+-  8:     qc.ry(1.5, 2)
++  8:     qc.cz(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 184] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+-  8:     qc.ry(1.5, 2)
++  8:     qc.rx(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+--------------------------------------------------------------------------------
+[0.00891 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 185] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+-  8:     qc.ry(1.5, 2)
++  8:     qc.cy(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+--------------------------------------------------------------------------------
+[0.00204 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 186] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+-  8:     qc.ry(1.5, 2)
++  8:     qc.dcx(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 187] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+-  8:     qc.ry(1.5, 2)
++  8:     qc.swap(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+--------------------------------------------------------------------------------
+[0.00520 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 188] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+-  8:     qc.ry(1.5, 2)
++  8:     qc.rz(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+--------------------------------------------------------------------------------
+[0.00151 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 189] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+-  8:     qc.ry(1.5, 2)
++  8:     qc.csx(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+--------------------------------------------------------------------------------
+[0.00217 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 190] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+-  8:     qc.ry(1.5, 2)
++  8:     qc.ch(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+--------------------------------------------------------------------------------
+[0.00118 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 191] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+-  9:     qc.ry(2.0, 3)
++  9:     qc.ms(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+--------------------------------------------------------------------------------
+[0.00000 s] incompetent
+   - [# 192] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+-  9:     qc.ry(2.0, 3)
++  9:     qc.iswap(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+--------------------------------------------------------------------------------
+[0.00340 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 193] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+-  9:     qc.ry(2.0, 3)
++  9:     qc.p(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+--------------------------------------------------------------------------------
+[0.00231 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 194] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+-  9:     qc.ry(2.0, 3)
++  9:     qc.cx(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+--------------------------------------------------------------------------------
+[0.00173 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 195] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+-  9:     qc.ry(2.0, 3)
++  9:     qc.cz(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+--------------------------------------------------------------------------------
+[0.00333 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 196] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+-  9:     qc.ry(2.0, 3)
++  9:     qc.rx(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+--------------------------------------------------------------------------------
+[0.00241 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 197] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+-  9:     qc.ry(2.0, 3)
++  9:     qc.cy(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+--------------------------------------------------------------------------------
+[0.00214 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 198] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+-  9:     qc.ry(2.0, 3)
++  9:     qc.dcx(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+--------------------------------------------------------------------------------
+[0.00222 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 199] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+-  9:     qc.ry(2.0, 3)
++  9:     qc.swap(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+--------------------------------------------------------------------------------
+[0.00278 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 200] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+-  9:     qc.ry(2.0, 3)
++  9:     qc.rz(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+--------------------------------------------------------------------------------
+[0.00231 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 201] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+-  9:     qc.ry(2.0, 3)
++  9:     qc.csx(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+--------------------------------------------------------------------------------
+[0.00338 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 202] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+-  9:     qc.ry(2.0, 3)
++  9:     qc.ch(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+--------------------------------------------------------------------------------
+[0.00304 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 203] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+- 10:     qc.rz(0.3, 0)
++ 10:     qc.ms(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+--------------------------------------------------------------------------------
+[0.00114 s] incompetent
+   - [# 204] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+- 10:     qc.rz(0.3, 0)
++ 10:     qc.iswap(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+--------------------------------------------------------------------------------
+[0.00230 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 205] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+- 10:     qc.rz(0.3, 0)
++ 10:     qc.p(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+--------------------------------------------------------------------------------
+[0.00227 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 206] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+- 10:     qc.rz(0.3, 0)
++ 10:     qc.cx(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+--------------------------------------------------------------------------------
+[0.00137 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 207] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+- 10:     qc.rz(0.3, 0)
++ 10:     qc.cz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+--------------------------------------------------------------------------------
+[0.00214 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 208] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+- 10:     qc.rz(0.3, 0)
++ 10:     qc.rx(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+--------------------------------------------------------------------------------
+[0.00168 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 209] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+- 10:     qc.rz(0.3, 0)
++ 10:     qc.ry(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+--------------------------------------------------------------------------------
+[0.00129 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 210] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+- 10:     qc.rz(0.3, 0)
++ 10:     qc.cy(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+--------------------------------------------------------------------------------
+[0.00112 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 211] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+- 10:     qc.rz(0.3, 0)
++ 10:     qc.dcx(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+--------------------------------------------------------------------------------
+[0.00215 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 212] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+- 10:     qc.rz(0.3, 0)
++ 10:     qc.swap(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+--------------------------------------------------------------------------------
+[0.00220 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 213] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+- 10:     qc.rz(0.3, 0)
++ 10:     qc.csx(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+--------------------------------------------------------------------------------
+[0.00218 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 214] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+- 10:     qc.rz(0.3, 0)
++ 10:     qc.ch(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+--------------------------------------------------------------------------------
+[0.00112 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 215] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+- 11:     qc.rz(0.6, 1)
++ 11:     qc.ms(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+--------------------------------------------------------------------------------
+[0.00078 s] incompetent
+   - [# 216] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+- 11:     qc.rz(0.6, 1)
++ 11:     qc.iswap(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+--------------------------------------------------------------------------------
+[0.00260 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 217] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+- 11:     qc.rz(0.6, 1)
++ 11:     qc.p(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+--------------------------------------------------------------------------------
+[0.00110 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 218] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+- 11:     qc.rz(0.6, 1)
++ 11:     qc.cx(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+--------------------------------------------------------------------------------
+[0.00207 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 219] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+- 11:     qc.rz(0.6, 1)
++ 11:     qc.cz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+--------------------------------------------------------------------------------
+[0.00212 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 220] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+- 11:     qc.rz(0.6, 1)
++ 11:     qc.rx(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+--------------------------------------------------------------------------------
+[0.00222 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 221] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+- 11:     qc.rz(0.6, 1)
++ 11:     qc.ry(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+--------------------------------------------------------------------------------
+[0.00202 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 222] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+- 11:     qc.rz(0.6, 1)
++ 11:     qc.cy(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+--------------------------------------------------------------------------------
+[0.00310 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 223] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+- 11:     qc.rz(0.6, 1)
++ 11:     qc.dcx(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+--------------------------------------------------------------------------------
+[0.00300 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 224] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+- 11:     qc.rz(0.6, 1)
++ 11:     qc.swap(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 225] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+- 11:     qc.rz(0.6, 1)
++ 11:     qc.csx(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+--------------------------------------------------------------------------------
+[0.00204 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 226] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+- 11:     qc.rz(0.6, 1)
++ 11:     qc.ch(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+--------------------------------------------------------------------------------
+[0.00467 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 227] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+- 12:     qc.rz(0.9, 2)
++ 12:     qc.ms(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+--------------------------------------------------------------------------------
+[0.00000 s] incompetent
+   - [# 228] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+- 12:     qc.rz(0.9, 2)
++ 12:     qc.iswap(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+--------------------------------------------------------------------------------
+[0.00204 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 229] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+- 12:     qc.rz(0.9, 2)
++ 12:     qc.p(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+--------------------------------------------------------------------------------
+[0.00324 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 230] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+- 12:     qc.rz(0.9, 2)
++ 12:     qc.cx(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+--------------------------------------------------------------------------------
+[0.00305 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 231] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+- 12:     qc.rz(0.9, 2)
++ 12:     qc.cz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+--------------------------------------------------------------------------------
+[0.00321 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 232] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+- 12:     qc.rz(0.9, 2)
++ 12:     qc.rx(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+--------------------------------------------------------------------------------
+[0.00102 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 233] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+- 12:     qc.rz(0.9, 2)
++ 12:     qc.ry(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+--------------------------------------------------------------------------------
+[0.00129 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 234] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+- 12:     qc.rz(0.9, 2)
++ 12:     qc.cy(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+--------------------------------------------------------------------------------
+[0.00347 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 235] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+- 12:     qc.rz(0.9, 2)
++ 12:     qc.dcx(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+--------------------------------------------------------------------------------
+[0.00302 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 236] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+- 12:     qc.rz(0.9, 2)
++ 12:     qc.swap(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+--------------------------------------------------------------------------------
+[0.00218 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 237] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+- 12:     qc.rz(0.9, 2)
++ 12:     qc.csx(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+--------------------------------------------------------------------------------
+[0.00345 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 238] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+- 12:     qc.rz(0.9, 2)
++ 12:     qc.ch(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+--------------------------------------------------------------------------------
+[0.00297 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 239] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+- 13:     qc.rz(1.2, 3)
++ 13:     qc.ms(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00102 s] incompetent
+   - [# 240] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+- 13:     qc.rz(1.2, 3)
++ 13:     qc.iswap(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00210 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 241] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+- 13:     qc.rz(1.2, 3)
++ 13:     qc.p(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 242] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+- 13:     qc.rz(1.2, 3)
++ 13:     qc.cx(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00219 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 243] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+- 13:     qc.rz(1.2, 3)
++ 13:     qc.cz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00322 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 244] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+- 13:     qc.rz(1.2, 3)
++ 13:     qc.rx(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00102 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 245] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+- 13:     qc.rz(1.2, 3)
++ 13:     qc.ry(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00108 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 246] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+- 13:     qc.rz(1.2, 3)
++ 13:     qc.cy(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00166 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 247] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+- 13:     qc.rz(1.2, 3)
++ 13:     qc.dcx(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00326 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 248] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+- 13:     qc.rz(1.2, 3)
++ 13:     qc.swap(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00114 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 249] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+- 13:     qc.rz(1.2, 3)
++ 13:     qc.csx(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00110 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 250] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+- 13:     qc.rz(1.2, 3)
++ 13:     qc.ch(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00224 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 251] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+- 14:     qc.cx(0, 1)
++ 14:     qc.ms(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00102 s] incompetent
+   - [# 252] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+- 14:     qc.cx(0, 1)
++ 14:     qc.iswap(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00234 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 253] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+- 14:     qc.cx(0, 1)
++ 14:     qc.p(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00205 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 254] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+- 14:     qc.cx(0, 1)
++ 14:     qc.cz(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00208 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 255] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+- 14:     qc.cx(0, 1)
++ 14:     qc.rx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 256] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+- 14:     qc.cx(0, 1)
++ 14:     qc.ry(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.01482 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 257] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+- 14:     qc.cx(0, 1)
++ 14:     qc.cy(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00223 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 258] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+- 14:     qc.cx(0, 1)
++ 14:     qc.dcx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00109 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 259] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+- 14:     qc.cx(0, 1)
++ 14:     qc.swap(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00114 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 260] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+- 14:     qc.cx(0, 1)
++ 14:     qc.rz(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00172 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 261] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+- 14:     qc.cx(0, 1)
++ 14:     qc.csx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00113 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 262] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+- 14:     qc.cx(0, 1)
++ 14:     qc.ch(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00232 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 263] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+- 15:     qc.cx(1, 2)
++ 15:     qc.ms(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00111 s] incompetent
+   - [# 264] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+- 15:     qc.cx(1, 2)
++ 15:     qc.iswap(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00110 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 265] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+- 15:     qc.cx(1, 2)
++ 15:     qc.p(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00220 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 266] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+- 15:     qc.cx(1, 2)
++ 15:     qc.cz(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 267] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+- 15:     qc.cx(1, 2)
++ 15:     qc.rx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00204 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 268] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+- 15:     qc.cx(1, 2)
++ 15:     qc.ry(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00105 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 269] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+- 15:     qc.cx(1, 2)
++ 15:     qc.cy(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00208 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 270] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+- 15:     qc.cx(1, 2)
++ 15:     qc.dcx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00206 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 271] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+- 15:     qc.cx(1, 2)
++ 15:     qc.swap(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00305 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 272] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+- 15:     qc.cx(1, 2)
++ 15:     qc.rz(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00369 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 273] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+- 15:     qc.cx(1, 2)
++ 15:     qc.csx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00154 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 274] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+- 15:     qc.cx(1, 2)
++ 15:     qc.ch(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00097 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 275] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+- 16:     qc.cx(2, 3)
++ 16:     qc.ms(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00165 s] incompetent
+   - [# 276] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+- 16:     qc.cx(2, 3)
++ 16:     qc.iswap(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00236 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 277] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+- 16:     qc.cx(2, 3)
++ 16:     qc.p(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00103 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 278] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+- 16:     qc.cx(2, 3)
++ 16:     qc.cz(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00054 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 279] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+- 16:     qc.cx(2, 3)
++ 16:     qc.rx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00117 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 280] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+- 16:     qc.cx(2, 3)
++ 16:     qc.ry(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00232 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 281] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+- 16:     qc.cx(2, 3)
++ 16:     qc.cy(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 282] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+- 16:     qc.cx(2, 3)
++ 16:     qc.dcx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 283] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+- 16:     qc.cx(2, 3)
++ 16:     qc.swap(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00290 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 284] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+- 16:     qc.cx(2, 3)
++ 16:     qc.rz(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00170 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 285] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+- 16:     qc.cx(2, 3)
++ 16:     qc.csx(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00149 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 286] QGR bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+- 16:     qc.cx(2, 3)
++ 16:     qc.ch(2, 3)
+  17:     return qc
+--------------------------------------------------------------------------------
+[0.00240 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 287] QMI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.ry(0.5, 0)
++  6:     __qmutpy_qmi_func__(qc, 0.5)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qmi_func__(circ, qubit):
++ 19:     circ.x(qubit)
++ 20:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 21:     circ.add_register(measur_cr)
++ 22:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 288] QMI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+-  7:     qc.ry(1.0, 1)
++  7:     __qmutpy_qmi_func__(qc, 1.0)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qmi_func__(circ, qubit):
++ 19:     circ.x(qubit)
++ 20:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 21:     circ.add_register(measur_cr)
++ 22:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00219 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 289] QMI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+-  8:     qc.ry(1.5, 2)
++  8:     __qmutpy_qmi_func__(qc, 1.5)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qmi_func__(circ, qubit):
++ 19:     circ.x(qubit)
++ 20:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 21:     circ.add_register(measur_cr)
++ 22:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.01318 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 290] QMI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+-  9:     qc.ry(2.0, 3)
++  9:     __qmutpy_qmi_func__(qc, 2.0)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qmi_func__(circ, qubit):
++ 19:     circ.x(qubit)
++ 20:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 21:     circ.add_register(measur_cr)
++ 22:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 291] QMI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   6:     qc.ry(0.5, 0)
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+- 10:     qc.rz(0.3, 0)
++ 10:     __qmutpy_qmi_func__(qc, 0.3)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qmi_func__(circ, qubit):
++ 19:     circ.x(qubit)
++ 20:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 21:     circ.add_register(measur_cr)
++ 22:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.01571 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 292] QMI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   7:     qc.ry(1.0, 1)
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+- 11:     qc.rz(0.6, 1)
++ 11:     __qmutpy_qmi_func__(qc, 0.6)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qmi_func__(circ, qubit):
++ 19:     circ.x(qubit)
++ 20:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 21:     circ.add_register(measur_cr)
++ 22:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.01668 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 293] QMI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   8:     qc.ry(1.5, 2)
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+- 12:     qc.rz(0.9, 2)
++ 12:     __qmutpy_qmi_func__(qc, 0.9)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qmi_func__(circ, qubit):
++ 19:     circ.x(qubit)
++ 20:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 21:     circ.add_register(measur_cr)
++ 22:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00221 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 294] QMI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+   9:     qc.ry(2.0, 3)
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+- 13:     qc.rz(1.2, 3)
++ 13:     __qmutpy_qmi_func__(qc, 1.2)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qmi_func__(circ, qubit):
++ 19:     circ.x(qubit)
++ 20:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 21:     circ.add_register(measur_cr)
++ 22:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 295] QMI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  10:     qc.rz(0.3, 0)
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+- 14:     qc.cx(0, 1)
++ 14:     __qmutpy_qmi_func__(qc, 0)
+  15:     qc.cx(1, 2)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qmi_func__(circ, qubit):
++ 19:     circ.x(qubit)
++ 20:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 21:     circ.add_register(measur_cr)
++ 22:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00223 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 296] QMI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  11:     qc.rz(0.6, 1)
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+- 15:     qc.cx(1, 2)
++ 15:     __qmutpy_qmi_func__(qc, 1)
+  16:     qc.cx(2, 3)
+  17:     return qc
++ 18: def __qmutpy_qmi_func__(circ, qubit):
++ 19:     circ.x(qubit)
++ 20:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 21:     circ.add_register(measur_cr)
++ 22:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00304 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+   - [# 297] QMI bench.circuits_src.vqc: 
+--------------------------------------------------------------------------------
+  12:     qc.rz(0.9, 2)
+  13:     qc.rz(1.2, 3)
+  14:     qc.cx(0, 1)
+  15:     qc.cx(1, 2)
+- 16:     qc.cx(2, 3)
++ 16:     __qmutpy_qmi_func__(qc, 2)
+  17:     return qc
++ 18: def __qmutpy_qmi_func__(circ, qubit):
++ 19:     circ.x(qubit)
++ 20:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 21:     circ.add_register(measur_cr)
++ 22:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00762 s] killed by test_vqc_structural_exact (as_qmutpy_tests.test_vqc_structural_exact.T)
+[*] Mutation score [5.67165 s]: 100.0%
+   - all: 297
+   - killed: 275 (92.6%)
+   - survived: 0 (0.0%)
+   - incompetent: 22 (7.4%)
+   - timeout: 0 (0.0%)

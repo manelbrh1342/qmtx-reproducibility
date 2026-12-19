@@ -1,0 +1,72 @@
+.                                                                        [100%]
+=========================== qtest mutation summary ============================
+
+bench/qtest_tests/test_bell_weak.py::test_bell_weak
+  Test kind                    : behavioural
+  Mutant Accounting:
+    Total Generated            : 70
+    Filtered Out (Pre-Oracle)  : 12
+      - duplicate            : 2
+      - input_masked         : 10
+    Executed Mutants           : 58
+    Verdicts Copied (twins)    : 3
+
+  Results:
+    Killed Mutants             : 46
+    Survived Mutants           : 12
+
+  Mutation Scores:
+    Raw Mutation Score         : 65.7% (46 / 70)
+    Effective Mutation Score   : 79.3% (46 / 58)
+
+  Survived Mutants (from Executed Set):
+    By reason: weak_assertion_phase_blind: 12
+    - replacement at gate 0
+      Reason: weak_assertion_phase_blind
+      Explanation: This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).
+      Suggestion: Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes.
+    - replacement at gate 1
+      Reason: weak_assertion_phase_blind
+      Explanation: This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).
+      Suggestion: Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes.
+    - gate_insertion at slot 0
+      Reason: weak_assertion_phase_blind
+      Explanation: This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).
+      Suggestion: Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes.
+    - gate_insertion at slot 0
+      Reason: weak_assertion_phase_blind
+      Explanation: This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).
+      Suggestion: Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes.
+    - gate_insertion at slot 1
+      Reason: weak_assertion_phase_blind
+      Explanation: This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).
+      Suggestion: Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes.
+    - gate_insertion at slot 1
+      Reason: weak_assertion_phase_blind
+      Explanation: This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).
+      Suggestion: Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes.
+    - gate_insertion at slot 1
+      Reason: weak_assertion_phase_blind
+      Explanation: This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).
+      Suggestion: Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes.
+    - gate_insertion at slot 2
+      Reason: weak_assertion_phase_blind
+      Explanation: This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).
+      Suggestion: Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes.
+    - gate_insertion at slot 2
+      Reason: weak_assertion_phase_blind
+      Explanation: This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).
+      Suggestion: Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes.
+    - gate_insertion at slot 2
+      Reason: weak_assertion_phase_blind
+      Explanation: This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).
+      Suggestion: Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes.
+    - gate_insertion at slot 2
+      Reason: weak_assertion_phase_blind
+      Explanation: This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).
+      Suggestion: Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes.
+    - gate_insertion at slot 2
+      Reason: weak_assertion_phase_blind
+      Explanation: This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).
+      Suggestion: Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes.
+1 passed in 0.08s

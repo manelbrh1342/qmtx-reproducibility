@@ -1,0 +1,22 @@
+.                                                                        [100%]
+=========================== qtest mutation summary ============================
+
+bench/qtest_tests/test_param_strong.py::test_param_strong
+  Test kind                    : behavioural
+  Mutant Accounting:
+    Total Generated            : 30
+    Filtered Out (Pre-Oracle)  : 6
+      - duplicate            : 1
+      - global_phase         : 1
+      - input_masked         : 4
+    Executed Mutants           : 24
+    Verdicts Copied (twins)    : 0
+
+  Results:
+    Killed Mutants             : 24
+    Survived Mutants           : 0
+
+  Mutation Scores:
+    Raw Mutation Score         : 80.0% (24 / 30)
+    Effective Mutation Score   : 100.0% (24 / 24)
+1 passed in 0.06s

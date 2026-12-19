@@ -1,0 +1,384 @@
+{
+"bell": {
+"deletion": [
+2,
+2
+],
+"replacement": [
+30,
+28
+],
+"qubit_swap": [
+1,
+1
+],
+"ins_x": [
+6,
+4
+],
+"ins_y": [
+6,
+4
+],
+"ins_z": [
+6,
+0
+],
+"ins_h": [
+5,
+5
+],
+"ins_s": [
+6,
+0
+],
+"ins_cx": [
+2,
+2
+],
+"ins_cz": [
+3,
+0
+],
+"control_flip": [
+1,
+1
+]
+},
+"qrng": {
+"deletion": [
+3,
+3
+],
+"replacement": [
+24,
+21
+],
+"ins_x": [
+12,
+0
+],
+"ins_y": [
+12,
+0
+],
+"ins_z": [
+12,
+0
+],
+"ins_h": [
+9,
+9
+],
+"ins_s": [
+12,
+0
+]
+},
+"ghz": {
+"deletion": [
+3,
+3
+],
+"replacement": [
+52,
+49
+],
+"qubit_swap": [
+2,
+2
+],
+"ins_x": [
+12,
+10
+],
+"ins_y": [
+12,
+10
+],
+"ins_z": [
+12,
+0
+],
+"ins_h": [
+11,
+11
+],
+"ins_s": [
+12,
+0
+],
+"ins_cx": [
+6,
+6
+],
+"ins_cz": [
+8,
+0
+],
+"control_flip": [
+2,
+2
+]
+},
+"dj": {
+"deletion": [
+7,
+7
+],
+"replacement": [
+70,
+69
+],
+"qubit_swap": [
+1,
+1
+],
+"ins_x": [
+23,
+11
+],
+"ins_y": [
+24,
+21
+],
+"ins_z": [
+24,
+9
+],
+"ins_h": [
+19,
+19
+],
+"ins_s": [
+24,
+9
+],
+"ins_cx": [
+7,
+5
+],
+"ins_cz": [
+8,
+4
+],
+"control_flip": [
+1,
+0
+]
+},
+"grover": {
+"deletion": [
+12,
+10
+],
+"replacement": [
+124,
+122
+],
+"ins_x": [
+22,
+14
+],
+"ins_y": [
+26,
+26
+],
+"ins_z": [
+26,
+20
+],
+"ins_h": [
+20,
+20
+],
+"ins_s": [
+26,
+20
+],
+"ins_cx": [
+13,
+12
+],
+"ins_cz": [
+11,
+9
+],
+"control_flip": [
+2,
+2
+]
+},
+"qft": {
+"deletion": [
+7,
+3
+],
+"replacement": [
+82,
+37
+],
+"param_negation": [
+3,
+0
+],
+"param_perturbation": [
+3,
+0
+],
+"ins_x": [
+24,
+0
+],
+"ins_y": [
+24,
+0
+],
+"ins_z": [
+24,
+0
+],
+"ins_h": [
+21,
+21
+],
+"ins_s": [
+24,
+0
+],
+"ins_cx": [
+32,
+0
+],
+"ins_cz": [
+32,
+0
+],
+"control_flip": [
+3,
+0
+]
+},
+"param": {
+"deletion": [
+2,
+1
+],
+"replacement": [
+11,
+8
+],
+"param_negation": [
+1,
+0
+],
+"param_perturbation": [
+1,
+0
+],
+"ins_x": [
+3,
+0
+],
+"ins_y": [
+3,
+0
+],
+"ins_z": [
+3,
+0
+],
+"ins_h": [
+2,
+1
+],
+"ins_s": [
+3,
+0
+]
+},
+"shor": {
+"deletion": [
+8,
+8
+],
+"replacement": [
+40,
+39
+],
+"ins_x": [
+87,
+57
+],
+"ins_y": [
+88,
+88
+],
+"ins_z": [
+88,
+30
+],
+"ins_h": [
+84,
+84
+],
+"ins_s": [
+88,
+30
+]
+},
+"vqc": {
+"deletion": [
+11,
+7
+],
+"replacement": [
+90,
+79
+],
+"param_negation": [
+8,
+0
+],
+"qubit_swap": [
+3,
+3
+],
+"param_perturbation": [
+8,
+4
+],
+"ins_x": [
+48,
+48
+],
+"ins_y": [
+48,
+48
+],
+"ins_z": [
+48,
+0
+],
+"ins_h": [
+48,
+48
+],
+"ins_s": [
+48,
+0
+],
+"ins_cx": [
+33,
+33
+],
+"ins_cz": [
+36,
+0
+],
+"control_flip": [
+3,
+3
+]
+}
+}

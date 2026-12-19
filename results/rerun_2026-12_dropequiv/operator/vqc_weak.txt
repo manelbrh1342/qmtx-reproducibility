@@ -1,0 +1,661 @@
+.                                                                        [100%]
+=========================== qtest mutation summary ============================
+
+bench/qtest_tests/test_vqc_operator_weak.py::test_vqc_operator_weak
+  Test kind                    : operator
+      - compares full operators via Operator (line 3)
+    Only exact duplicates were filtered (the semantic filter assumes a behavioural test).
+  Mutant Accounting:
+    Total Generated            : 435
+    Filtered Out (Pre-Oracle)  : 3
+      - duplicate            : 3
+    Executed Mutants           : 432
+    Verdicts Copied (twins)    : 178
+
+  Results:
+    Killed Mutants             : 273
+    Survived Mutants           : 159
+
+  Mutation Scores:
+    Raw Mutation Score         : 62.8% (273 / 435)
+    Effective Mutation Score   : 63.2% (273 / 432)
+
+  Survived Mutants (from Executed Set):
+    By reason: weak_operator_phase_blind: 155, global_phase: 4
+    - deletion at gate 4
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - deletion at gate 5
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - deletion at gate 6
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - deletion at gate 7
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - replacement at gate 0
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - replacement at gate 1
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - replacement at gate 2
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - replacement at gate 3
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - replacement at gate 4
+      Reason: global_phase
+      Explanation: This mutant differs from the original only by a global phase factor. Global phase is physically undetectable, so no measurement or assertion can distinguish these two circuits.
+      Suggestion: No action needed. This mutant is unkillable by physics: global phase cannot be observed.
+    - replacement at gate 5
+      Reason: global_phase
+      Explanation: This mutant differs from the original only by a global phase factor. Global phase is physically undetectable, so no measurement or assertion can distinguish these two circuits.
+      Suggestion: No action needed. This mutant is unkillable by physics: global phase cannot be observed.
+    - replacement at gate 6
+      Reason: global_phase
+      Explanation: This mutant differs from the original only by a global phase factor. Global phase is physically undetectable, so no measurement or assertion can distinguish these two circuits.
+      Suggestion: No action needed. This mutant is unkillable by physics: global phase cannot be observed.
+    - replacement at gate 7
+      Reason: global_phase
+      Explanation: This mutant differs from the original only by a global phase factor. Global phase is physically undetectable, so no measurement or assertion can distinguish these two circuits.
+      Suggestion: No action needed. This mutant is unkillable by physics: global phase cannot be observed.
+    - replacement at gate 8
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - replacement at gate 9
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - replacement at gate 10
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - param_negation at gate 0
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - param_negation at gate 1
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - param_negation at gate 2
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - param_negation at gate 3
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - param_negation at gate 4
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - param_negation at gate 5
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - param_negation at gate 6
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - param_negation at gate 7
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - param_perturbation at gate 4
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - param_perturbation at gate 5
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - param_perturbation at gate 6
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - param_perturbation at gate 7
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 0
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 0
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 0
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 0
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 0
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 0
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 0
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 0
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 0
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 0
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 0
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 1
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 1
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 1
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 1
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 1
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 1
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 1
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 1
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 1
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 1
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 1
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 2
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 2
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 2
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 2
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 2
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 2
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 2
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 2
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 2
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 2
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 2
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 3
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 3
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 3
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 3
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 3
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 3
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 3
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 3
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 3
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 3
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 3
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 4
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 4
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 4
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 4
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 4
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 4
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 4
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 4
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 4
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 4
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 4
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 5
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 5
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 5
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 5
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 5
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 5
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 5
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 5
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 5
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 5
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 5
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 6
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 6
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 6
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 6
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 6
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 6
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 6
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 6
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 6
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 6
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 6
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 7
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 7
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 7
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 7
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 7
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 7
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 7
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 7
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 7
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 7
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 7
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 8
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 8
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 8
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 8
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 8
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 8
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 8
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 8
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 8
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 8
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 8
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 9
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 9
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 9
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 9
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 9
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 9
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 9
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 9
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 9
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 9
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 9
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 10
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 10
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 10
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 10
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 10
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 10
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 10
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 10
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 10
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 10
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 10
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 11
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 11
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 11
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 11
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 11
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 11
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 11
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 11
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 11
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 11
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+    - gate_insertion at slot 11
+      Reason: weak_operator_phase_blind
+      Explanation: This mutant changes only the phases of the circuit's matrix: every entry keeps its magnitude. Your operator test did not detect it, so it does not compare phases.
+      Suggestion: Compare the full matrix, for example assert Operator(circuit).equiv(Operator(expected_circuit)).
+1 passed in 2.46s

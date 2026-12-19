@@ -1,0 +1,11 @@
+qmutpy37 rerun 2026-12-08 16:08:29
+power: AC (BatteryStatus=2), High performance, sleep on AC = never
+c873b825267e0b4c8b3e504aef03e88deef95315
+MutPy                0.6.1
+numpy                1.21.6
+pytest               7.4.4
+qiskit-terra         0.24.2
+Python 3.7.9
+python 3.7.9
+qiskit 0.24.2
+numpy 1.21.6

@@ -1,0 +1,22 @@
+{
+  "tests/benchmarks/test_mqt_wstate_5.py::test_mqt_wstate_5": {
+    "test_kind": "behavioural",
+    "test_kind_evidence": [],
+    "total_generated": 995,
+    "filtered_out": 139,
+    "excluded_breakdown": {
+      "input_masked": 126,
+      "equivalent_circuit": 4,
+      "duplicate": 9
+    },
+    "executed": 856,
+    "killed": 856,
+    "raw_score": 0.8603015075376884,
+    "effective_score": 1.0,
+    "survived": [],
+    "twins_copied": 366,
+    "tested": 856,
+    "stop_reason": null,
+    "eff_range": null
+  }
+}

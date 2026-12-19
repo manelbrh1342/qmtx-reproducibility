@@ -1,0 +1,22 @@
+.                                                                        [100%]
+=========================== qtest mutation summary ============================
+
+bench/qtest_tests/test_grover_strong.py::test_grover_strong
+  Test kind                    : behavioural
+  Mutant Accounting:
+    Total Generated            : 296
+    Filtered Out (Pre-Oracle)  : 46
+      - duplicate            : 12
+      - equivalent_circuit   : 2
+      - input_masked         : 32
+    Executed Mutants           : 250
+    Verdicts Copied (twins)    : 42
+
+  Results:
+    Killed Mutants             : 250
+    Survived Mutants           : 0
+
+  Mutation Scores:
+    Raw Mutation Score         : 84.5% (250 / 296)
+    Effective Mutation Score   : 100.0% (250 / 250)
+1 passed in 0.31s

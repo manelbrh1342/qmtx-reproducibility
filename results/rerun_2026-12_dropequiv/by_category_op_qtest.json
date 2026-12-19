@@ -1,0 +1,74 @@
+{
+"bell|op|qtest|DR": [
+34,
+32
+],
+"bell|op|qtest|I": [
+34,
+15
+],
+"dj|op|qtest|DR": [
+79,
+77
+],
+"dj|op|qtest|I": [
+129,
+78
+],
+"ghz|op|qtest|DR": [
+59,
+56
+],
+"ghz|op|qtest|I": [
+73,
+37
+],
+"grover|op|qtest|DR": [
+138,
+134
+],
+"grover|op|qtest|I": [
+144,
+121
+],
+"param|op|qtest|DR": [
+15,
+9
+],
+"param|op|qtest|I": [
+14,
+1
+],
+"qft|op|qtest|DR": [
+98,
+40
+],
+"qft|op|qtest|I": [
+181,
+21
+],
+"qrng|op|qtest|DR": [
+27,
+24
+],
+"qrng|op|qtest|I": [
+57,
+9
+],
+"shor|op|qtest|DR": [
+48,
+47
+],
+"shor|op|qtest|I": [
+435,
+289
+],
+"vqc|op|qtest|DR": [
+123,
+96
+],
+"vqc|op|qtest|I": [
+309,
+177
+]
+}

@@ -1,0 +1,21 @@
+{
+  "tests/benchmarks/test_bugs4q_b24.py::test_bugs4q_b24": {
+    "test_kind": "behavioural",
+    "test_kind_evidence": [],
+    "total_generated": 91,
+    "filtered_out": 18,
+    "excluded_breakdown": {
+      "input_masked": 15,
+      "duplicate": 3
+    },
+    "executed": 73,
+    "killed": 73,
+    "raw_score": 0.8021978021978022,
+    "effective_score": 1.0,
+    "survived": [],
+    "twins_copied": 7,
+    "tested": 73,
+    "stop_reason": null,
+    "eff_range": null
+  }
+}

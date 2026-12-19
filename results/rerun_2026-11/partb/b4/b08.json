@@ -1,0 +1,20 @@
+{
+  "tests/benchmarks/test_bugs4q_b08.py::test_bugs4q_b08": {
+    "test_kind": "operator",
+    "test_kind_evidence": [
+      "compares full operators via Operator (line 3)"
+    ],
+    "total_generated": 91,
+    "filtered_out": 0,
+    "excluded_breakdown": {},
+    "executed": 91,
+    "killed": 91,
+    "raw_score": 1.0,
+    "effective_score": 1.0,
+    "survived": [],
+    "twins_copied": 10,
+    "tested": 91,
+    "stop_reason": null,
+    "eff_range": null
+  }
+}

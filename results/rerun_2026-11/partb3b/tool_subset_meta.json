@@ -1,0 +1,17 @@
+{
+ "mqt_qft_6": {
+  "bench": "mqt",
+  "circuit": "qft_6",
+  "testmod": "test_mqt_qft_6"
+ },
+ "mqt_qft_8": {
+  "bench": "mqt",
+  "circuit": "qft_8",
+  "testmod": "test_mqt_qft_8"
+ },
+ "mqt_qft_12": {
+  "bench": "mqt",
+  "circuit": "qft_12",
+  "testmod": "test_mqt_qft_12"
+ }
+}

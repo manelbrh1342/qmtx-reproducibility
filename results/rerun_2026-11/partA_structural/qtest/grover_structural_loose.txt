@@ -1,0 +1,34 @@
+.                                                                        [100%]
+=========================== qtest mutation summary ============================
+
+results/rerun_2026-11/partA_structural/pkg/as_tests/test_grover_structural_loose.py::test_grover_structural_loose
+  Test kind                    : structural
+      - reads circuit.count_ops (line 4)
+      - reads circuit.depth (line 5)
+    Only exact duplicates were filtered (the semantic filter assumes a behavioural test).
+  Mutant Accounting:
+    Total Generated            : 296
+    Filtered Out (Pre-Oracle)  : 12
+      - duplicate            : 12
+    Executed Mutants           : 284
+    Verdicts Copied (twins)    : 0
+
+  Results:
+    Killed Mutants             : 282
+    Survived Mutants           : 2
+
+  Mutation Scores:
+    Raw Mutation Score         : 95.3% (282 / 296)
+    Effective Mutation Score   : 99.3% (282 / 284)
+
+  Survived Mutants (from Executed Set):
+    By reason: equivalent_circuit: 2
+    - qubit_swap at gate 2
+      Reason: equivalent_circuit
+      Explanation: This mutant is mathematically identical to the original circuit on every possible input: the change was a structural no-op.
+      Suggestion: No action needed. This mutant is unkillable by design.
+    - qubit_swap at gate 7
+      Reason: equivalent_circuit
+      Explanation: This mutant is mathematically identical to the original circuit on every possible input: the change was a structural no-op.
+      Suggestion: No action needed. This mutant is unkillable by design.
+1 passed in 0.10s

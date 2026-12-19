@@ -1,0 +1,8 @@
+from qiskit import QuantumRegister, ClassicalRegister, QuantumCircuit
+
+q = QuantumRegister(2, "q")
+qc = QuantumCircuit(q)
+qc.h(q[0])
+qc.cx(q[0], q[1])
+
+qc.rz(4.71238898038469,q[1])

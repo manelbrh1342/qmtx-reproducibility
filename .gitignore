@@ -1,0 +1,9 @@
+envs/
+work/
+output/
+__pycache__/
+*.pyc
+.pytest_cache/
+vendor/qmutpy/build/
+vendor/qmutpy/*.egg-info/
+muskit/

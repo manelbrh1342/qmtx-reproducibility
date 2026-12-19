@@ -1,0 +1,327 @@
+{
+ "mqt_ghz_3": {
+  "bench": "mqt",
+  "circuit": "ghz_3",
+  "testmod": "test_mqt_ghz_3"
+ },
+ "mqt_ghz_4": {
+  "bench": "mqt",
+  "circuit": "ghz_4",
+  "testmod": "test_mqt_ghz_4"
+ },
+ "mqt_ghz_5": {
+  "bench": "mqt",
+  "circuit": "ghz_5",
+  "testmod": "test_mqt_ghz_5"
+ },
+ "mqt_wstate_3": {
+  "bench": "mqt",
+  "circuit": "wstate_3",
+  "testmod": "test_mqt_wstate_3"
+ },
+ "mqt_wstate_4": {
+  "bench": "mqt",
+  "circuit": "wstate_4",
+  "testmod": "test_mqt_wstate_4"
+ },
+ "mqt_wstate_5": {
+  "bench": "mqt",
+  "circuit": "wstate_5",
+  "testmod": "test_mqt_wstate_5"
+ },
+ "mqt_graphstate_3": {
+  "bench": "mqt",
+  "circuit": "graphstate_3",
+  "testmod": "test_mqt_graphstate_3"
+ },
+ "mqt_graphstate_4": {
+  "bench": "mqt",
+  "circuit": "graphstate_4",
+  "testmod": "test_mqt_graphstate_4"
+ },
+ "mqt_graphstate_5": {
+  "bench": "mqt",
+  "circuit": "graphstate_5",
+  "testmod": "test_mqt_graphstate_5"
+ },
+ "mqt_bv_3": {
+  "bench": "mqt",
+  "circuit": "bv_3",
+  "testmod": "test_mqt_bv_3"
+ },
+ "mqt_bv_4": {
+  "bench": "mqt",
+  "circuit": "bv_4",
+  "testmod": "test_mqt_bv_4"
+ },
+ "mqt_bv_5": {
+  "bench": "mqt",
+  "circuit": "bv_5",
+  "testmod": "test_mqt_bv_5"
+ },
+ "mqt_dj_3": {
+  "bench": "mqt",
+  "circuit": "dj_3",
+  "testmod": "test_mqt_dj_3"
+ },
+ "mqt_dj_4": {
+  "bench": "mqt",
+  "circuit": "dj_4",
+  "testmod": "test_mqt_dj_4"
+ },
+ "mqt_dj_5": {
+  "bench": "mqt",
+  "circuit": "dj_5",
+  "testmod": "test_mqt_dj_5"
+ },
+ "mqt_qft_3": {
+  "bench": "mqt",
+  "circuit": "qft_3",
+  "testmod": "test_mqt_qft_3"
+ },
+ "mqt_qft_4": {
+  "bench": "mqt",
+  "circuit": "qft_4",
+  "testmod": "test_mqt_qft_4"
+ },
+ "mqt_qft_5": {
+  "bench": "mqt",
+  "circuit": "qft_5",
+  "testmod": "test_mqt_qft_5"
+ },
+ "mqt_qftentangled_3": {
+  "bench": "mqt",
+  "circuit": "qftentangled_3",
+  "testmod": "test_mqt_qftentangled_3"
+ },
+ "mqt_qftentangled_4": {
+  "bench": "mqt",
+  "circuit": "qftentangled_4",
+  "testmod": "test_mqt_qftentangled_4"
+ },
+ "mqt_qftentangled_5": {
+  "bench": "mqt",
+  "circuit": "qftentangled_5",
+  "testmod": "test_mqt_qftentangled_5"
+ },
+ "mqt_qpeexact_3": {
+  "bench": "mqt",
+  "circuit": "qpeexact_3",
+  "testmod": "test_mqt_qpeexact_3"
+ },
+ "mqt_qpeexact_4": {
+  "bench": "mqt",
+  "circuit": "qpeexact_4",
+  "testmod": "test_mqt_qpeexact_4"
+ },
+ "mqt_qpeexact_5": {
+  "bench": "mqt",
+  "circuit": "qpeexact_5",
+  "testmod": "test_mqt_qpeexact_5"
+ },
+ "mqt_qpeinexact_3": {
+  "bench": "mqt",
+  "circuit": "qpeinexact_3",
+  "testmod": "test_mqt_qpeinexact_3"
+ },
+ "mqt_qpeinexact_4": {
+  "bench": "mqt",
+  "circuit": "qpeinexact_4",
+  "testmod": "test_mqt_qpeinexact_4"
+ },
+ "mqt_qpeinexact_5": {
+  "bench": "mqt",
+  "circuit": "qpeinexact_5",
+  "testmod": "test_mqt_qpeinexact_5"
+ },
+ "mqt_grover_3": {
+  "bench": "mqt",
+  "circuit": "grover_3",
+  "testmod": "test_mqt_grover_3"
+ },
+ "mqt_grover_4": {
+  "bench": "mqt",
+  "circuit": "grover_4",
+  "testmod": "test_mqt_grover_4"
+ },
+ "mqt_grover_5": {
+  "bench": "mqt",
+  "circuit": "grover_5",
+  "testmod": "test_mqt_grover_5"
+ },
+ "mqt_qaoa_3": {
+  "bench": "mqt",
+  "circuit": "qaoa_3",
+  "testmod": "test_mqt_qaoa_3"
+ },
+ "mqt_qaoa_4": {
+  "bench": "mqt",
+  "circuit": "qaoa_4",
+  "testmod": "test_mqt_qaoa_4"
+ },
+ "mqt_qaoa_5": {
+  "bench": "mqt",
+  "circuit": "qaoa_5",
+  "testmod": "test_mqt_qaoa_5"
+ },
+ "mqt_vqe_real_amp_3": {
+  "bench": "mqt",
+  "circuit": "vqe_real_amp_3",
+  "testmod": "test_mqt_vqe_real_amp_3"
+ },
+ "mqt_vqe_real_amp_4": {
+  "bench": "mqt",
+  "circuit": "vqe_real_amp_4",
+  "testmod": "test_mqt_vqe_real_amp_4"
+ },
+ "mqt_vqe_real_amp_5": {
+  "bench": "mqt",
+  "circuit": "vqe_real_amp_5",
+  "testmod": "test_mqt_vqe_real_amp_5"
+ },
+ "mqt_qnn_3": {
+  "bench": "mqt",
+  "circuit": "qnn_3",
+  "testmod": "test_mqt_qnn_3"
+ },
+ "mqt_qnn_4": {
+  "bench": "mqt",
+  "circuit": "qnn_4",
+  "testmod": "test_mqt_qnn_4"
+ },
+ "mqt_qnn_5": {
+  "bench": "mqt",
+  "circuit": "qnn_5",
+  "testmod": "test_mqt_qnn_5"
+ },
+ "mqt_ae_3": {
+  "bench": "mqt",
+  "circuit": "ae_3",
+  "testmod": "test_mqt_ae_3"
+ },
+ "mqt_ae_4": {
+  "bench": "mqt",
+  "circuit": "ae_4",
+  "testmod": "test_mqt_ae_4"
+ },
+ "mqt_ae_5": {
+  "bench": "mqt",
+  "circuit": "ae_5",
+  "testmod": "test_mqt_ae_5"
+ },
+ "qasmbench_adder_n4": {
+  "bench": "qasmbench",
+  "circuit": "adder_n4",
+  "testmod": "test_qasmbench_adder_n4"
+ },
+ "qasmbench_basis_change_n3": {
+  "bench": "qasmbench",
+  "circuit": "basis_change_n3",
+  "testmod": "test_qasmbench_basis_change_n3"
+ },
+ "qasmbench_bell_n4": {
+  "bench": "qasmbench",
+  "circuit": "bell_n4",
+  "testmod": "test_qasmbench_bell_n4"
+ },
+ "qasmbench_cat_state_n4": {
+  "bench": "qasmbench",
+  "circuit": "cat_state_n4",
+  "testmod": "test_qasmbench_cat_state_n4"
+ },
+ "qasmbench_deutsch_n2": {
+  "bench": "qasmbench",
+  "circuit": "deutsch_n2",
+  "testmod": "test_qasmbench_deutsch_n2"
+ },
+ "qasmbench_error_correctiond3_n5": {
+  "bench": "qasmbench",
+  "circuit": "error_correctiond3_n5",
+  "testmod": "test_qasmbench_error_correctiond3_n5"
+ },
+ "qasmbench_fredkin_n3": {
+  "bench": "qasmbench",
+  "circuit": "fredkin_n3",
+  "testmod": "test_qasmbench_fredkin_n3"
+ },
+ "qasmbench_grover_n2": {
+  "bench": "qasmbench",
+  "circuit": "grover_n2",
+  "testmod": "test_qasmbench_grover_n2"
+ },
+ "qasmbench_hs4_n4": {
+  "bench": "qasmbench",
+  "circuit": "hs4_n4",
+  "testmod": "test_qasmbench_hs4_n4"
+ },
+ "qasmbench_iswap_n2": {
+  "bench": "qasmbench",
+  "circuit": "iswap_n2",
+  "testmod": "test_qasmbench_iswap_n2"
+ },
+ "qasmbench_linearsolver_n3": {
+  "bench": "qasmbench",
+  "circuit": "linearsolver_n3",
+  "testmod": "test_qasmbench_linearsolver_n3"
+ },
+ "qasmbench_lpn_n5": {
+  "bench": "qasmbench",
+  "circuit": "lpn_n5",
+  "testmod": "test_qasmbench_lpn_n5"
+ },
+ "qasmbench_pea_n5": {
+  "bench": "qasmbench",
+  "circuit": "pea_n5",
+  "testmod": "test_qasmbench_pea_n5"
+ },
+ "qasmbench_qaoa_n3": {
+  "bench": "qasmbench",
+  "circuit": "qaoa_n3",
+  "testmod": "test_qasmbench_qaoa_n3"
+ },
+ "qasmbench_qec_en_n5": {
+  "bench": "qasmbench",
+  "circuit": "qec_en_n5",
+  "testmod": "test_qasmbench_qec_en_n5"
+ },
+ "qasmbench_qft_n4": {
+  "bench": "qasmbench",
+  "circuit": "qft_n4",
+  "testmod": "test_qasmbench_qft_n4"
+ },
+ "qasmbench_qrng_n4": {
+  "bench": "qasmbench",
+  "circuit": "qrng_n4",
+  "testmod": "test_qasmbench_qrng_n4"
+ },
+ "qasmbench_quantumwalks_n2": {
+  "bench": "qasmbench",
+  "circuit": "quantumwalks_n2",
+  "testmod": "test_qasmbench_quantumwalks_n2"
+ },
+ "qasmbench_teleportation_n3": {
+  "bench": "qasmbench",
+  "circuit": "teleportation_n3",
+  "testmod": "test_qasmbench_teleportation_n3"
+ },
+ "qasmbench_toffoli_n3": {
+  "bench": "qasmbench",
+  "circuit": "toffoli_n3",
+  "testmod": "test_qasmbench_toffoli_n3"
+ },
+ "qasmbench_variational_n4": {
+  "bench": "qasmbench",
+  "circuit": "variational_n4",
+  "testmod": "test_qasmbench_variational_n4"
+ },
+ "qasmbench_vqe_n4": {
+  "bench": "qasmbench",
+  "circuit": "vqe_n4",
+  "testmod": "test_qasmbench_vqe_n4"
+ },
+ "qasmbench_wstate_n3": {
+  "bench": "qasmbench",
+  "circuit": "wstate_n3",
+  "testmod": "test_qasmbench_wstate_n3"
+ }
+}

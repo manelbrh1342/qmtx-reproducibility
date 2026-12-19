@@ -1,0 +1,22 @@
+{
+  "tests/benchmarks/test_mqt_bv_3.py::test_mqt_bv_3": {
+    "test_kind": "behavioural",
+    "test_kind_evidence": [],
+    "total_generated": 189,
+    "filtered_out": 60,
+    "excluded_breakdown": {
+      "duplicate": 7,
+      "input_masked": 52,
+      "equivalent_circuit": 1
+    },
+    "executed": 129,
+    "killed": 129,
+    "raw_score": 0.6825396825396826,
+    "effective_score": 1.0,
+    "survived": [],
+    "twins_copied": 33,
+    "tested": 129,
+    "stop_reason": null,
+    "eff_range": null
+  }
+}

@@ -1,0 +1,37 @@
+.                                                                        [100%]
+============================== warnings summary ===============================
+bench/qtest_tests/test_shor_strong.py::test_shor_strong
+  C:\Users\MANEL1\Desktop\comparison (1)\bench\circuits_src\shor.py:16: DeprecationWarning: The class ``qiskit.circuit.library.basis_change.qft.QFT`` is deprecated as of Qiskit 2.1. It will be removed in Qiskit 3.0. ('Use qiskit.circuit.library.QFTGate or qiskit.synthesis.qft.synth_qft_full instead, for access to all previous arguments.',)
+    qft_inv = QFT(n_count, inverse=True).to_gate()
+
+bench/qtest_tests/test_shor_strong.py::test_shor_strong
+bench/qtest_tests/test_shor_strong.py::test_shor_strong
+  C:\Users\MANEL1\Desktop\comparison (1)\qtest\.venv\Lib\site-packages\qiskit\circuit\library\basis_change\qft.py:108: DeprecationWarning: The class ``qiskit.circuit.library.blueprintcircuit.BlueprintCircuit`` is deprecated as of Qiskit 2.1. It will be removed in Qiskit 3.0. There is no direct replacement other than the QuantumCircuit class.
+    super().__init__(name=name)
+
+bench/qtest_tests/test_shor_strong.py::test_shor_strong
+  C:\Users\MANEL1\Desktop\comparison (1)\circuits\circuits.py:84: DeprecationWarning: The class ``qiskit.circuit.library.basis_change.qft.QFT`` is deprecated as of Qiskit 2.1. It will be removed in Qiskit 3.0. ('Use qiskit.circuit.library.QFTGate or qiskit.synthesis.qft.synth_qft_full instead, for access to all previous arguments.',)
+    qft_inv = QFT(n_count, inverse=True).to_gate()
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== qtest mutation summary ============================
+
+bench/qtest_tests/test_shor_strong.py::test_shor_strong
+  Test kind                    : behavioural
+  Mutant Accounting:
+    Total Generated            : 490
+    Filtered Out (Pre-Oracle)  : 107
+      - duplicate            : 5
+      - equivalent_circuit   : 2
+      - input_masked         : 100
+    Executed Mutants           : 383
+    Verdicts Copied (twins)    : 188
+
+  Results:
+    Killed Mutants             : 383
+    Survived Mutants           : 0
+
+  Mutation Scores:
+    Raw Mutation Score         : 78.2% (383 / 490)
+    Effective Mutation Score   : 100.0% (383 / 383)
+1 passed, 4 warnings in 3.99s

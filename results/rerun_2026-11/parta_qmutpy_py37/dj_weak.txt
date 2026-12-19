@@ -1,0 +1,2545 @@
+[*] Start mutation process:
+   - targets: bench.circuits_src.dj
+   - tests: bench.qmutpy_tests.test_dj_weak
+[*] 1 tests passed:
+   - bench.qmutpy_tests.test_dj_weak [0.00000 s]
+[*] Start mutants generation and execution:
+   - [#   1] QGD bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.x(2)
++  6:     pass
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+--------------------------------------------------------------------------------
+[0.01533 s] survived
+   - [#   2] QGD bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+-  7:     qc.h(0)
++  7:     pass
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+--------------------------------------------------------------------------------
+[0.01078 s] survived
+   - [#   3] QGD bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+   7:     qc.h(0)
+-  8:     qc.h(1)
++  8:     pass
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+--------------------------------------------------------------------------------
+[0.01621 s] survived
+   - [#   4] QGD bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+-  9:     qc.h(2)
++  9:     pass
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#   5] QGD bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   6:     qc.x(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+- 10:     qc.cx(0, 2)
++ 10:     pass
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#   6] QGD bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+- 11:     qc.h(0)
++ 11:     pass
+  12:     qc.h(1)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00228 s] survived
+   - [#   7] QGD bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+- 12:     qc.h(1)
++ 12:     pass
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00031 s] survived
+   - [#   8] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.x(2)
++  6:     __qmutpy_qgi_func__(qc, 2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.x(qubit)
++ 16:     circ.s(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#   9] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.x(2)
++  6:     __qmutpy_qgi_func__(qc, 2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.x(qubit)
++ 16:     circ.y(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  10] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.x(2)
++  6:     __qmutpy_qgi_func__(qc, 2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.x(qubit)
++ 16:     circ.h(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  11] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.x(2)
++  6:     __qmutpy_qgi_func__(qc, 2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.x(qubit)
++ 16:     circ.sdg(qubit)
+--------------------------------------------------------------------------------
+[0.00114 s] survived
+   - [#  12] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.x(2)
++  6:     __qmutpy_qgi_func__(qc, 2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.x(qubit)
++ 16:     circ.t(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  13] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.x(2)
++  6:     __qmutpy_qgi_func__(qc, 2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.x(qubit)
++ 16:     circ.sx(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  14] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.x(2)
++  6:     __qmutpy_qgi_func__(qc, 2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.x(qubit)
++ 16:     circ.id(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  15] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.x(2)
++  6:     __qmutpy_qgi_func__(qc, 2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.x(qubit)
++ 16:     circ.i(qubit)
++ 17: def __qmutpy_qgi_func__(circ, qubit):
++ 18:     circ.x(qubit)
++ 19:     circ.i(qubit)
+--------------------------------------------------------------------------------
+[0.00200 s] survived
+   - [#  16] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.x(2)
++  6:     __qmutpy_qgi_func__(qc, 2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.x(qubit)
++ 16:     circ.tdg(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  17] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.x(2)
++  6:     __qmutpy_qgi_func__(qc, 2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.x(qubit)
++ 16:     circ.x(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  18] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.x(2)
++  6:     __qmutpy_qgi_func__(qc, 2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.x(qubit)
++ 16:     circ.z(qubit)
+--------------------------------------------------------------------------------
+[0.00050 s] survived
+   - [#  19] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+-  7:     qc.h(0)
++  7:     __qmutpy_qgi_func__(qc, 0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.s(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  20] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+-  7:     qc.h(0)
++  7:     __qmutpy_qgi_func__(qc, 0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.y(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  21] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+-  7:     qc.h(0)
++  7:     __qmutpy_qgi_func__(qc, 0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.h(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  22] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+-  7:     qc.h(0)
++  7:     __qmutpy_qgi_func__(qc, 0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.sdg(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  23] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+-  7:     qc.h(0)
++  7:     __qmutpy_qgi_func__(qc, 0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.t(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  24] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+-  7:     qc.h(0)
++  7:     __qmutpy_qgi_func__(qc, 0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.sx(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  25] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+-  7:     qc.h(0)
++  7:     __qmutpy_qgi_func__(qc, 0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.id(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  26] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+-  7:     qc.h(0)
++  7:     __qmutpy_qgi_func__(qc, 0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.i(qubit)
++ 17: def __qmutpy_qgi_func__(circ, qubit):
++ 18:     circ.h(qubit)
++ 19:     circ.i(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  27] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+-  7:     qc.h(0)
++  7:     __qmutpy_qgi_func__(qc, 0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.tdg(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  28] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+-  7:     qc.h(0)
++  7:     __qmutpy_qgi_func__(qc, 0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.x(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  29] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+-  7:     qc.h(0)
++  7:     __qmutpy_qgi_func__(qc, 0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.z(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  30] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+   7:     qc.h(0)
+-  8:     qc.h(1)
++  8:     __qmutpy_qgi_func__(qc, 1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.s(qubit)
+--------------------------------------------------------------------------------
+[0.00178 s] survived
+   - [#  31] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+   7:     qc.h(0)
+-  8:     qc.h(1)
++  8:     __qmutpy_qgi_func__(qc, 1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.y(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  32] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+   7:     qc.h(0)
+-  8:     qc.h(1)
++  8:     __qmutpy_qgi_func__(qc, 1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.h(qubit)
+--------------------------------------------------------------------------------
+[0.00200 s] survived
+   - [#  33] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+   7:     qc.h(0)
+-  8:     qc.h(1)
++  8:     __qmutpy_qgi_func__(qc, 1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.sdg(qubit)
+--------------------------------------------------------------------------------
+[0.00105 s] survived
+   - [#  34] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+   7:     qc.h(0)
+-  8:     qc.h(1)
++  8:     __qmutpy_qgi_func__(qc, 1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.t(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  35] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+   7:     qc.h(0)
+-  8:     qc.h(1)
++  8:     __qmutpy_qgi_func__(qc, 1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.sx(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  36] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+   7:     qc.h(0)
+-  8:     qc.h(1)
++  8:     __qmutpy_qgi_func__(qc, 1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.id(qubit)
+--------------------------------------------------------------------------------
+[0.00091 s] survived
+   - [#  37] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+   7:     qc.h(0)
+-  8:     qc.h(1)
++  8:     __qmutpy_qgi_func__(qc, 1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.i(qubit)
++ 17: def __qmutpy_qgi_func__(circ, qubit):
++ 18:     circ.h(qubit)
++ 19:     circ.i(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  38] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+   7:     qc.h(0)
+-  8:     qc.h(1)
++  8:     __qmutpy_qgi_func__(qc, 1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.tdg(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  39] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+   7:     qc.h(0)
+-  8:     qc.h(1)
++  8:     __qmutpy_qgi_func__(qc, 1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.x(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  40] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+   7:     qc.h(0)
+-  8:     qc.h(1)
++  8:     __qmutpy_qgi_func__(qc, 1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.z(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  41] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+-  9:     qc.h(2)
++  9:     __qmutpy_qgi_func__(qc, 2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.s(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  42] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+-  9:     qc.h(2)
++  9:     __qmutpy_qgi_func__(qc, 2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.y(qubit)
+--------------------------------------------------------------------------------
+[0.00156 s] survived
+   - [#  43] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+-  9:     qc.h(2)
++  9:     __qmutpy_qgi_func__(qc, 2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.h(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  44] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+-  9:     qc.h(2)
++  9:     __qmutpy_qgi_func__(qc, 2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.sdg(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  45] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+-  9:     qc.h(2)
++  9:     __qmutpy_qgi_func__(qc, 2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.t(qubit)
+--------------------------------------------------------------------------------
+[0.00176 s] survived
+   - [#  46] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+-  9:     qc.h(2)
++  9:     __qmutpy_qgi_func__(qc, 2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.sx(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  47] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+-  9:     qc.h(2)
++  9:     __qmutpy_qgi_func__(qc, 2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.id(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  48] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+-  9:     qc.h(2)
++  9:     __qmutpy_qgi_func__(qc, 2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.i(qubit)
++ 17: def __qmutpy_qgi_func__(circ, qubit):
++ 18:     circ.h(qubit)
++ 19:     circ.i(qubit)
+--------------------------------------------------------------------------------
+[0.00197 s] survived
+   - [#  49] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+-  9:     qc.h(2)
++  9:     __qmutpy_qgi_func__(qc, 2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.tdg(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  50] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+-  9:     qc.h(2)
++  9:     __qmutpy_qgi_func__(qc, 2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.x(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  51] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+-  9:     qc.h(2)
++  9:     __qmutpy_qgi_func__(qc, 2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.z(qubit)
+--------------------------------------------------------------------------------
+[0.00138 s] survived
+   - [#  52] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   6:     qc.x(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+- 10:     qc.cx(0, 2)
++ 10:     __qmutpy_qgi_func__(qc, 0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 15:     circ.cx(arg1, arg2)
++ 16:     circ.ms(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] incompetent
+   - [#  53] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   6:     qc.x(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+- 10:     qc.cx(0, 2)
++ 10:     __qmutpy_qgi_func__(qc, 0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 15:     circ.cx(arg1, arg2)
++ 16:     circ.ch(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  54] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   6:     qc.x(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+- 10:     qc.cx(0, 2)
++ 10:     __qmutpy_qgi_func__(qc, 0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 15:     circ.cx(arg1, arg2)
++ 16:     circ.p(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  55] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   6:     qc.x(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+- 10:     qc.cx(0, 2)
++ 10:     __qmutpy_qgi_func__(qc, 0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 15:     circ.cx(arg1, arg2)
++ 16:     circ.rz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00097 s] survived
+   - [#  56] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   6:     qc.x(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+- 10:     qc.cx(0, 2)
++ 10:     __qmutpy_qgi_func__(qc, 0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 15:     circ.cx(arg1, arg2)
++ 16:     circ.cy(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  57] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   6:     qc.x(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+- 10:     qc.cx(0, 2)
++ 10:     __qmutpy_qgi_func__(qc, 0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 15:     circ.cx(arg1, arg2)
++ 16:     circ.dcx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  58] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   6:     qc.x(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+- 10:     qc.cx(0, 2)
++ 10:     __qmutpy_qgi_func__(qc, 0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 15:     circ.cx(arg1, arg2)
++ 16:     circ.ry(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00201 s] survived
+   - [#  59] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   6:     qc.x(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+- 10:     qc.cx(0, 2)
++ 10:     __qmutpy_qgi_func__(qc, 0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 15:     circ.cx(arg1, arg2)
++ 16:     circ.cz(arg1, arg2)
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.cz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  60] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   6:     qc.x(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+- 10:     qc.cx(0, 2)
++ 10:     __qmutpy_qgi_func__(qc, 0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 15:     circ.cx(arg1, arg2)
++ 16:     circ.csx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  61] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   6:     qc.x(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+- 10:     qc.cx(0, 2)
++ 10:     __qmutpy_qgi_func__(qc, 0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 15:     circ.cx(arg1, arg2)
++ 16:     circ.cx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  62] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   6:     qc.x(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+- 10:     qc.cx(0, 2)
++ 10:     __qmutpy_qgi_func__(qc, 0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 15:     circ.cx(arg1, arg2)
++ 16:     circ.swap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  63] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   6:     qc.x(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+- 10:     qc.cx(0, 2)
++ 10:     __qmutpy_qgi_func__(qc, 0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 15:     circ.cx(arg1, arg2)
++ 16:     circ.iswap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  64] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   6:     qc.x(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+- 10:     qc.cx(0, 2)
++ 10:     __qmutpy_qgi_func__(qc, 0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 15:     circ.cx(arg1, arg2)
++ 16:     circ.rx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00062 s] survived
+   - [#  65] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+- 11:     qc.h(0)
++ 11:     __qmutpy_qgi_func__(qc, 0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.s(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  66] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+- 11:     qc.h(0)
++ 11:     __qmutpy_qgi_func__(qc, 0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.y(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  67] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+- 11:     qc.h(0)
++ 11:     __qmutpy_qgi_func__(qc, 0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.h(qubit)
+--------------------------------------------------------------------------------
+[0.00127 s] survived
+   - [#  68] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+- 11:     qc.h(0)
++ 11:     __qmutpy_qgi_func__(qc, 0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.sdg(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  69] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+- 11:     qc.h(0)
++ 11:     __qmutpy_qgi_func__(qc, 0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.t(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  70] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+- 11:     qc.h(0)
++ 11:     __qmutpy_qgi_func__(qc, 0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.sx(qubit)
+--------------------------------------------------------------------------------
+[0.00193 s] survived
+   - [#  71] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+- 11:     qc.h(0)
++ 11:     __qmutpy_qgi_func__(qc, 0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.id(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  72] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+- 11:     qc.h(0)
++ 11:     __qmutpy_qgi_func__(qc, 0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.i(qubit)
++ 17: def __qmutpy_qgi_func__(circ, qubit):
++ 18:     circ.h(qubit)
++ 19:     circ.i(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  73] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+- 11:     qc.h(0)
++ 11:     __qmutpy_qgi_func__(qc, 0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.tdg(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  74] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+- 11:     qc.h(0)
++ 11:     __qmutpy_qgi_func__(qc, 0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.x(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  75] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+- 11:     qc.h(0)
++ 11:     __qmutpy_qgi_func__(qc, 0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.z(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  76] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+- 12:     qc.h(1)
++ 12:     __qmutpy_qgi_func__(qc, 1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.s(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  77] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+- 12:     qc.h(1)
++ 12:     __qmutpy_qgi_func__(qc, 1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.y(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  78] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+- 12:     qc.h(1)
++ 12:     __qmutpy_qgi_func__(qc, 1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.h(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  79] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+- 12:     qc.h(1)
++ 12:     __qmutpy_qgi_func__(qc, 1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.sdg(qubit)
+--------------------------------------------------------------------------------
+[0.00673 s] survived
+   - [#  80] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+- 12:     qc.h(1)
++ 12:     __qmutpy_qgi_func__(qc, 1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.t(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  81] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+- 12:     qc.h(1)
++ 12:     __qmutpy_qgi_func__(qc, 1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.sx(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  82] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+- 12:     qc.h(1)
++ 12:     __qmutpy_qgi_func__(qc, 1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.id(qubit)
+--------------------------------------------------------------------------------
+[0.00695 s] survived
+   - [#  83] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+- 12:     qc.h(1)
++ 12:     __qmutpy_qgi_func__(qc, 1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.i(qubit)
++ 17: def __qmutpy_qgi_func__(circ, qubit):
++ 18:     circ.h(qubit)
++ 19:     circ.i(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  84] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+- 12:     qc.h(1)
++ 12:     __qmutpy_qgi_func__(qc, 1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.tdg(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  85] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+- 12:     qc.h(1)
++ 12:     __qmutpy_qgi_func__(qc, 1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.x(qubit)
+--------------------------------------------------------------------------------
+[0.00664 s] survived
+   - [#  86] QGI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+- 12:     qc.h(1)
++ 12:     __qmutpy_qgi_func__(qc, 1)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.z(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  87] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.x(2)
++  6:     qc.s(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  88] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.x(2)
++  6:     qc.y(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+--------------------------------------------------------------------------------
+[0.00201 s] survived
+   - [#  89] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.x(2)
++  6:     qc.h(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+--------------------------------------------------------------------------------
+[0.00576 s] survived
+   - [#  90] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.x(2)
++  6:     qc.sdg(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+--------------------------------------------------------------------------------
+[0.00051 s] survived
+   - [#  91] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.x(2)
++  6:     qc.t(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+--------------------------------------------------------------------------------
+[0.00201 s] survived
+   - [#  92] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.x(2)
++  6:     qc.sx(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  93] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.x(2)
++  6:     qc.id(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  94] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.x(2)
++  6:     qc.i(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+--------------------------------------------------------------------------------
+[0.00201 s] survived
+   - [#  95] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.x(2)
++  6:     qc.tdg(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  96] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.x(2)
++  6:     qc.z(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+--------------------------------------------------------------------------------
+[0.00079 s] survived
+   - [#  97] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+-  7:     qc.h(0)
++  7:     qc.s(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  98] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+-  7:     qc.h(0)
++  7:     qc.y(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  99] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+-  7:     qc.h(0)
++  7:     qc.sdg(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+--------------------------------------------------------------------------------
+[0.00202 s] survived
+   - [# 100] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+-  7:     qc.h(0)
++  7:     qc.t(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+--------------------------------------------------------------------------------
+[0.00149 s] survived
+   - [# 101] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+-  7:     qc.h(0)
++  7:     qc.sx(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 102] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+-  7:     qc.h(0)
++  7:     qc.id(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 103] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+-  7:     qc.h(0)
++  7:     qc.i(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+--------------------------------------------------------------------------------
+[0.00552 s] survived
+   - [# 104] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+-  7:     qc.h(0)
++  7:     qc.tdg(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 105] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+-  7:     qc.h(0)
++  7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+--------------------------------------------------------------------------------
+[0.00201 s] survived
+   - [# 106] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+-  7:     qc.h(0)
++  7:     qc.z(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+--------------------------------------------------------------------------------
+[0.00550 s] survived
+   - [# 107] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+   7:     qc.h(0)
+-  8:     qc.h(1)
++  8:     qc.s(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+--------------------------------------------------------------------------------
+[0.00168 s] survived
+   - [# 108] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+   7:     qc.h(0)
+-  8:     qc.h(1)
++  8:     qc.y(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 109] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+   7:     qc.h(0)
+-  8:     qc.h(1)
++  8:     qc.sdg(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 110] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+   7:     qc.h(0)
+-  8:     qc.h(1)
++  8:     qc.t(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 111] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+   7:     qc.h(0)
+-  8:     qc.h(1)
++  8:     qc.sx(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 112] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+   7:     qc.h(0)
+-  8:     qc.h(1)
++  8:     qc.id(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 113] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+   7:     qc.h(0)
+-  8:     qc.h(1)
++  8:     qc.i(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+--------------------------------------------------------------------------------
+[0.00201 s] survived
+   - [# 114] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+   7:     qc.h(0)
+-  8:     qc.h(1)
++  8:     qc.tdg(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 115] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+   7:     qc.h(0)
+-  8:     qc.h(1)
++  8:     qc.x(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+--------------------------------------------------------------------------------
+[0.00200 s] survived
+   - [# 116] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+   7:     qc.h(0)
+-  8:     qc.h(1)
++  8:     qc.z(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+--------------------------------------------------------------------------------
+[0.00201 s] survived
+   - [# 117] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+-  9:     qc.h(2)
++  9:     qc.s(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 118] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+-  9:     qc.h(2)
++  9:     qc.y(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00201 s] survived
+   - [# 119] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+-  9:     qc.h(2)
++  9:     qc.sdg(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00213 s] survived
+   - [# 120] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+-  9:     qc.h(2)
++  9:     qc.t(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 121] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+-  9:     qc.h(2)
++  9:     qc.sx(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 122] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+-  9:     qc.h(2)
++  9:     qc.id(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 123] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+-  9:     qc.h(2)
++  9:     qc.i(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 124] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+-  9:     qc.h(2)
++  9:     qc.tdg(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00200 s] survived
+   - [# 125] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+-  9:     qc.h(2)
++  9:     qc.x(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 126] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+-  9:     qc.h(2)
++  9:     qc.z(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 127] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   6:     qc.x(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+- 10:     qc.cx(0, 2)
++ 10:     qc.ms(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] incompetent
+   - [# 128] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   6:     qc.x(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+- 10:     qc.cx(0, 2)
++ 10:     qc.ch(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00201 s] survived
+   - [# 129] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   6:     qc.x(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+- 10:     qc.cx(0, 2)
++ 10:     qc.p(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 130] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   6:     qc.x(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+- 10:     qc.cx(0, 2)
++ 10:     qc.rz(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 131] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   6:     qc.x(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+- 10:     qc.cx(0, 2)
++ 10:     qc.cy(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 132] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   6:     qc.x(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+- 10:     qc.cx(0, 2)
++ 10:     qc.dcx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 133] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   6:     qc.x(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+- 10:     qc.cx(0, 2)
++ 10:     qc.ry(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00071 s] survived
+   - [# 134] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   6:     qc.x(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+- 10:     qc.cx(0, 2)
++ 10:     qc.cz(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 135] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   6:     qc.x(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+- 10:     qc.cx(0, 2)
++ 10:     qc.csx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 136] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   6:     qc.x(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+- 10:     qc.cx(0, 2)
++ 10:     qc.swap(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00201 s] survived
+   - [# 137] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   6:     qc.x(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+- 10:     qc.cx(0, 2)
++ 10:     qc.iswap(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 138] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   6:     qc.x(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+- 10:     qc.cx(0, 2)
++ 10:     qc.rx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00200 s] survived
+   - [# 139] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+- 11:     qc.h(0)
++ 11:     qc.s(0)
+  12:     qc.h(1)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 140] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+- 11:     qc.h(0)
++ 11:     qc.y(0)
+  12:     qc.h(1)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00204 s] survived
+   - [# 141] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+- 11:     qc.h(0)
++ 11:     qc.sdg(0)
+  12:     qc.h(1)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 142] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+- 11:     qc.h(0)
++ 11:     qc.t(0)
+  12:     qc.h(1)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 143] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+- 11:     qc.h(0)
++ 11:     qc.sx(0)
+  12:     qc.h(1)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00201 s] survived
+   - [# 144] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+- 11:     qc.h(0)
++ 11:     qc.id(0)
+  12:     qc.h(1)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 145] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+- 11:     qc.h(0)
++ 11:     qc.i(0)
+  12:     qc.h(1)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 146] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+- 11:     qc.h(0)
++ 11:     qc.tdg(0)
+  12:     qc.h(1)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 147] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+- 11:     qc.h(0)
++ 11:     qc.x(0)
+  12:     qc.h(1)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 148] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+- 11:     qc.h(0)
++ 11:     qc.z(0)
+  12:     qc.h(1)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 149] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+- 12:     qc.h(1)
++ 12:     qc.s(1)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 150] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+- 12:     qc.h(1)
++ 12:     qc.y(1)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00201 s] survived
+   - [# 151] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+- 12:     qc.h(1)
++ 12:     qc.sdg(1)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 152] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+- 12:     qc.h(1)
++ 12:     qc.t(1)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 153] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+- 12:     qc.h(1)
++ 12:     qc.sx(1)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00200 s] survived
+   - [# 154] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+- 12:     qc.h(1)
++ 12:     qc.id(1)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00135 s] survived
+   - [# 155] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+- 12:     qc.h(1)
++ 12:     qc.i(1)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00201 s] survived
+   - [# 156] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+- 12:     qc.h(1)
++ 12:     qc.tdg(1)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 157] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+- 12:     qc.h(1)
++ 12:     qc.x(1)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00200 s] survived
+   - [# 158] QGR bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+- 12:     qc.h(1)
++ 12:     qc.z(1)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 159] QMI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.x(2)
++  6:     __qmutpy_qmi_func__(qc, 2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qmi_func__(circ, qubit):
++ 15:     circ.x(qubit)
++ 16:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 17:     circ.add_register(measur_cr)
++ 18:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_dj_weak (bench.qmutpy_tests.test_dj_weak.T)
+   - [# 160] QMI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+-  7:     qc.h(0)
++  7:     __qmutpy_qmi_func__(qc, 0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qmi_func__(circ, qubit):
++ 15:     circ.x(qubit)
++ 16:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 17:     circ.add_register(measur_cr)
++ 18:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_dj_weak (bench.qmutpy_tests.test_dj_weak.T)
+   - [# 161] QMI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+   7:     qc.h(0)
+-  8:     qc.h(1)
++  8:     __qmutpy_qmi_func__(qc, 1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qmi_func__(circ, qubit):
++ 15:     circ.x(qubit)
++ 16:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 17:     circ.add_register(measur_cr)
++ 18:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_dj_weak (bench.qmutpy_tests.test_dj_weak.T)
+   - [# 162] QMI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.x(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+-  9:     qc.h(2)
++  9:     __qmutpy_qmi_func__(qc, 2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qmi_func__(circ, qubit):
++ 15:     circ.x(qubit)
++ 16:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 17:     circ.add_register(measur_cr)
++ 18:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_dj_weak (bench.qmutpy_tests.test_dj_weak.T)
+   - [# 163] QMI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   6:     qc.x(2)
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+- 10:     qc.cx(0, 2)
++ 10:     __qmutpy_qmi_func__(qc, 0)
+  11:     qc.h(0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qmi_func__(circ, qubit):
++ 15:     circ.x(qubit)
++ 16:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 17:     circ.add_register(measur_cr)
++ 18:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_dj_weak (bench.qmutpy_tests.test_dj_weak.T)
+   - [# 164] QMI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+- 11:     qc.h(0)
++ 11:     __qmutpy_qmi_func__(qc, 0)
+  12:     qc.h(1)
+  13:     return qc
++ 14: def __qmutpy_qmi_func__(circ, qubit):
++ 15:     circ.x(qubit)
++ 16:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 17:     circ.add_register(measur_cr)
++ 18:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_dj_weak (bench.qmutpy_tests.test_dj_weak.T)
+   - [# 165] QMI bench.circuits_src.dj: 
+--------------------------------------------------------------------------------
+   8:     qc.h(1)
+   9:     qc.h(2)
+  10:     qc.cx(0, 2)
+  11:     qc.h(0)
+- 12:     qc.h(1)
++ 12:     __qmutpy_qmi_func__(qc, 1)
+  13:     return qc
++ 14: def __qmutpy_qmi_func__(circ, qubit):
++ 15:     circ.x(qubit)
++ 16:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 17:     circ.add_register(measur_cr)
++ 18:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_dj_weak (bench.qmutpy_tests.test_dj_weak.T)
+[*] Mutation score [1.85690 s]: 4.3%
+   - all: 165
+   - killed: 7 (4.2%)
+   - survived: 156 (94.5%)
+   - incompetent: 2 (1.2%)
+   - timeout: 0 (0.0%)

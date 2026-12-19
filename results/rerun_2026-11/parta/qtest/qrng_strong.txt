@@ -1,0 +1,21 @@
+.                                                                        [100%]
+=========================== qtest mutation summary ============================
+
+bench/qtest_tests/test_qrng_strong.py::test_qrng_strong
+  Test kind                    : behavioural
+  Mutant Accounting:
+    Total Generated            : 87
+    Filtered Out (Pre-Oracle)  : 21
+      - duplicate            : 3
+      - input_masked         : 18
+    Executed Mutants           : 66
+    Verdicts Copied (twins)    : 21
+
+  Results:
+    Killed Mutants             : 66
+    Survived Mutants           : 0
+
+  Mutation Scores:
+    Raw Mutation Score         : 75.9% (66 / 87)
+    Effective Mutation Score   : 100.0% (66 / 66)
+1 passed in 0.12s

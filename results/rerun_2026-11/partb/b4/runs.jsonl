@@ -1,0 +1,7 @@
+{"key": "b08", "pair": "b08", "status": "finished", "rc": 0, "seconds": 3.216, "args": [], "note": "rerun 2026-12-18 without --no-filter (flag was obsolete); same counts, 10 twins copied; seconds are from the first run"}
+{"key": "b23", "pair": "b23", "status": "finished", "rc": 0, "seconds": 3.287, "args": []}
+{"key": "b24", "pair": "b24", "status": "finished", "rc": 0, "seconds": 2.237, "args": []}
+{"key": "b25", "pair": "b25", "status": "finished", "rc": 0, "seconds": 3.273, "args": []}
+{"key": "b40", "pair": "b40", "status": "finished", "rc": 0, "seconds": 3.462, "args": []}
+{"key": "b43", "pair": "b43", "status": "finished", "rc": 0, "seconds": 2.315, "args": []}
+{"key": "buggy_check", "status": "finished", "rc": 0, "seconds": 6.301}

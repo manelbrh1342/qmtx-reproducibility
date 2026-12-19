@@ -1,0 +1,40 @@
+{
+ "bell": {
+  "building the mutant: required field \"posonlyargs\" missing from arguments": 25,
+  "running the test: TypeError(\"object of type 'int' has no len()\")": 1
+ },
+ "qrng": {
+  "building the mutant: required field \"posonlyargs\" missing from arguments": 33
+ },
+ "ghz": {
+  "building the mutant: required field \"posonlyargs\" missing from arguments": 39,
+  "running the test: TypeError(\"object of type 'int' has no len()\")": 2
+ },
+ "dj": {
+  "building the mutant: required field \"posonlyargs\" missing from arguments": 80,
+  "running the test: TypeError(\"object of type 'int' has no len()\")": 1
+ },
+ "grover": {
+  "building the mutant: required field \"posonlyargs\" missing from arguments": 138,
+  "running the test: TypeError(\"object of type 'int' has no len()\")": 2
+ },
+ "qft": {
+  "building the mutant: required field \"posonlyargs\" missing from arguments": 83,
+  "running the test: TypeError(\"object of type 'int' has no len()\")": 1
+ },
+ "param": {
+  "building the mutant: required field \"posonlyargs\" missing from arguments": 25,
+  "running the test: TypeError(\"object of type 'int' has no len()\")": 1
+ },
+ "vqc": {
+  "building the mutant: required field \"posonlyargs\" missing from arguments": 154,
+  "running the test: TypeError(\"object of type 'int' has no len()\")": 11
+ },
+ "shor": {
+  "building the mutant: required field \"posonlyargs\" missing from arguments": 26
+ },
+ "TOTAL": {
+  "building the mutant: required field \"posonlyargs\" missing from arguments": 603,
+  "running the test: TypeError(\"object of type 'int' has no len()\")": 19
+ }
+}

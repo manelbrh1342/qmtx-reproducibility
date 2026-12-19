@@ -1,0 +1,57 @@
+qmtx 2.0.0 (distributed as the Python package "qtest"), compiled build
+File: qtest-2.0.0-cp313-cp313-win_amd64.whl (Windows 64-bit, Python 3.13)
+Copyright (c) 2026 BRAHIMI Manel. All rights reserved, except as granted below.
+Contact: manel_brahimi@univ-tlemcen.dz
+
+Definitions
+"The paper" means the article that presents qmtx and compares it with Muskit and QMutPy,
+submitted to Software Quality Journal (special issue "Quantum Software Quality"), and its
+published version.
+"The package" means the reproducibility package of the paper, published on GitHub and archived
+on Zenodo, as cited in the paper.
+"This build" means the file named above and the files it contains.
+
+1. Licence granted. The copyright holder grants you, free of charge, a worldwide, non-exclusive
+   licence, which cannot be revoked except under section 5, to:
+   a) download, install and run this build, unchanged, in order to reproduce, check, review or
+      critique the results of the paper, including for peer review, editorial assessment and
+      replication studies;
+   b) publish the outputs you obtain with this build and your findings about the paper;
+   c) make the copies these uses require, and copy or redistribute this build unchanged,
+      together with this licence, as part of a copy of the package, including forks of the
+      repository made on GitHub and copies of the Zenodo record.
+
+2. Restrictions. Except as allowed in section 1 or by section 3, and unless the copyright holder
+   has given you permission in writing (e-mail is enough), you may not:
+   a) distribute this build on its own, or in a modified form;
+   b) use this build for any other purpose, in particular in other projects, in tools or
+      services, in teaching, or commercially;
+   c) modify, decompile or disassemble this build, or otherwise try to recover its source code.
+
+3. Rights under the law. This licence does not limit any right you have under applicable law
+   that cannot be excluded by agreement, in particular, in the European Union, the rights under
+   Articles 5(3) and 6 of Directive 2009/24/EC (observing, studying and testing the functioning
+   of the build while running it; decompilation where needed for interoperability, under the
+   conditions of Article 6).
+
+4. Source code and later releases. The source code of qmtx is not part of the package. It is
+   available on request to the editors and reviewers of the paper. This licence applies only to
+   this build. The copyright holder may later publish the source code or other builds of qmtx
+   under different terms, including an open-source licence; such terms apply to what is
+   published with them and do not reduce the rights granted here.
+
+5. Termination. If you break this licence, your rights under it end automatically. They are
+   restored if you end the breach within 30 days of becoming aware of it.
+
+6. No warranty, liability. THIS BUILD IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+   PARTICULAR PURPOSE AND NON-INFRINGEMENT. TO THE EXTENT PERMITTED BY APPLICABLE LAW, THE
+   COPYRIGHT HOLDER IS NOT LIABLE FOR ANY CLAIM, DAMAGE OR OTHER LIABILITY ARISING FROM THIS
+   BUILD OR ITS USE. Nothing in this licence excludes or limits liability that cannot be
+   excluded or limited under applicable law.
+
+7. Other components. Apart from qtest/__init__.py (empty) and qtest/plugin.py (a short file that
+   forwards pytest hooks), this build contains compiled code only. The compiled modules may
+   include generated code and small runtime components of the compiler and linker toolchain
+   (Cython, Apache License 2.0; Zig and the MinGW-w64 runtime), which remain under their own
+   licences.

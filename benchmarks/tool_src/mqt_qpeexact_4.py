@@ -1,0 +1,18 @@
+from qiskit import QuantumCircuit
+
+
+def build():
+    qc = QuantumCircuit(4)
+    qc.h(0)
+    qc.h(1)
+    qc.h(2)
+    qc.x(3)
+    qc.cp(3.141592653589793, 3, 0)
+    qc.swap(0, 2)
+    qc.h(0)
+    qc.cp(-1.5707963267948966, 1, 0)
+    qc.h(1)
+    qc.cp(-0.7853981633974483, 2, 0)
+    qc.cp(-1.5707963267948966, 2, 1)
+    qc.h(2)
+    return qc

@@ -1,0 +1,30 @@
+.                                                                        [100%]
+=========================== qtest mutation summary ============================
+
+results/rerun_2026-11/partA_structural/pkg/as_tests/test_bell_structural_loose.py::test_bell_structural_loose
+  Test kind                    : structural
+      - reads circuit.count_ops (line 4)
+      - reads circuit.depth (line 5)
+    Only exact duplicates were filtered (the semantic filter assumes a behavioural test).
+  Mutant Accounting:
+    Total Generated            : 70
+    Filtered Out (Pre-Oracle)  : 2
+      - duplicate            : 2
+    Executed Mutants           : 68
+    Verdicts Copied (twins)    : 0
+
+  Results:
+    Killed Mutants             : 67
+    Survived Mutants           : 1
+
+  Mutation Scores:
+    Raw Mutation Score         : 95.7% (67 / 70)
+    Effective Mutation Score   : 98.5% (67 / 68)
+
+  Survived Mutants (from Executed Set):
+    By reason: weak_assertion_fully_blind: 1
+    - qubit_swap at gate 1
+      Reason: weak_assertion_fully_blind
+      Explanation: This mutant changes the measurement probabilities themselves, yet your test still passed. Your assertion is too loose (for example a threshold such as p > 0.3), checks only part of the output, or checks a property that does not depend on the output (for example is_unitary()).
+      Suggestion: Compare the output exactly: assert Statevector(circuit).equiv(expected_statevector), or compare all probabilities with a tight tolerance.
+1 passed in 0.06s

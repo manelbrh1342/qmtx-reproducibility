@@ -1,0 +1,4016 @@
+[*] Start mutation process:
+   - targets: b4o_tool_src.bugs4q_b40
+   - tests: b4o_qmutpy_tests.test_bugs4q_b40
+[*] 1 tests passed:
+   - b4o_qmutpy_tests.test_bugs4q_b40 [0.00201 s]
+[*] Start mutants generation and execution:
+   - [#   1] QGD b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.h(0)
++  6:     pass
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [#   2] QGD b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+-  7:     qc.h(1)
++  7:     pass
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [#   3] QGD b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+   7:     qc.h(1)
+-  8:     qc.h(2)
++  8:     pass
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+--------------------------------------------------------------------------------
+[0.00192 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [#   4] QGD b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+-  9:     qc.h(3)
++  9:     pass
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [#   5] QGD b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+- 10:     qc.cx(3, 1)
++ 10:     pass
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#   6] QGD b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+- 11:     qc.cx(1, 0)
++ 11:     pass
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+--------------------------------------------------------------------------------
+[0.00250 s] survived
+   - [#   7] QGD b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+- 12:     qc.cx(0, 1)
++ 12:     pass
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#   8] QGD b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+- 13:     qc.ccx(3, 2, 1)
++ 13:     pass
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#   9] QGD b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+- 14:     qc.cx(1, 2)
++ 14:     pass
+  15:     qc.cx(3, 2)
+  16:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  10] QGD b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+- 15:     qc.cx(3, 2)
++ 15:     pass
+  16:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  11] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.h(0)
++  6:     __qmutpy_qgi_func__(qc, 0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, qubit):
++ 18:     circ.h(qubit)
++ 19:     circ.s(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  12] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.h(0)
++  6:     __qmutpy_qgi_func__(qc, 0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, qubit):
++ 18:     circ.h(qubit)
++ 19:     circ.t(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  13] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.h(0)
++  6:     __qmutpy_qgi_func__(qc, 0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, qubit):
++ 18:     circ.h(qubit)
++ 19:     circ.z(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  14] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.h(0)
++  6:     __qmutpy_qgi_func__(qc, 0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, qubit):
++ 18:     circ.h(qubit)
++ 19:     circ.x(qubit)
+--------------------------------------------------------------------------------
+[0.01618 s] survived
+   - [#  15] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.h(0)
++  6:     __qmutpy_qgi_func__(qc, 0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, qubit):
++ 18:     circ.h(qubit)
++ 19:     circ.sx(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  16] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.h(0)
++  6:     __qmutpy_qgi_func__(qc, 0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, qubit):
++ 18:     circ.h(qubit)
++ 19:     circ.i(qubit)
+--------------------------------------------------------------------------------
+[0.00201 s] survived
+   - [#  17] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.h(0)
++  6:     __qmutpy_qgi_func__(qc, 0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, qubit):
++ 18:     circ.h(qubit)
++ 19:     circ.y(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  18] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.h(0)
++  6:     __qmutpy_qgi_func__(qc, 0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, qubit):
++ 18:     circ.h(qubit)
++ 19:     circ.h(qubit)
++ 20: def __qmutpy_qgi_func__(circ, qubit):
++ 21:     circ.h(qubit)
++ 22:     circ.h(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [#  19] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.h(0)
++  6:     __qmutpy_qgi_func__(qc, 0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, qubit):
++ 18:     circ.h(qubit)
++ 19:     circ.tdg(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  20] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.h(0)
++  6:     __qmutpy_qgi_func__(qc, 0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, qubit):
++ 18:     circ.h(qubit)
++ 19:     circ.id(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  21] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.h(0)
++  6:     __qmutpy_qgi_func__(qc, 0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, qubit):
++ 18:     circ.h(qubit)
++ 19:     circ.sdg(qubit)
+--------------------------------------------------------------------------------
+[0.01574 s] survived
+   - [#  22] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+-  7:     qc.h(1)
++  7:     __qmutpy_qgi_func__(qc, 1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, qubit):
++ 18:     circ.h(qubit)
++ 19:     circ.s(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  23] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+-  7:     qc.h(1)
++  7:     __qmutpy_qgi_func__(qc, 1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, qubit):
++ 18:     circ.h(qubit)
++ 19:     circ.t(qubit)
+--------------------------------------------------------------------------------
+[0.00200 s] survived
+   - [#  24] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+-  7:     qc.h(1)
++  7:     __qmutpy_qgi_func__(qc, 1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, qubit):
++ 18:     circ.h(qubit)
++ 19:     circ.z(qubit)
+--------------------------------------------------------------------------------
+[0.00704 s] survived
+   - [#  25] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+-  7:     qc.h(1)
++  7:     __qmutpy_qgi_func__(qc, 1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, qubit):
++ 18:     circ.h(qubit)
++ 19:     circ.x(qubit)
+--------------------------------------------------------------------------------
+[0.00200 s] survived
+   - [#  26] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+-  7:     qc.h(1)
++  7:     __qmutpy_qgi_func__(qc, 1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, qubit):
++ 18:     circ.h(qubit)
++ 19:     circ.sx(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  27] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+-  7:     qc.h(1)
++  7:     __qmutpy_qgi_func__(qc, 1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, qubit):
++ 18:     circ.h(qubit)
++ 19:     circ.i(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  28] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+-  7:     qc.h(1)
++  7:     __qmutpy_qgi_func__(qc, 1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, qubit):
++ 18:     circ.h(qubit)
++ 19:     circ.y(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  29] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+-  7:     qc.h(1)
++  7:     __qmutpy_qgi_func__(qc, 1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, qubit):
++ 18:     circ.h(qubit)
++ 19:     circ.h(qubit)
++ 20: def __qmutpy_qgi_func__(circ, qubit):
++ 21:     circ.h(qubit)
++ 22:     circ.h(qubit)
+--------------------------------------------------------------------------------
+[0.00211 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [#  30] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+-  7:     qc.h(1)
++  7:     __qmutpy_qgi_func__(qc, 1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, qubit):
++ 18:     circ.h(qubit)
++ 19:     circ.tdg(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  31] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+-  7:     qc.h(1)
++  7:     __qmutpy_qgi_func__(qc, 1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, qubit):
++ 18:     circ.h(qubit)
++ 19:     circ.id(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  32] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+-  7:     qc.h(1)
++  7:     __qmutpy_qgi_func__(qc, 1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, qubit):
++ 18:     circ.h(qubit)
++ 19:     circ.sdg(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  33] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+   7:     qc.h(1)
+-  8:     qc.h(2)
++  8:     __qmutpy_qgi_func__(qc, 2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, qubit):
++ 18:     circ.h(qubit)
++ 19:     circ.s(qubit)
+--------------------------------------------------------------------------------
+[0.00163 s] survived
+   - [#  34] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+   7:     qc.h(1)
+-  8:     qc.h(2)
++  8:     __qmutpy_qgi_func__(qc, 2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, qubit):
++ 18:     circ.h(qubit)
++ 19:     circ.t(qubit)
+--------------------------------------------------------------------------------
+[0.00099 s] survived
+   - [#  35] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+   7:     qc.h(1)
+-  8:     qc.h(2)
++  8:     __qmutpy_qgi_func__(qc, 2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, qubit):
++ 18:     circ.h(qubit)
++ 19:     circ.z(qubit)
+--------------------------------------------------------------------------------
+[0.00195 s] survived
+   - [#  36] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+   7:     qc.h(1)
+-  8:     qc.h(2)
++  8:     __qmutpy_qgi_func__(qc, 2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, qubit):
++ 18:     circ.h(qubit)
++ 19:     circ.x(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  37] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+   7:     qc.h(1)
+-  8:     qc.h(2)
++  8:     __qmutpy_qgi_func__(qc, 2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, qubit):
++ 18:     circ.h(qubit)
++ 19:     circ.sx(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  38] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+   7:     qc.h(1)
+-  8:     qc.h(2)
++  8:     __qmutpy_qgi_func__(qc, 2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, qubit):
++ 18:     circ.h(qubit)
++ 19:     circ.i(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  39] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+   7:     qc.h(1)
+-  8:     qc.h(2)
++  8:     __qmutpy_qgi_func__(qc, 2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, qubit):
++ 18:     circ.h(qubit)
++ 19:     circ.y(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  40] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+   7:     qc.h(1)
+-  8:     qc.h(2)
++  8:     __qmutpy_qgi_func__(qc, 2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, qubit):
++ 18:     circ.h(qubit)
++ 19:     circ.h(qubit)
++ 20: def __qmutpy_qgi_func__(circ, qubit):
++ 21:     circ.h(qubit)
++ 22:     circ.h(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [#  41] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+   7:     qc.h(1)
+-  8:     qc.h(2)
++  8:     __qmutpy_qgi_func__(qc, 2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, qubit):
++ 18:     circ.h(qubit)
++ 19:     circ.tdg(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  42] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+   7:     qc.h(1)
+-  8:     qc.h(2)
++  8:     __qmutpy_qgi_func__(qc, 2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, qubit):
++ 18:     circ.h(qubit)
++ 19:     circ.id(qubit)
+--------------------------------------------------------------------------------
+[0.00201 s] survived
+   - [#  43] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+   7:     qc.h(1)
+-  8:     qc.h(2)
++  8:     __qmutpy_qgi_func__(qc, 2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, qubit):
++ 18:     circ.h(qubit)
++ 19:     circ.sdg(qubit)
+--------------------------------------------------------------------------------
+[0.00638 s] survived
+   - [#  44] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+-  9:     qc.h(3)
++  9:     __qmutpy_qgi_func__(qc, 3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, qubit):
++ 18:     circ.h(qubit)
++ 19:     circ.s(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  45] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+-  9:     qc.h(3)
++  9:     __qmutpy_qgi_func__(qc, 3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, qubit):
++ 18:     circ.h(qubit)
++ 19:     circ.t(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  46] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+-  9:     qc.h(3)
++  9:     __qmutpy_qgi_func__(qc, 3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, qubit):
++ 18:     circ.h(qubit)
++ 19:     circ.z(qubit)
+--------------------------------------------------------------------------------
+[0.01574 s] survived
+   - [#  47] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+-  9:     qc.h(3)
++  9:     __qmutpy_qgi_func__(qc, 3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, qubit):
++ 18:     circ.h(qubit)
++ 19:     circ.x(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  48] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+-  9:     qc.h(3)
++  9:     __qmutpy_qgi_func__(qc, 3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, qubit):
++ 18:     circ.h(qubit)
++ 19:     circ.sx(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  49] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+-  9:     qc.h(3)
++  9:     __qmutpy_qgi_func__(qc, 3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, qubit):
++ 18:     circ.h(qubit)
++ 19:     circ.i(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  50] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+-  9:     qc.h(3)
++  9:     __qmutpy_qgi_func__(qc, 3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, qubit):
++ 18:     circ.h(qubit)
++ 19:     circ.y(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  51] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+-  9:     qc.h(3)
++  9:     __qmutpy_qgi_func__(qc, 3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, qubit):
++ 18:     circ.h(qubit)
++ 19:     circ.h(qubit)
++ 20: def __qmutpy_qgi_func__(circ, qubit):
++ 21:     circ.h(qubit)
++ 22:     circ.h(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [#  52] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+-  9:     qc.h(3)
++  9:     __qmutpy_qgi_func__(qc, 3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, qubit):
++ 18:     circ.h(qubit)
++ 19:     circ.tdg(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  53] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+-  9:     qc.h(3)
++  9:     __qmutpy_qgi_func__(qc, 3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, qubit):
++ 18:     circ.h(qubit)
++ 19:     circ.id(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  54] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+-  9:     qc.h(3)
++  9:     __qmutpy_qgi_func__(qc, 3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, qubit):
++ 18:     circ.h(qubit)
++ 19:     circ.sdg(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  55] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+- 10:     qc.cx(3, 1)
++ 10:     __qmutpy_qgi_func__(qc, 3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.cz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  56] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+- 10:     qc.cx(3, 1)
++ 10:     __qmutpy_qgi_func__(qc, 3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.ry(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [#  57] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+- 10:     qc.cx(3, 1)
++ 10:     __qmutpy_qgi_func__(qc, 3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.iswap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  58] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+- 10:     qc.cx(3, 1)
++ 10:     __qmutpy_qgi_func__(qc, 3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.rz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00801 s] survived
+   - [#  59] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+- 10:     qc.cx(3, 1)
++ 10:     __qmutpy_qgi_func__(qc, 3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.dcx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  60] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+- 10:     qc.cx(3, 1)
++ 10:     __qmutpy_qgi_func__(qc, 3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.p(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  61] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+- 10:     qc.cx(3, 1)
++ 10:     __qmutpy_qgi_func__(qc, 3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.cx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00625 s] survived
+   - [#  62] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+- 10:     qc.cx(3, 1)
++ 10:     __qmutpy_qgi_func__(qc, 3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.rx(arg1, arg2)
++ 20: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 21:     circ.cx(arg1, arg2)
++ 22:     circ.rx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  63] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+- 10:     qc.cx(3, 1)
++ 10:     __qmutpy_qgi_func__(qc, 3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.ms(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] incompetent
+   - [#  64] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+- 10:     qc.cx(3, 1)
++ 10:     __qmutpy_qgi_func__(qc, 3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.swap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  65] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+- 10:     qc.cx(3, 1)
++ 10:     __qmutpy_qgi_func__(qc, 3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.csx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  66] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+- 10:     qc.cx(3, 1)
++ 10:     __qmutpy_qgi_func__(qc, 3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.cy(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  67] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+- 10:     qc.cx(3, 1)
++ 10:     __qmutpy_qgi_func__(qc, 3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.ch(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00838 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [#  68] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+- 11:     qc.cx(1, 0)
++ 11:     __qmutpy_qgi_func__(qc, 1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.cz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  69] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+- 11:     qc.cx(1, 0)
++ 11:     __qmutpy_qgi_func__(qc, 1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.ry(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [#  70] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+- 11:     qc.cx(1, 0)
++ 11:     __qmutpy_qgi_func__(qc, 1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.iswap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  71] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+- 11:     qc.cx(1, 0)
++ 11:     __qmutpy_qgi_func__(qc, 1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.rz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  72] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+- 11:     qc.cx(1, 0)
++ 11:     __qmutpy_qgi_func__(qc, 1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.dcx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00200 s] survived
+   - [#  73] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+- 11:     qc.cx(1, 0)
++ 11:     __qmutpy_qgi_func__(qc, 1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.p(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  74] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+- 11:     qc.cx(1, 0)
++ 11:     __qmutpy_qgi_func__(qc, 1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.cx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  75] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+- 11:     qc.cx(1, 0)
++ 11:     __qmutpy_qgi_func__(qc, 1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.rx(arg1, arg2)
++ 20: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 21:     circ.cx(arg1, arg2)
++ 22:     circ.rx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  76] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+- 11:     qc.cx(1, 0)
++ 11:     __qmutpy_qgi_func__(qc, 1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.ms(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] incompetent
+   - [#  77] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+- 11:     qc.cx(1, 0)
++ 11:     __qmutpy_qgi_func__(qc, 1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.swap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.01603 s] survived
+   - [#  78] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+- 11:     qc.cx(1, 0)
++ 11:     __qmutpy_qgi_func__(qc, 1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.csx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  79] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+- 11:     qc.cx(1, 0)
++ 11:     __qmutpy_qgi_func__(qc, 1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.cy(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.01610 s] survived
+   - [#  80] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+- 11:     qc.cx(1, 0)
++ 11:     __qmutpy_qgi_func__(qc, 1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.ch(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [#  81] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+- 12:     qc.cx(0, 1)
++ 12:     __qmutpy_qgi_func__(qc, 0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.cz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  82] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+- 12:     qc.cx(0, 1)
++ 12:     __qmutpy_qgi_func__(qc, 0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.ry(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  83] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+- 12:     qc.cx(0, 1)
++ 12:     __qmutpy_qgi_func__(qc, 0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.iswap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  84] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+- 12:     qc.cx(0, 1)
++ 12:     __qmutpy_qgi_func__(qc, 0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.rz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.01478 s] survived
+   - [#  85] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+- 12:     qc.cx(0, 1)
++ 12:     __qmutpy_qgi_func__(qc, 0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.dcx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  86] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+- 12:     qc.cx(0, 1)
++ 12:     __qmutpy_qgi_func__(qc, 0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.p(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  87] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+- 12:     qc.cx(0, 1)
++ 12:     __qmutpy_qgi_func__(qc, 0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.cx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  88] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+- 12:     qc.cx(0, 1)
++ 12:     __qmutpy_qgi_func__(qc, 0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.rx(arg1, arg2)
++ 20: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 21:     circ.cx(arg1, arg2)
++ 22:     circ.rx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  89] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+- 12:     qc.cx(0, 1)
++ 12:     __qmutpy_qgi_func__(qc, 0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.ms(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] incompetent
+   - [#  90] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+- 12:     qc.cx(0, 1)
++ 12:     __qmutpy_qgi_func__(qc, 0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.swap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00110 s] survived
+   - [#  91] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+- 12:     qc.cx(0, 1)
++ 12:     __qmutpy_qgi_func__(qc, 0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.csx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00204 s] survived
+   - [#  92] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+- 12:     qc.cx(0, 1)
++ 12:     __qmutpy_qgi_func__(qc, 0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.cy(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00104 s] survived
+   - [#  93] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+- 12:     qc.cx(0, 1)
++ 12:     __qmutpy_qgi_func__(qc, 0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.ch(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00205 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [#  94] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+- 13:     qc.ccx(3, 2, 1)
++ 13:     __qmutpy_qgi_func__(qc, 3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 18:     circ.ccx(arg1, arg2, arg3)
++ 19:     circ.crx(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  95] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+- 13:     qc.ccx(3, 2, 1)
++ 13:     __qmutpy_qgi_func__(qc, 3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 18:     circ.ccx(arg1, arg2, arg3)
++ 19:     circ.cry(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [#  96] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+- 13:     qc.ccx(3, 2, 1)
++ 13:     __qmutpy_qgi_func__(qc, 3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 18:     circ.ccx(arg1, arg2, arg3)
++ 19:     circ.crz(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  97] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+- 13:     qc.ccx(3, 2, 1)
++ 13:     __qmutpy_qgi_func__(qc, 3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 18:     circ.ccx(arg1, arg2, arg3)
++ 19:     circ.rzz(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.01587 s] survived
+   - [#  98] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+- 13:     qc.ccx(3, 2, 1)
++ 13:     __qmutpy_qgi_func__(qc, 3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 18:     circ.ccx(arg1, arg2, arg3)
++ 19:     circ.cp(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  99] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+- 13:     qc.ccx(3, 2, 1)
++ 13:     __qmutpy_qgi_func__(qc, 3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 18:     circ.ccx(arg1, arg2, arg3)
++ 19:     circ.rzx(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 100] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+- 13:     qc.ccx(3, 2, 1)
++ 13:     __qmutpy_qgi_func__(qc, 3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 18:     circ.ccx(arg1, arg2, arg3)
++ 19:     circ.ryy(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 101] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+- 13:     qc.ccx(3, 2, 1)
++ 13:     __qmutpy_qgi_func__(qc, 3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 18:     circ.ccx(arg1, arg2, arg3)
++ 19:     circ.cswap(arg1, arg2, arg3)
++ 20: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 21:     circ.ccx(arg1, arg2, arg3)
++ 22:     circ.cswap(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 102] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+- 13:     qc.ccx(3, 2, 1)
++ 13:     __qmutpy_qgi_func__(qc, 3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 18:     circ.ccx(arg1, arg2, arg3)
++ 19:     circ.rxx(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 103] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+- 13:     qc.ccx(3, 2, 1)
++ 13:     __qmutpy_qgi_func__(qc, 3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 18:     circ.ccx(arg1, arg2, arg3)
++ 19:     circ.ccx(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 104] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+- 13:     qc.ccx(3, 2, 1)
++ 13:     __qmutpy_qgi_func__(qc, 3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 18:     circ.ccx(arg1, arg2, arg3)
++ 19:     circ.r(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.01602 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 105] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+- 14:     qc.cx(1, 2)
++ 14:     __qmutpy_qgi_func__(qc, 1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.cz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00174 s] survived
+   - [# 106] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+- 14:     qc.cx(1, 2)
++ 14:     __qmutpy_qgi_func__(qc, 1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.ry(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 107] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+- 14:     qc.cx(1, 2)
++ 14:     __qmutpy_qgi_func__(qc, 1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.iswap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00200 s] survived
+   - [# 108] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+- 14:     qc.cx(1, 2)
++ 14:     __qmutpy_qgi_func__(qc, 1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.rz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00174 s] survived
+   - [# 109] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+- 14:     qc.cx(1, 2)
++ 14:     __qmutpy_qgi_func__(qc, 1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.dcx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 110] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+- 14:     qc.cx(1, 2)
++ 14:     __qmutpy_qgi_func__(qc, 1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.p(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 111] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+- 14:     qc.cx(1, 2)
++ 14:     __qmutpy_qgi_func__(qc, 1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.cx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.01593 s] survived
+   - [# 112] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+- 14:     qc.cx(1, 2)
++ 14:     __qmutpy_qgi_func__(qc, 1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.rx(arg1, arg2)
++ 20: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 21:     circ.cx(arg1, arg2)
++ 22:     circ.rx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00200 s] survived
+   - [# 113] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+- 14:     qc.cx(1, 2)
++ 14:     __qmutpy_qgi_func__(qc, 1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.ms(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] incompetent
+   - [# 114] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+- 14:     qc.cx(1, 2)
++ 14:     __qmutpy_qgi_func__(qc, 1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.swap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 115] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+- 14:     qc.cx(1, 2)
++ 14:     __qmutpy_qgi_func__(qc, 1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.csx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 116] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+- 14:     qc.cx(1, 2)
++ 14:     __qmutpy_qgi_func__(qc, 1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.cy(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00527 s] survived
+   - [# 117] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+- 14:     qc.cx(1, 2)
++ 14:     __qmutpy_qgi_func__(qc, 1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.ch(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 118] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+- 15:     qc.cx(3, 2)
++ 15:     __qmutpy_qgi_func__(qc, 3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.cz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.01575 s] survived
+   - [# 119] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+- 15:     qc.cx(3, 2)
++ 15:     __qmutpy_qgi_func__(qc, 3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.ry(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 120] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+- 15:     qc.cx(3, 2)
++ 15:     __qmutpy_qgi_func__(qc, 3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.iswap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 121] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+- 15:     qc.cx(3, 2)
++ 15:     __qmutpy_qgi_func__(qc, 3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.rz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 122] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+- 15:     qc.cx(3, 2)
++ 15:     __qmutpy_qgi_func__(qc, 3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.dcx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.01620 s] survived
+   - [# 123] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+- 15:     qc.cx(3, 2)
++ 15:     __qmutpy_qgi_func__(qc, 3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.p(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 124] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+- 15:     qc.cx(3, 2)
++ 15:     __qmutpy_qgi_func__(qc, 3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.cx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00201 s] survived
+   - [# 125] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+- 15:     qc.cx(3, 2)
++ 15:     __qmutpy_qgi_func__(qc, 3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.rx(arg1, arg2)
++ 20: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 21:     circ.cx(arg1, arg2)
++ 22:     circ.rx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 126] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+- 15:     qc.cx(3, 2)
++ 15:     __qmutpy_qgi_func__(qc, 3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.ms(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] incompetent
+   - [# 127] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+- 15:     qc.cx(3, 2)
++ 15:     __qmutpy_qgi_func__(qc, 3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.swap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 128] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+- 15:     qc.cx(3, 2)
++ 15:     __qmutpy_qgi_func__(qc, 3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.csx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 129] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+- 15:     qc.cx(3, 2)
++ 15:     __qmutpy_qgi_func__(qc, 3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.cy(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 130] QGI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+- 15:     qc.cx(3, 2)
++ 15:     __qmutpy_qgi_func__(qc, 3, 2)
+  16:     return qc
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.cx(arg1, arg2)
++ 19:     circ.ch(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 131] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.h(0)
++  6:     qc.s(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 132] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.h(0)
++  6:     qc.t(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 133] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.h(0)
++  6:     qc.z(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 134] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.h(0)
++  6:     qc.x(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 135] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.h(0)
++  6:     qc.sx(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 136] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.h(0)
++  6:     qc.i(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 137] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.h(0)
++  6:     qc.y(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+--------------------------------------------------------------------------------
+[0.01618 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 138] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.h(0)
++  6:     qc.tdg(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 139] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.h(0)
++  6:     qc.id(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 140] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.h(0)
++  6:     qc.sdg(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 141] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+-  7:     qc.h(1)
++  7:     qc.s(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+--------------------------------------------------------------------------------
+[0.00956 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 142] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+-  7:     qc.h(1)
++  7:     qc.t(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 143] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+-  7:     qc.h(1)
++  7:     qc.z(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 144] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+-  7:     qc.h(1)
++  7:     qc.x(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+--------------------------------------------------------------------------------
+[0.00195 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 145] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+-  7:     qc.h(1)
++  7:     qc.sx(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+--------------------------------------------------------------------------------
+[0.00102 s] survived
+   - [# 146] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+-  7:     qc.h(1)
++  7:     qc.i(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+--------------------------------------------------------------------------------
+[0.00100 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 147] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+-  7:     qc.h(1)
++  7:     qc.y(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 148] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+-  7:     qc.h(1)
++  7:     qc.tdg(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 149] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+-  7:     qc.h(1)
++  7:     qc.id(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 150] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+-  7:     qc.h(1)
++  7:     qc.sdg(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 151] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+   7:     qc.h(1)
+-  8:     qc.h(2)
++  8:     qc.s(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 152] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+   7:     qc.h(1)
+-  8:     qc.h(2)
++  8:     qc.t(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+--------------------------------------------------------------------------------
+[0.00524 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 153] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+   7:     qc.h(1)
+-  8:     qc.h(2)
++  8:     qc.z(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 154] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+   7:     qc.h(1)
+-  8:     qc.h(2)
++  8:     qc.x(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 155] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+   7:     qc.h(1)
+-  8:     qc.h(2)
++  8:     qc.sx(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 156] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+   7:     qc.h(1)
+-  8:     qc.h(2)
++  8:     qc.i(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 157] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+   7:     qc.h(1)
+-  8:     qc.h(2)
++  8:     qc.y(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 158] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+   7:     qc.h(1)
+-  8:     qc.h(2)
++  8:     qc.tdg(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 159] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+   7:     qc.h(1)
+-  8:     qc.h(2)
++  8:     qc.id(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 160] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+   7:     qc.h(1)
+-  8:     qc.h(2)
++  8:     qc.sdg(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 161] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+-  9:     qc.h(3)
++  9:     qc.s(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 162] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+-  9:     qc.h(3)
++  9:     qc.t(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 163] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+-  9:     qc.h(3)
++  9:     qc.z(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 164] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+-  9:     qc.h(3)
++  9:     qc.x(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 165] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+-  9:     qc.h(3)
++  9:     qc.sx(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 166] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+-  9:     qc.h(3)
++  9:     qc.i(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 167] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+-  9:     qc.h(3)
++  9:     qc.y(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+--------------------------------------------------------------------------------
+[0.00250 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 168] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+-  9:     qc.h(3)
++  9:     qc.tdg(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 169] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+-  9:     qc.h(3)
++  9:     qc.id(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+--------------------------------------------------------------------------------
+[0.01335 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 170] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+-  9:     qc.h(3)
++  9:     qc.sdg(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 171] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+- 10:     qc.cx(3, 1)
++ 10:     qc.cz(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 172] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+- 10:     qc.cx(3, 1)
++ 10:     qc.ry(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+--------------------------------------------------------------------------------
+[0.01607 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 173] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+- 10:     qc.cx(3, 1)
++ 10:     qc.iswap(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 174] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+- 10:     qc.cx(3, 1)
++ 10:     qc.rz(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 175] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+- 10:     qc.cx(3, 1)
++ 10:     qc.dcx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 176] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+- 10:     qc.cx(3, 1)
++ 10:     qc.p(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 177] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+- 10:     qc.cx(3, 1)
++ 10:     qc.rx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 178] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+- 10:     qc.cx(3, 1)
++ 10:     qc.ms(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+--------------------------------------------------------------------------------
+[0.00000 s] incompetent
+   - [# 179] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+- 10:     qc.cx(3, 1)
++ 10:     qc.swap(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 180] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+- 10:     qc.cx(3, 1)
++ 10:     qc.csx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+--------------------------------------------------------------------------------
+[0.01604 s] survived
+   - [# 181] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+- 10:     qc.cx(3, 1)
++ 10:     qc.cy(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 182] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+- 10:     qc.cx(3, 1)
++ 10:     qc.ch(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 183] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+- 11:     qc.cx(1, 0)
++ 11:     qc.cz(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+--------------------------------------------------------------------------------
+[0.00362 s] survived
+   - [# 184] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+- 11:     qc.cx(1, 0)
++ 11:     qc.ry(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 185] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+- 11:     qc.cx(1, 0)
++ 11:     qc.iswap(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 186] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+- 11:     qc.cx(1, 0)
++ 11:     qc.rz(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 187] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+- 11:     qc.cx(1, 0)
++ 11:     qc.dcx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 188] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+- 11:     qc.cx(1, 0)
++ 11:     qc.p(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+--------------------------------------------------------------------------------
+[0.00410 s] survived
+   - [# 189] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+- 11:     qc.cx(1, 0)
++ 11:     qc.rx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 190] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+- 11:     qc.cx(1, 0)
++ 11:     qc.ms(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+--------------------------------------------------------------------------------
+[0.00000 s] incompetent
+   - [# 191] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+- 11:     qc.cx(1, 0)
++ 11:     qc.swap(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 192] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+- 11:     qc.cx(1, 0)
++ 11:     qc.csx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 193] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+- 11:     qc.cx(1, 0)
++ 11:     qc.cy(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 194] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+- 11:     qc.cx(1, 0)
++ 11:     qc.ch(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 195] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+- 12:     qc.cx(0, 1)
++ 12:     qc.cz(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 196] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+- 12:     qc.cx(0, 1)
++ 12:     qc.ry(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 197] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+- 12:     qc.cx(0, 1)
++ 12:     qc.iswap(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 198] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+- 12:     qc.cx(0, 1)
++ 12:     qc.rz(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 199] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+- 12:     qc.cx(0, 1)
++ 12:     qc.dcx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 200] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+- 12:     qc.cx(0, 1)
++ 12:     qc.p(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 201] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+- 12:     qc.cx(0, 1)
++ 12:     qc.rx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 202] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+- 12:     qc.cx(0, 1)
++ 12:     qc.ms(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] incompetent
+   - [# 203] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+- 12:     qc.cx(0, 1)
++ 12:     qc.swap(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 204] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+- 12:     qc.cx(0, 1)
++ 12:     qc.csx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
+--------------------------------------------------------------------------------
+[0.00192 s] survived
+   - [# 205] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+- 12:     qc.cx(0, 1)
++ 12:     qc.cy(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
+--------------------------------------------------------------------------------
+[0.00100 s] survived
+   - [# 206] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+- 12:     qc.cx(0, 1)
++ 12:     qc.ch(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
+--------------------------------------------------------------------------------
+[0.00159 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 207] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+- 13:     qc.ccx(3, 2, 1)
++ 13:     qc.crx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 208] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+- 13:     qc.ccx(3, 2, 1)
++ 13:     qc.cry(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 209] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+- 13:     qc.ccx(3, 2, 1)
++ 13:     qc.crz(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 210] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+- 13:     qc.ccx(3, 2, 1)
++ 13:     qc.rzz(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 211] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+- 13:     qc.ccx(3, 2, 1)
++ 13:     qc.cp(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 212] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+- 13:     qc.ccx(3, 2, 1)
++ 13:     qc.rzx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 213] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+- 13:     qc.ccx(3, 2, 1)
++ 13:     qc.ryy(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 214] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+- 13:     qc.ccx(3, 2, 1)
++ 13:     qc.cswap(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 215] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+- 13:     qc.ccx(3, 2, 1)
++ 13:     qc.rxx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
+--------------------------------------------------------------------------------
+[0.01606 s] survived
+   - [# 216] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+- 13:     qc.ccx(3, 2, 1)
++ 13:     qc.r(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 217] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+- 14:     qc.cx(1, 2)
++ 14:     qc.cz(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 218] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+- 14:     qc.cx(1, 2)
++ 14:     qc.ry(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 219] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+- 14:     qc.cx(1, 2)
++ 14:     qc.iswap(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
+--------------------------------------------------------------------------------
+[0.01173 s] survived
+   - [# 220] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+- 14:     qc.cx(1, 2)
++ 14:     qc.rz(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
+--------------------------------------------------------------------------------
+[0.00201 s] survived
+   - [# 221] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+- 14:     qc.cx(1, 2)
++ 14:     qc.dcx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 222] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+- 14:     qc.cx(1, 2)
++ 14:     qc.p(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 223] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+- 14:     qc.cx(1, 2)
++ 14:     qc.rx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 224] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+- 14:     qc.cx(1, 2)
++ 14:     qc.ms(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] incompetent
+   - [# 225] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+- 14:     qc.cx(1, 2)
++ 14:     qc.swap(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 226] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+- 14:     qc.cx(1, 2)
++ 14:     qc.csx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 227] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+- 14:     qc.cx(1, 2)
++ 14:     qc.cy(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 228] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+- 14:     qc.cx(1, 2)
++ 14:     qc.ch(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 229] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+- 15:     qc.cx(3, 2)
++ 15:     qc.cz(3, 2)
+  16:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 230] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+- 15:     qc.cx(3, 2)
++ 15:     qc.ry(3, 2)
+  16:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 231] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+- 15:     qc.cx(3, 2)
++ 15:     qc.iswap(3, 2)
+  16:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 232] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+- 15:     qc.cx(3, 2)
++ 15:     qc.rz(3, 2)
+  16:     return qc
+--------------------------------------------------------------------------------
+[0.01421 s] survived
+   - [# 233] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+- 15:     qc.cx(3, 2)
++ 15:     qc.dcx(3, 2)
+  16:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 234] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+- 15:     qc.cx(3, 2)
++ 15:     qc.p(3, 2)
+  16:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 235] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+- 15:     qc.cx(3, 2)
++ 15:     qc.rx(3, 2)
+  16:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 236] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+- 15:     qc.cx(3, 2)
++ 15:     qc.ms(3, 2)
+  16:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] incompetent
+   - [# 237] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+- 15:     qc.cx(3, 2)
++ 15:     qc.swap(3, 2)
+  16:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 238] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+- 15:     qc.cx(3, 2)
++ 15:     qc.csx(3, 2)
+  16:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 239] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+- 15:     qc.cx(3, 2)
++ 15:     qc.cy(3, 2)
+  16:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 240] QGR b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+- 15:     qc.cx(3, 2)
++ 15:     qc.ch(3, 2)
+  16:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 241] QMI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+-  6:     qc.h(0)
++  6:     __qmutpy_qmi_func__(qc, 0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qmi_func__(circ, qubit):
++ 18:     circ.x(qubit)
++ 19:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 20:     circ.add_register(measur_cr)
++ 21:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 242] QMI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+-  7:     qc.h(1)
++  7:     __qmutpy_qmi_func__(qc, 1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qmi_func__(circ, qubit):
++ 18:     circ.x(qubit)
++ 19:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 20:     circ.add_register(measur_cr)
++ 21:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 243] QMI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+   7:     qc.h(1)
+-  8:     qc.h(2)
++  8:     __qmutpy_qmi_func__(qc, 2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qmi_func__(circ, qubit):
++ 18:     circ.x(qubit)
++ 19:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 20:     circ.add_register(measur_cr)
++ 21:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 244] QMI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(4)
+   6:     qc.h(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+-  9:     qc.h(3)
++  9:     __qmutpy_qmi_func__(qc, 3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qmi_func__(circ, qubit):
++ 18:     circ.x(qubit)
++ 19:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 20:     circ.add_register(measur_cr)
++ 21:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 245] QMI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+- 10:     qc.cx(3, 1)
++ 10:     __qmutpy_qmi_func__(qc, 3)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qmi_func__(circ, qubit):
++ 18:     circ.x(qubit)
++ 19:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 20:     circ.add_register(measur_cr)
++ 21:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00199 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 246] QMI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   7:     qc.h(1)
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+- 11:     qc.cx(1, 0)
++ 11:     __qmutpy_qmi_func__(qc, 1)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qmi_func__(circ, qubit):
++ 18:     circ.x(qubit)
++ 19:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 20:     circ.add_register(measur_cr)
++ 21:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 247] QMI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   8:     qc.h(2)
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+- 12:     qc.cx(0, 1)
++ 12:     __qmutpy_qmi_func__(qc, 0)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qmi_func__(circ, qubit):
++ 18:     circ.x(qubit)
++ 19:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 20:     circ.add_register(measur_cr)
++ 21:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 248] QMI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+   9:     qc.h(3)
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+- 13:     qc.ccx(3, 2, 1)
++ 13:     __qmutpy_qmi_func__(qc, 3)
+  14:     qc.cx(1, 2)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qmi_func__(circ, qubit):
++ 18:     circ.x(qubit)
++ 19:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 20:     circ.add_register(measur_cr)
++ 21:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 249] QMI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+  10:     qc.cx(3, 1)
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+- 14:     qc.cx(1, 2)
++ 14:     __qmutpy_qmi_func__(qc, 1)
+  15:     qc.cx(3, 2)
+  16:     return qc
++ 17: def __qmutpy_qmi_func__(circ, qubit):
++ 18:     circ.x(qubit)
++ 19:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 20:     circ.add_register(measur_cr)
++ 21:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+   - [# 250] QMI b4o_tool_src.bugs4q_b40: 
+--------------------------------------------------------------------------------
+  11:     qc.cx(1, 0)
+  12:     qc.cx(0, 1)
+  13:     qc.ccx(3, 2, 1)
+  14:     qc.cx(1, 2)
+- 15:     qc.cx(3, 2)
++ 15:     __qmutpy_qmi_func__(qc, 3)
+  16:     return qc
++ 17: def __qmutpy_qmi_func__(circ, qubit):
++ 18:     circ.x(qubit)
++ 19:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 20:     circ.add_register(measur_cr)
++ 21:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (b4o_qmutpy_tests.test_bugs4q_b40.T)
+[*] Mutation score [2.92646 s]: 31.7%
+   - all: 250
+   - killed: 76 (30.4%)
+   - survived: 164 (65.6%)
+   - incompetent: 10 (4.0%)
+   - timeout: 0 (0.0%)

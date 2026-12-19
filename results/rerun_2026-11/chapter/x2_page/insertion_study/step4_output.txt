@@ -1,0 +1,7 @@
+qtest insertions: 1415 | Muskit executed insertions: 1425 | QMutPy executed insertions (both runs): 966
+beh_strong places 66 | killed: qtest 1072/1415, Muskit 831/1425, QMutPy 624/966 | places where Muskit kills and qtest nothing: 0, where QMutPy kills and qtest nothing: 0
+beh_weak   places 66 | killed: qtest 222/1415, Muskit 175/1425, QMutPy 142/966 | places where Muskit kills and qtest nothing: 0, where QMutPy kills and qtest nothing: 0
+op_strong  places 66 | killed: qtest 1415/1415, Muskit 1233/1425, QMutPy 806/966 | places where Muskit kills and qtest nothing: 0, where QMutPy kills and qtest nothing: 0
+op_weak    places 66 | killed: qtest 785/1415, Muskit 653/1425, QMutPy 470/966 | places where Muskit kills and qtest nothing: 1, where QMutPy kills and qtest nothing: 1
+    Muskit-only: ('param', 2, ['sx on q[0]'])
+    QMutPy-only: ('param', 2, ['rx(1.571,) on q[0]'])

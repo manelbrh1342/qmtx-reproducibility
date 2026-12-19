@@ -1,0 +1,73 @@
+{
+ "b08": {
+  "operator": [],
+  "state": [
+   "#1 QGD pass",
+   "#2 QGD pass",
+   "#7 QGI from qiskit import QuantumCircuit |  |  | def build(): | qc = QuantumCircuit(3) | __qmutpy_qgi_func__(qc, 1.5707963267948966, 0, 1) | qc.crz(0.7853981633974483, 0, 2) | return qc | def __qmutpy_qgi_func__(circ, arg1, arg2, arg3): | circ.crz(arg1, arg2, arg3) | circ.cry(arg1, arg2, arg3)",
+   "#8 QGI from qiskit import QuantumCircuit |  |  | def build(): | qc = QuantumCircuit(3) | __qmutpy_qgi_func__(qc, 1.5707963267948966, 0, 1) | qc.crz(0.7853981633974483, 0, 2) | return qc | def __qmutpy_qgi_func__(circ, arg1, arg2, arg3): | circ.crz(arg1, arg2, arg3) | circ.cp(arg1, arg2, arg3)",
+   "#9 QGI from qiskit import QuantumCircuit |  |  | def build(): | qc = QuantumCircuit(3) | __qmutpy_qgi_func__(qc, 1.5707963267948966, 0, 1) | qc.crz(0.7853981633974483, 0, 2) | return qc | def __qmutpy_qgi_func__(circ, arg1, arg2, arg3): | circ.crz(arg1, arg2, arg3) | circ.crz(arg1, arg2, arg3)",
+   "#11 QGI from qiskit import QuantumCircuit |  |  | def build(): | qc = QuantumCircuit(3) | __qmutpy_qgi_func__(qc, 1.5707963267948966, 0, 1) | qc.crz(0.7853981633974483, 0, 2) | return qc | def __qmutpy_qgi_func__(circ, arg1, arg2, arg3): | circ.crz(arg1, arg2, arg3) | circ.crx(arg1, arg2, arg3)",
+   "#13 QGI from qiskit import QuantumCircuit |  |  | def build(): | qc = QuantumCircuit(3) | __qmutpy_qgi_func__(qc, 1.5707963267948966, 0, 1) | qc.crz(0.7853981633974483, 0, 2) | return qc | def __qmutpy_qgi_func__(circ, arg1, arg2, arg3): | circ.crz(arg1, arg2, arg3) | circ.rzz(arg1, arg2, arg3)",
+   "#18 QGI from qiskit import QuantumCircuit |  |  | def build(): | qc = QuantumCircuit(3) | qc.crz(1.5707963267948966, 0, 1) | __qmutpy_qgi_func__(qc, 0.7853981633974483, 0, 2) | return qc | def __qmutpy_qgi_func__(circ, arg1, arg2, arg3): | circ.crz(arg1, arg2, arg3) | circ.cry(arg1, arg2, arg3)",
+   "#19 QGI from qiskit import QuantumCircuit |  |  | def build(): | qc = QuantumCircuit(3) | qc.crz(1.5707963267948966, 0, 1) | __qmutpy_qgi_func__(qc, 0.7853981633974483, 0, 2) | return qc | def __qmutpy_qgi_func__(circ, arg1, arg2, arg3): | circ.crz(arg1, arg2, arg3) | circ.cp(arg1, arg2, arg3)",
+   "#20 QGI from qiskit import QuantumCircuit |  |  | def build(): | qc = QuantumCircuit(3) | qc.crz(1.5707963267948966, 0, 1) | __qmutpy_qgi_func__(qc, 0.7853981633974483, 0, 2) | return qc | def __qmutpy_qgi_func__(circ, arg1, arg2, arg3): | circ.crz(arg1, arg2, arg3) | circ.crz(arg1, arg2, arg3)",
+   "#22 QGI from qiskit import QuantumCircuit |  |  | def build(): | qc = QuantumCircuit(3) | qc.crz(1.5707963267948966, 0, 1) | __qmutpy_qgi_func__(qc, 0.7853981633974483, 0, 2) | return qc | def __qmutpy_qgi_func__(circ, arg1, arg2, arg3): | circ.crz(arg1, arg2, arg3) | circ.crx(arg1, arg2, arg3)",
+   "#24 QGI from qiskit import QuantumCircuit |  |  | def build(): | qc = QuantumCircuit(3) | qc.crz(1.5707963267948966, 0, 1) | __qmutpy_qgi_func__(qc, 0.7853981633974483, 0, 2) | return qc | def __qmutpy_qgi_func__(circ, arg1, arg2, arg3): | circ.crz(arg1, arg2, arg3) | circ.rzz(arg1, arg2, arg3)",
+   "#29 QGR qc.cry(1.5707963267948966, 0, 1)",
+   "#30 QGR qc.cp(1.5707963267948966, 0, 1)",
+   "#32 QGR qc.crx(1.5707963267948966, 0, 1)",
+   "#34 QGR qc.rzz(1.5707963267948966, 0, 1)",
+   "#39 QGR qc.cry(0.7853981633974483, 0, 2)",
+   "#40 QGR qc.cp(0.7853981633974483, 0, 2)",
+   "#42 QGR qc.crx(0.7853981633974483, 0, 2)",
+   "#44 QGR qc.rzz(0.7853981633974483, 0, 2)"
+  ],
+  "no": 16,
+  "width": 0,
+  "error": 10,
+  "n": 46
+ },
+ "b23": {
+  "operator": [],
+  "state": [],
+  "no": 66,
+  "width": 0,
+  "error": 3,
+  "n": 69
+ },
+ "b24": {
+  "operator": [
+   "#55 QGR qc.h(1)"
+  ],
+  "state": [],
+  "no": 67,
+  "width": 0,
+  "error": 5,
+  "n": 73
+ },
+ "b25": {
+  "operator": [],
+  "state": [],
+  "no": 298,
+  "width": 0,
+  "error": 28,
+  "n": 326
+ },
+ "b40": {
+  "operator": [],
+  "state": [],
+  "no": 230,
+  "width": 0,
+  "error": 20,
+  "n": 250
+ },
+ "b43": {
+  "operator": [],
+  "state": [],
+  "no": 68,
+  "width": 0,
+  "error": 5,
+  "n": 73
+ }
+}

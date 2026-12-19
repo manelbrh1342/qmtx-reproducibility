@@ -1,0 +1,48 @@
+version = 1
+
+[[annotations]]
+path = ["results/**", "benchmarks/*.json", "qtest_wheel/README.md", "benchmarks/tool_subset*.json"]
+precedence = "closest"
+SPDX-FileCopyrightText = "2026 BRAHIMI Manel"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = ["LICENSE", "LICENSING.md", "REUSE.toml", "README.md", "MANIFEST.sha256", ".gitignore", "reproduce.py", "setup_envs.py", "reproduce.bat", "lib/**", "bench/**", "circuits/**", "tests/**", "environments/**", ".github/**", "results/**/*.py", "results/**/*.sh", "benchmarks/*.py", "pytest.ini"]
+SPDX-FileCopyrightText = "2026 BRAHIMI Manel"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ["results/**/muskit_mutants/**"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 BRAHIMI Manel"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = ["inputs/**"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 the authors of the paper"
+SPDX-License-Identifier = "LicenseRef-paper-all-rights-reserved"
+
+[[annotations]]
+path = ["qtest_wheel/*.whl", "qtest_wheel/LICENSE-qmtx.txt"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 BRAHIMI Manel"
+SPDX-License-Identifier = "LicenseRef-qmtx-build"
+
+[[annotations]]
+path = ["benchmarks/circuits/mqt/**", "benchmarks/tool_src/mqt_*.py", "benchmarks/muskit_src/mqt_*.py", "tests/benchmarks/test_mqt_*.py", "tests/benchmarks/golden/**", "tests/qmutpy/test_mqt_*.py"]
+precedence = "override"
+SPDX-FileCopyrightText = ["2023 - 2026 Chair for Design Automation, Technical University of Munich", "2026 BRAHIMI Manel"]
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ["vendor/qmutpy/**", "vendor/astmonkey-0.3.6.tar.gz"]
+precedence = "override"
+SPDX-FileCopyrightText = "2011 Konrad Halas"
+SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = ["benchmarks/qasmbench_meta.json"]
+precedence = "override"
+SPDX-FileCopyrightText = "2020 Battelle Memorial Institute; 2026 BRAHIMI Manel"
+SPDX-License-Identifier = "LicenseRef-QASMBench-names"

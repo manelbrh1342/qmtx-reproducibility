@@ -1,0 +1,21 @@
+{
+  "tests/benchmarks/test_mqt_ghz_3.py::test_mqt_ghz_3": {
+    "test_kind": "behavioural",
+    "test_kind_evidence": [],
+    "total_generated": 135,
+    "filtered_out": 24,
+    "excluded_breakdown": {
+      "input_masked": 21,
+      "duplicate": 3
+    },
+    "executed": 111,
+    "killed": 111,
+    "raw_score": 0.8222222222222222,
+    "effective_score": 1.0,
+    "survived": [],
+    "twins_copied": 14,
+    "tested": 111,
+    "stop_reason": null,
+    "eff_range": null
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "tests/benchmarks/test_mqt_ae_12.py::test_mqt_ae_12": {
+    "test_kind": "behavioural",
+    "test_kind_evidence": [],
+    "total_generated": 90249,
+    "filtered_out": 9309,
+    "excluded_breakdown": {
+      "input_masked": 8838,
+      "global_phase": 251,
+      "equivalent_circuit": 176,
+      "duplicate": 44
+    },
+    "executed": 80940,
+    "killed": 7983,
+    "raw_score": 0.8968520426819133,
+    "effective_score": 1.0,
+    "survived": [],
+    "twins_copied": 4903,
+    "tested": 7983,
+    "stop_reason": "time budget reached",
+    "eff_range": [
+      0.9995190088657823,
+      0.9999999999999999
+    ]
+  }
+}

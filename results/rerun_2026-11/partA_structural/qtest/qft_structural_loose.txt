@@ -1,0 +1,66 @@
+.                                                                        [100%]
+=========================== qtest mutation summary ============================
+
+results/rerun_2026-11/partA_structural/pkg/as_tests/test_qft_structural_loose.py::test_qft_structural_loose
+  Test kind                    : structural
+      - reads circuit.count_ops (line 4)
+      - reads circuit.depth (line 5)
+    Only exact duplicates were filtered (the semantic filter assumes a behavioural test).
+  Mutant Accounting:
+    Total Generated            : 286
+    Filtered Out (Pre-Oracle)  : 3
+      - duplicate            : 3
+    Executed Mutants           : 283
+    Verdicts Copied (twins)    : 0
+
+  Results:
+    Killed Mutants             : 273
+    Survived Mutants           : 10
+
+  Mutation Scores:
+    Raw Mutation Score         : 95.5% (273 / 286)
+    Effective Mutation Score   : 96.5% (273 / 283)
+
+  Survived Mutants (from Executed Set):
+    By reason: input_masked: 6, equivalent_circuit: 4
+    - param_negation at gate 1
+      Reason: input_masked
+      Explanation: This mutant differs from the original, but gives the same output when the circuit starts from |0...0>. The change has no effect on this input only.
+      Suggestion: Consider using a different input state that is more sensitive to the changes introduced by the mutation.
+    - param_negation at gate 2
+      Reason: input_masked
+      Explanation: This mutant differs from the original, but gives the same output when the circuit starts from |0...0>. The change has no effect on this input only.
+      Suggestion: Consider using a different input state that is more sensitive to the changes introduced by the mutation.
+    - param_negation at gate 4
+      Reason: input_masked
+      Explanation: This mutant differs from the original, but gives the same output when the circuit starts from |0...0>. The change has no effect on this input only.
+      Suggestion: Consider using a different input state that is more sensitive to the changes introduced by the mutation.
+    - qubit_swap at gate 1
+      Reason: equivalent_circuit
+      Explanation: This mutant is mathematically identical to the original circuit on every possible input: the change was a structural no-op.
+      Suggestion: No action needed. This mutant is unkillable by design.
+    - qubit_swap at gate 2
+      Reason: equivalent_circuit
+      Explanation: This mutant is mathematically identical to the original circuit on every possible input: the change was a structural no-op.
+      Suggestion: No action needed. This mutant is unkillable by design.
+    - qubit_swap at gate 4
+      Reason: equivalent_circuit
+      Explanation: This mutant is mathematically identical to the original circuit on every possible input: the change was a structural no-op.
+      Suggestion: No action needed. This mutant is unkillable by design.
+    - qubit_swap at gate 6
+      Reason: equivalent_circuit
+      Explanation: This mutant is mathematically identical to the original circuit on every possible input: the change was a structural no-op.
+      Suggestion: No action needed. This mutant is unkillable by design.
+    - param_perturbation at gate 1
+      Reason: input_masked
+      Explanation: This mutant differs from the original, but gives the same output when the circuit starts from |0...0>. The change has no effect on this input only.
+      Suggestion: Consider using a different input state that is more sensitive to the changes introduced by the mutation.
+    - param_perturbation at gate 2
+      Reason: input_masked
+      Explanation: This mutant differs from the original, but gives the same output when the circuit starts from |0...0>. The change has no effect on this input only.
+      Suggestion: Consider using a different input state that is more sensitive to the changes introduced by the mutation.
+    - param_perturbation at gate 4
+      Reason: input_masked
+      Explanation: This mutant differs from the original, but gives the same output when the circuit starts from |0...0>. The change has no effect on this input only.
+      Suggestion: Consider using a different input state that is more sensitive to the changes introduced by the mutation.
+1 passed in 0.17s

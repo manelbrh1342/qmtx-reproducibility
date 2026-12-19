@@ -1,0 +1,33 @@
+.                                                                        [100%]
+============================== warnings summary ===============================
+results/rerun_2026-11/partA_structural/pkg/as_tests/test_shor_structural_loose.py::test_shor_structural_loose
+  C:\Users\MANEL1\Desktop\comparison (1)\bench\circuits_src\shor.py:16: DeprecationWarning: The class ``qiskit.circuit.library.basis_change.qft.QFT`` is deprecated as of Qiskit 2.1. It will be removed in Qiskit 3.0. ('Use qiskit.circuit.library.QFTGate or qiskit.synthesis.qft.synth_qft_full instead, for access to all previous arguments.',)
+    qft_inv = QFT(n_count, inverse=True).to_gate()
+
+results/rerun_2026-11/partA_structural/pkg/as_tests/test_shor_structural_loose.py::test_shor_structural_loose
+  C:\Users\MANEL1\Desktop\comparison (1)\qtest\.venv\Lib\site-packages\qiskit\circuit\library\basis_change\qft.py:108: DeprecationWarning: The class ``qiskit.circuit.library.blueprintcircuit.BlueprintCircuit`` is deprecated as of Qiskit 2.1. It will be removed in Qiskit 3.0. There is no direct replacement other than the QuantumCircuit class.
+    super().__init__(name=name)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== qtest mutation summary ============================
+
+results/rerun_2026-11/partA_structural/pkg/as_tests/test_shor_structural_loose.py::test_shor_structural_loose
+  Test kind                    : structural
+      - reads circuit.count_ops (line 4)
+      - reads circuit.depth (line 5)
+    Only exact duplicates were filtered (the semantic filter assumes a behavioural test).
+  Mutant Accounting:
+    Total Generated            : 490
+    Filtered Out (Pre-Oracle)  : 5
+      - duplicate            : 5
+    Executed Mutants           : 485
+    Verdicts Copied (twins)    : 0
+
+  Results:
+    Killed Mutants             : 485
+    Survived Mutants           : 0
+
+  Mutation Scores:
+    Raw Mutation Score         : 99.0% (485 / 490)
+    Effective Mutation Score   : 100.0% (485 / 485)
+1 passed, 2 warnings in 1.70s

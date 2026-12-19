@@ -1,0 +1,22 @@
+{
+  "tests/benchmarks/test_mqt_graphstate_3.py::test_mqt_graphstate_3": {
+    "test_kind": "behavioural",
+    "test_kind_evidence": [],
+    "total_generated": 249,
+    "filtered_out": 44,
+    "excluded_breakdown": {
+      "equivalent_circuit": 3,
+      "input_masked": 35,
+      "duplicate": 6
+    },
+    "executed": 205,
+    "killed": 205,
+    "raw_score": 0.8232931726907631,
+    "effective_score": 1.0,
+    "survived": [],
+    "twins_copied": 39,
+    "tested": 205,
+    "stop_reason": null,
+    "eff_range": null
+  }
+}

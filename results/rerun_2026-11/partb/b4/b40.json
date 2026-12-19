@@ -1,0 +1,2183 @@
+{
+  "tests/benchmarks/test_bugs4q_b40.py::test_bugs4q_b40": {
+    "test_kind": "behavioural",
+    "test_kind_evidence": [],
+    "total_generated": 573,
+    "filtered_out": 210,
+    "excluded_breakdown": {
+      "input_masked": 199,
+      "equivalent_circuit": 1,
+      "duplicate": 10
+    },
+    "executed": 363,
+    "killed": 93,
+    "raw_score": 0.16230366492146597,
+    "effective_score": 0.256198347107438,
+    "survived": [
+      {
+        "operator": "replacement",
+        "location": 0,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 1,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 2,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 3,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 6,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 6,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 6,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 6,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 6,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 6,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 6,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 6,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 6,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 6,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 6,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 6,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 6,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 6,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 8,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 8,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 8,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 8,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 8,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 8,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 8,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 8,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 8,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 8,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 8,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 8,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 8,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 8,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 9,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 9,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 9,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 9,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 9,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 9,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 9,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 9,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 9,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 9,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 9,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 9,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 9,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "replacement",
+        "location": 9,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 0,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 0,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 0,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 0,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 0,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 0,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 0,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 0,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 1,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 1,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 1,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 1,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 1,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 1,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 1,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 1,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 1,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 1,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 2,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 2,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 2,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 2,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 2,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 2,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 2,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 2,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 2,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 2,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 2,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 2,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 2,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 3,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 3,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 3,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 3,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 3,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 3,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 3,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 3,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 3,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 3,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 3,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 3,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 3,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 3,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 3,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 4,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 5,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 6,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 6,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 6,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 6,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 6,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 6,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 6,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 6,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 6,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 6,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 6,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 6,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 6,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 6,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 6,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 6,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 6,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 6,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 7,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 8,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 8,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 8,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 8,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 8,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 8,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 8,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 8,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 8,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 8,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 8,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 8,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 8,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 8,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 8,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 8,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 8,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 8,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 9,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 9,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 9,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 9,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 9,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 9,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 9,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 9,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 9,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 9,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 9,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 9,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 9,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 9,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 9,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 9,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 9,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 9,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 10,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 10,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 10,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 10,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 10,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 10,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 10,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 10,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 10,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 10,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 10,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 10,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 10,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 10,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 10,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 10,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 10,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      },
+      {
+        "operator": "gate_insertion",
+        "location": 10,
+        "fidelity": null,
+        "reason": "weak_assertion_phase_blind",
+        "explanation": "This mutant changes only the phases of the output state: its measurement probabilities are identical to the original's. Your test did not detect it, so it does not compare phases (probability or count checks never can).",
+        "suggestion": "Compare the full state, for example assert Statevector(circuit).equiv(expected_statevector), to catch phase changes."
+      }
+    ],
+    "twins_copied": 96,
+    "tested": 363,
+    "stop_reason": null,
+    "eff_range": null
+  }
+}

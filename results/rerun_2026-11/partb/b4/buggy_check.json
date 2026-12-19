@@ -1,0 +1,67 @@
+{
+ "b08": {
+  "fixed_test": "pass",
+  "buggy_test": "fail",
+  "mutants_of_fixed": 91,
+  "mutants_equivalent_to_buggy_operator": 0,
+  "mutants_equivalent_to_buggy_state_from_zero": 56,
+  "resembling_operators": [
+   "control_flip(state-only)",
+   "deletion(state-only)",
+   "gate_insertion(state-only)",
+   "param_negation(state-only)",
+   "param_perturbation(state-only)",
+   "qubit_swap(state-only)",
+   "replacement(state-only)"
+  ]
+ },
+ "b23": {
+  "fixed_test": "pass",
+  "buggy_test": "fail",
+  "mutants_of_fixed": 155,
+  "mutants_equivalent_to_buggy_operator": 1,
+  "mutants_equivalent_to_buggy_state_from_zero": 4,
+  "resembling_operators": [
+   "gate_insertion(state-only)",
+   "qubit_swap",
+   "replacement(state-only)"
+  ]
+ },
+ "b24": {
+  "fixed_test": "pass",
+  "buggy_test": "fail",
+  "mutants_of_fixed": 91,
+  "mutants_equivalent_to_buggy_operator": 1,
+  "mutants_equivalent_to_buggy_state_from_zero": 2,
+  "resembling_operators": [
+   "gate_insertion(state-only)",
+   "replacement"
+  ]
+ },
+ "b25": {
+  "fixed_test": "pass",
+  "buggy_test": "fail",
+  "mutants_of_fixed": 510,
+  "mutants_equivalent_to_buggy_operator": 0,
+  "mutants_equivalent_to_buggy_state_from_zero": 0,
+  "resembling_operators": []
+ },
+ "b40": {
+  "fixed_test": "pass",
+  "buggy_test": "fail",
+  "mutants_of_fixed": 573,
+  "mutants_equivalent_to_buggy_operator": 0,
+  "mutants_equivalent_to_buggy_state_from_zero": 0,
+  "resembling_operators": []
+ },
+ "b43": {
+  "fixed_test": "pass",
+  "buggy_test": "fail",
+  "mutants_of_fixed": 91,
+  "mutants_equivalent_to_buggy_operator": 0,
+  "mutants_equivalent_to_buggy_state_from_zero": 2,
+  "resembling_operators": [
+   "gate_insertion(state-only)"
+  ]
+ }
+}

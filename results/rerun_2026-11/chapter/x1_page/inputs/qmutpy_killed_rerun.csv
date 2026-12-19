@@ -1,0 +1,702 @@
+circuit,oracle,mutant,op,change,outcome,detail
+bell,weak,1,QGD,pass,AssertionError,
+bell,weak,2,QGD,pass,AssertionError,
+bell,weak,26,QGR,qc.tdg(0),AssertionError,
+bell,weak,27,QGR,qc.id(0),AssertionError,
+bell,weak,28,QGR,qc.t(0),AssertionError,
+bell,weak,29,QGR,qc.sdg(0),AssertionError,
+bell,weak,30,QGR,qc.s(0),AssertionError,
+bell,weak,31,QGR,qc.x(0),AssertionError,
+bell,weak,33,QGR,qc.z(0),AssertionError,
+bell,weak,34,QGR,qc.y(0),AssertionError,
+bell,weak,35,QGR,"qc.swap(0, 1)",AssertionError,
+bell,weak,36,QGR,"qc.dcx(0, 1)",AssertionError,
+bell,weak,38,QGR,"qc.p(0, 1)",AssertionError,
+bell,weak,39,QGR,"qc.cz(0, 1)",AssertionError,
+bell,weak,40,QGR,"qc.iswap(0, 1)",AssertionError,
+bell,weak,41,QGR,"qc.rx(0, 1)",AssertionError,
+bell,weak,42,QGR,"qc.ry(0, 1)",AssertionError,
+bell,weak,44,QGR,"qc.csx(0, 1)",AssertionError,
+bell,weak,45,QGR,"qc.rz(0, 1)",AssertionError,
+bell,weak,46,QGR,"qc.ch(0, 1)",AssertionError,
+bell,strong,1,QGD,pass,AssertionError,
+bell,strong,2,QGD,pass,AssertionError,
+bell,strong,26,QGR,qc.x(0),AssertionError,
+bell,strong,27,QGR,qc.s(0),AssertionError,
+bell,strong,28,QGR,qc.z(0),AssertionError,
+bell,strong,29,QGR,qc.t(0),AssertionError,
+bell,strong,30,QGR,qc.sx(0),AssertionError,
+bell,strong,31,QGR,qc.id(0),AssertionError,
+bell,strong,32,QGR,qc.sdg(0),AssertionError,
+bell,strong,33,QGR,qc.tdg(0),AssertionError,
+bell,strong,34,QGR,qc.y(0),AssertionError,
+bell,strong,35,QGR,"qc.rx(0, 1)",AssertionError,
+bell,strong,36,QGR,"qc.iswap(0, 1)",AssertionError,
+bell,strong,37,QGR,"qc.cz(0, 1)",AssertionError,
+bell,strong,38,QGR,"qc.ry(0, 1)",AssertionError,
+bell,strong,39,QGR,"qc.ch(0, 1)",AssertionError,
+bell,strong,40,QGR,"qc.csx(0, 1)",AssertionError,
+bell,strong,41,QGR,"qc.dcx(0, 1)",AssertionError,
+bell,strong,42,QGR,"qc.cy(0, 1)",AssertionError,
+bell,strong,43,QGR,"qc.rz(0, 1)",AssertionError,
+bell,strong,45,QGR,"qc.swap(0, 1)",AssertionError,
+bell,strong,46,QGR,"qc.p(0, 1)",AssertionError,
+qrng,strong,1,QGD,pass,AssertionError,
+qrng,strong,2,QGD,pass,AssertionError,
+qrng,strong,3,QGD,pass,AssertionError,
+qrng,strong,34,QGR,qc.y(0),AssertionError,
+qrng,strong,35,QGR,qc.tdg(0),AssertionError,
+qrng,strong,36,QGR,qc.z(0),AssertionError,
+qrng,strong,37,QGR,qc.id(0),AssertionError,
+qrng,strong,38,QGR,qc.sdg(0),AssertionError,
+qrng,strong,39,QGR,qc.sx(0),AssertionError,
+qrng,strong,40,QGR,qc.s(0),AssertionError,
+qrng,strong,41,QGR,qc.t(0),AssertionError,
+qrng,strong,42,QGR,qc.x(0),AssertionError,
+qrng,strong,43,QGR,qc.y(1),AssertionError,
+qrng,strong,44,QGR,qc.tdg(1),AssertionError,
+qrng,strong,45,QGR,qc.z(1),AssertionError,
+qrng,strong,46,QGR,qc.id(1),AssertionError,
+qrng,strong,47,QGR,qc.sdg(1),AssertionError,
+qrng,strong,48,QGR,qc.sx(1),AssertionError,
+qrng,strong,49,QGR,qc.s(1),AssertionError,
+qrng,strong,50,QGR,qc.t(1),AssertionError,
+qrng,strong,51,QGR,qc.x(1),AssertionError,
+qrng,strong,52,QGR,qc.y(2),AssertionError,
+qrng,strong,53,QGR,qc.tdg(2),AssertionError,
+qrng,strong,54,QGR,qc.z(2),AssertionError,
+qrng,strong,55,QGR,qc.id(2),AssertionError,
+qrng,strong,56,QGR,qc.sdg(2),AssertionError,
+qrng,strong,57,QGR,qc.sx(2),AssertionError,
+qrng,strong,58,QGR,qc.s(2),AssertionError,
+qrng,strong,59,QGR,qc.t(2),AssertionError,
+qrng,strong,60,QGR,qc.x(2),AssertionError,
+ghz,weak,1,QGD,pass,AssertionError,
+ghz,weak,2,QGD,pass,AssertionError,
+ghz,weak,3,QGD,pass,AssertionError,
+ghz,weak,40,QGR,qc.sdg(0),AssertionError,
+ghz,weak,41,QGR,qc.y(0),AssertionError,
+ghz,weak,42,QGR,qc.tdg(0),AssertionError,
+ghz,weak,43,QGR,qc.z(0),AssertionError,
+ghz,weak,44,QGR,qc.x(0),AssertionError,
+ghz,weak,45,QGR,qc.id(0),AssertionError,
+ghz,weak,46,QGR,qc.s(0),AssertionError,
+ghz,weak,48,QGR,qc.t(0),AssertionError,
+ghz,weak,49,QGR,"qc.iswap(0, 1)",AssertionError,
+ghz,weak,50,QGR,"qc.rz(0, 1)",AssertionError,
+ghz,weak,53,QGR,"qc.swap(0, 1)",AssertionError,
+ghz,weak,54,QGR,"qc.p(0, 1)",AssertionError,
+ghz,weak,55,QGR,"qc.csx(0, 1)",AssertionError,
+ghz,weak,56,QGR,"qc.ch(0, 1)",AssertionError,
+ghz,weak,57,QGR,"qc.ry(0, 1)",AssertionError,
+ghz,weak,58,QGR,"qc.rx(0, 1)",AssertionError,
+ghz,weak,59,QGR,"qc.cz(0, 1)",AssertionError,
+ghz,weak,60,QGR,"qc.dcx(0, 1)",AssertionError,
+ghz,weak,61,QGR,"qc.iswap(1, 2)",AssertionError,
+ghz,weak,62,QGR,"qc.rz(1, 2)",AssertionError,
+ghz,weak,65,QGR,"qc.swap(1, 2)",AssertionError,
+ghz,weak,66,QGR,"qc.p(1, 2)",AssertionError,
+ghz,weak,67,QGR,"qc.csx(1, 2)",AssertionError,
+ghz,weak,68,QGR,"qc.ch(1, 2)",AssertionError,
+ghz,weak,69,QGR,"qc.ry(1, 2)",AssertionError,
+ghz,weak,70,QGR,"qc.rx(1, 2)",AssertionError,
+ghz,weak,71,QGR,"qc.cz(1, 2)",AssertionError,
+ghz,weak,72,QGR,"qc.dcx(1, 2)",AssertionError,
+ghz,strong,1,QGD,pass,AssertionError,
+ghz,strong,2,QGD,pass,AssertionError,
+ghz,strong,3,QGD,pass,AssertionError,
+ghz,strong,40,QGR,qc.s(0),AssertionError,
+ghz,strong,41,QGR,qc.t(0),AssertionError,
+ghz,strong,42,QGR,qc.tdg(0),AssertionError,
+ghz,strong,43,QGR,qc.y(0),AssertionError,
+ghz,strong,44,QGR,qc.sx(0),AssertionError,
+ghz,strong,45,QGR,qc.x(0),AssertionError,
+ghz,strong,46,QGR,qc.id(0),AssertionError,
+ghz,strong,47,QGR,qc.sdg(0),AssertionError,
+ghz,strong,48,QGR,qc.z(0),AssertionError,
+ghz,strong,49,QGR,"qc.ch(0, 1)",AssertionError,
+ghz,strong,50,QGR,"qc.rz(0, 1)",AssertionError,
+ghz,strong,52,QGR,"qc.swap(0, 1)",AssertionError,
+ghz,strong,53,QGR,"qc.csx(0, 1)",AssertionError,
+ghz,strong,54,QGR,"qc.rx(0, 1)",AssertionError,
+ghz,strong,55,QGR,"qc.ry(0, 1)",AssertionError,
+ghz,strong,56,QGR,"qc.cy(0, 1)",AssertionError,
+ghz,strong,57,QGR,"qc.dcx(0, 1)",AssertionError,
+ghz,strong,58,QGR,"qc.p(0, 1)",AssertionError,
+ghz,strong,59,QGR,"qc.iswap(0, 1)",AssertionError,
+ghz,strong,60,QGR,"qc.cz(0, 1)",AssertionError,
+ghz,strong,61,QGR,"qc.ch(1, 2)",AssertionError,
+ghz,strong,62,QGR,"qc.rz(1, 2)",AssertionError,
+ghz,strong,64,QGR,"qc.swap(1, 2)",AssertionError,
+ghz,strong,65,QGR,"qc.csx(1, 2)",AssertionError,
+ghz,strong,66,QGR,"qc.rx(1, 2)",AssertionError,
+ghz,strong,67,QGR,"qc.ry(1, 2)",AssertionError,
+ghz,strong,68,QGR,"qc.cy(1, 2)",AssertionError,
+ghz,strong,69,QGR,"qc.dcx(1, 2)",AssertionError,
+ghz,strong,70,QGR,"qc.p(1, 2)",AssertionError,
+ghz,strong,71,QGR,"qc.iswap(1, 2)",AssertionError,
+ghz,strong,72,QGR,"qc.cz(1, 2)",AssertionError,
+dj,strong,1,QGD,pass,AssertionError,
+dj,strong,2,QGD,pass,AssertionError,
+dj,strong,3,QGD,pass,AssertionError,
+dj,strong,4,QGD,pass,AssertionError,
+dj,strong,5,QGD,pass,AssertionError,
+dj,strong,6,QGD,pass,AssertionError,
+dj,strong,7,QGD,pass,AssertionError,
+dj,strong,81,QGR,qc.tdg(2),AssertionError,
+dj,strong,82,QGR,qc.t(2),AssertionError,
+dj,strong,83,QGR,qc.sdg(2),AssertionError,
+dj,strong,85,QGR,qc.z(2),AssertionError,
+dj,strong,86,QGR,qc.h(2),AssertionError,
+dj,strong,87,QGR,qc.s(2),AssertionError,
+dj,strong,88,QGR,qc.id(2),AssertionError,
+dj,strong,89,QGR,qc.sx(2),AssertionError,
+dj,strong,90,QGR,qc.tdg(0),AssertionError,
+dj,strong,91,QGR,qc.t(0),AssertionError,
+dj,strong,92,QGR,qc.sdg(0),AssertionError,
+dj,strong,93,QGR,qc.x(0),AssertionError,
+dj,strong,94,QGR,qc.y(0),AssertionError,
+dj,strong,95,QGR,qc.z(0),AssertionError,
+dj,strong,96,QGR,qc.s(0),AssertionError,
+dj,strong,97,QGR,qc.id(0),AssertionError,
+dj,strong,98,QGR,qc.sx(0),AssertionError,
+dj,strong,99,QGR,qc.tdg(1),AssertionError,
+dj,strong,100,QGR,qc.t(1),AssertionError,
+dj,strong,101,QGR,qc.sdg(1),AssertionError,
+dj,strong,102,QGR,qc.x(1),AssertionError,
+dj,strong,103,QGR,qc.y(1),AssertionError,
+dj,strong,104,QGR,qc.z(1),AssertionError,
+dj,strong,105,QGR,qc.s(1),AssertionError,
+dj,strong,106,QGR,qc.id(1),AssertionError,
+dj,strong,107,QGR,qc.sx(1),AssertionError,
+dj,strong,108,QGR,qc.tdg(2),AssertionError,
+dj,strong,109,QGR,qc.t(2),AssertionError,
+dj,strong,110,QGR,qc.sdg(2),AssertionError,
+dj,strong,111,QGR,qc.x(2),AssertionError,
+dj,strong,112,QGR,qc.y(2),AssertionError,
+dj,strong,113,QGR,qc.z(2),AssertionError,
+dj,strong,114,QGR,qc.s(2),AssertionError,
+dj,strong,115,QGR,qc.id(2),AssertionError,
+dj,strong,116,QGR,qc.sx(2),AssertionError,
+dj,strong,117,QGR,"qc.cz(0, 2)",AssertionError,
+dj,strong,118,QGR,"qc.p(0, 2)",AssertionError,
+dj,strong,119,QGR,"qc.rx(0, 2)",AssertionError,
+dj,strong,120,QGR,"qc.swap(0, 2)",AssertionError,
+dj,strong,121,QGR,"qc.dcx(0, 2)",AssertionError,
+dj,strong,122,QGR,"qc.ry(0, 2)",AssertionError,
+dj,strong,123,QGR,"qc.rz(0, 2)",AssertionError,
+dj,strong,124,QGR,"qc.ch(0, 2)",AssertionError,
+dj,strong,125,QGR,"qc.csx(0, 2)",AssertionError,
+dj,strong,126,QGR,"qc.cy(0, 2)",AssertionError,
+dj,strong,127,QGR,"qc.iswap(0, 2)",AssertionError,
+dj,strong,129,QGR,qc.tdg(0),AssertionError,
+dj,strong,130,QGR,qc.t(0),AssertionError,
+dj,strong,131,QGR,qc.sdg(0),AssertionError,
+dj,strong,132,QGR,qc.x(0),AssertionError,
+dj,strong,133,QGR,qc.y(0),AssertionError,
+dj,strong,134,QGR,qc.z(0),AssertionError,
+dj,strong,135,QGR,qc.s(0),AssertionError,
+dj,strong,136,QGR,qc.id(0),AssertionError,
+dj,strong,137,QGR,qc.sx(0),AssertionError,
+dj,strong,138,QGR,qc.tdg(1),AssertionError,
+dj,strong,139,QGR,qc.t(1),AssertionError,
+dj,strong,140,QGR,qc.sdg(1),AssertionError,
+dj,strong,141,QGR,qc.x(1),AssertionError,
+dj,strong,142,QGR,qc.y(1),AssertionError,
+dj,strong,143,QGR,qc.z(1),AssertionError,
+dj,strong,144,QGR,qc.s(1),AssertionError,
+dj,strong,145,QGR,qc.id(1),AssertionError,
+dj,strong,146,QGR,qc.sx(1),AssertionError,
+grover,weak,3,QGD,pass,AssertionError,
+grover,weak,4,QGD,pass,AssertionError,
+grover,weak,5,QGD,pass,AssertionError,
+grover,weak,6,QGD,pass,AssertionError,
+grover,weak,7,QGD,pass,AssertionError,
+grover,weak,8,QGD,pass,AssertionError,
+grover,weak,158,QGR,"qc.ry(0, 1)",AssertionError,
+grover,weak,159,QGR,"qc.p(0, 1)",AssertionError,
+grover,weak,161,QGR,"qc.csx(0, 1)",AssertionError,
+grover,weak,162,QGR,"qc.rz(0, 1)",AssertionError,
+grover,weak,163,QGR,"qc.cx(0, 1)",AssertionError,
+grover,weak,165,QGR,"qc.rx(0, 1)",AssertionError,
+grover,weak,166,QGR,"qc.dcx(0, 1)",AssertionError,
+grover,weak,167,QGR,"qc.swap(0, 1)",AssertionError,
+grover,weak,168,QGR,"qc.iswap(0, 1)",AssertionError,
+grover,weak,169,QGR,qc.t(0),AssertionError,
+grover,weak,171,QGR,qc.s(0),AssertionError,
+grover,weak,172,QGR,qc.sdg(0),AssertionError,
+grover,weak,174,QGR,qc.y(0),AssertionError,
+grover,weak,175,QGR,qc.id(0),AssertionError,
+grover,weak,176,QGR,qc.tdg(0),AssertionError,
+grover,weak,177,QGR,qc.sx(0),AssertionError,
+grover,weak,178,QGR,qc.t(1),AssertionError,
+grover,weak,180,QGR,qc.s(1),AssertionError,
+grover,weak,181,QGR,qc.sdg(1),AssertionError,
+grover,weak,183,QGR,qc.y(1),AssertionError,
+grover,weak,184,QGR,qc.id(1),AssertionError,
+grover,weak,185,QGR,qc.tdg(1),AssertionError,
+grover,weak,186,QGR,qc.sx(1),AssertionError,
+grover,weak,187,QGR,qc.t(0),AssertionError,
+grover,weak,188,QGR,qc.z(0),AssertionError,
+grover,weak,189,QGR,qc.s(0),AssertionError,
+grover,weak,190,QGR,qc.sdg(0),AssertionError,
+grover,weak,191,QGR,qc.y(0),AssertionError,
+grover,weak,193,QGR,qc.id(0),AssertionError,
+grover,weak,194,QGR,qc.tdg(0),AssertionError,
+grover,weak,196,QGR,qc.t(1),AssertionError,
+grover,weak,197,QGR,qc.z(1),AssertionError,
+grover,weak,198,QGR,qc.s(1),AssertionError,
+grover,weak,199,QGR,qc.sdg(1),AssertionError,
+grover,weak,200,QGR,qc.y(1),AssertionError,
+grover,weak,202,QGR,qc.id(1),AssertionError,
+grover,weak,203,QGR,qc.tdg(1),AssertionError,
+grover,weak,206,QGR,"qc.ry(0, 1)",AssertionError,
+grover,weak,207,QGR,"qc.p(0, 1)",AssertionError,
+grover,weak,209,QGR,"qc.csx(0, 1)",AssertionError,
+grover,weak,210,QGR,"qc.rz(0, 1)",AssertionError,
+grover,weak,211,QGR,"qc.cx(0, 1)",AssertionError,
+grover,weak,213,QGR,"qc.rx(0, 1)",AssertionError,
+grover,weak,214,QGR,"qc.dcx(0, 1)",AssertionError,
+grover,weak,215,QGR,"qc.swap(0, 1)",AssertionError,
+grover,weak,216,QGR,"qc.iswap(0, 1)",AssertionError,
+grover,weak,218,QGR,qc.z(0),AssertionError,
+grover,weak,221,QGR,qc.y(0),AssertionError,
+grover,weak,227,QGR,qc.z(1),AssertionError,
+grover,weak,230,QGR,qc.y(1),AssertionError,
+grover,strong,1,QGD,pass,AssertionError,
+grover,strong,2,QGD,pass,AssertionError,
+grover,strong,3,QGD,pass,AssertionError,
+grover,strong,4,QGD,pass,AssertionError,
+grover,strong,5,QGD,pass,AssertionError,
+grover,strong,6,QGD,pass,AssertionError,
+grover,strong,7,QGD,pass,AssertionError,
+grover,strong,8,QGD,pass,AssertionError,
+grover,strong,11,QGD,pass,AssertionError,
+grover,strong,12,QGD,pass,AssertionError,
+grover,strong,139,QGR,qc.tdg(0),AssertionError,
+grover,strong,140,QGR,qc.id(0),AssertionError,
+grover,strong,141,QGR,qc.sx(0),AssertionError,
+grover,strong,142,QGR,qc.y(0),AssertionError,
+grover,strong,143,QGR,qc.z(0),AssertionError,
+grover,strong,144,QGR,qc.t(0),AssertionError,
+grover,strong,145,QGR,qc.x(0),AssertionError,
+grover,strong,146,QGR,qc.s(0),AssertionError,
+grover,strong,147,QGR,qc.sdg(0),AssertionError,
+grover,strong,148,QGR,qc.tdg(1),AssertionError,
+grover,strong,149,QGR,qc.id(1),AssertionError,
+grover,strong,150,QGR,qc.sx(1),AssertionError,
+grover,strong,151,QGR,qc.y(1),AssertionError,
+grover,strong,152,QGR,qc.z(1),AssertionError,
+grover,strong,153,QGR,qc.t(1),AssertionError,
+grover,strong,154,QGR,qc.x(1),AssertionError,
+grover,strong,155,QGR,qc.s(1),AssertionError,
+grover,strong,156,QGR,qc.sdg(1),AssertionError,
+grover,strong,157,QGR,"qc.csx(0, 1)",AssertionError,
+grover,strong,158,QGR,"qc.iswap(0, 1)",AssertionError,
+grover,strong,159,QGR,"qc.cy(0, 1)",AssertionError,
+grover,strong,161,QGR,"qc.swap(0, 1)",AssertionError,
+grover,strong,162,QGR,"qc.cx(0, 1)",AssertionError,
+grover,strong,163,QGR,"qc.ch(0, 1)",AssertionError,
+grover,strong,164,QGR,"qc.ry(0, 1)",AssertionError,
+grover,strong,165,QGR,"qc.rz(0, 1)",AssertionError,
+grover,strong,166,QGR,"qc.dcx(0, 1)",AssertionError,
+grover,strong,167,QGR,"qc.rx(0, 1)",AssertionError,
+grover,strong,168,QGR,"qc.p(0, 1)",AssertionError,
+grover,strong,169,QGR,qc.tdg(0),AssertionError,
+grover,strong,170,QGR,qc.id(0),AssertionError,
+grover,strong,171,QGR,qc.sx(0),AssertionError,
+grover,strong,172,QGR,qc.y(0),AssertionError,
+grover,strong,173,QGR,qc.z(0),AssertionError,
+grover,strong,174,QGR,qc.t(0),AssertionError,
+grover,strong,175,QGR,qc.x(0),AssertionError,
+grover,strong,176,QGR,qc.s(0),AssertionError,
+grover,strong,177,QGR,qc.sdg(0),AssertionError,
+grover,strong,178,QGR,qc.tdg(1),AssertionError,
+grover,strong,179,QGR,qc.id(1),AssertionError,
+grover,strong,180,QGR,qc.sx(1),AssertionError,
+grover,strong,181,QGR,qc.y(1),AssertionError,
+grover,strong,182,QGR,qc.z(1),AssertionError,
+grover,strong,183,QGR,qc.t(1),AssertionError,
+grover,strong,184,QGR,qc.x(1),AssertionError,
+grover,strong,185,QGR,qc.s(1),AssertionError,
+grover,strong,186,QGR,qc.sdg(1),AssertionError,
+grover,strong,187,QGR,qc.tdg(0),AssertionError,
+grover,strong,188,QGR,qc.id(0),AssertionError,
+grover,strong,189,QGR,qc.sx(0),AssertionError,
+grover,strong,190,QGR,qc.h(0),AssertionError,
+grover,strong,191,QGR,qc.y(0),AssertionError,
+grover,strong,192,QGR,qc.z(0),AssertionError,
+grover,strong,193,QGR,qc.t(0),AssertionError,
+grover,strong,194,QGR,qc.s(0),AssertionError,
+grover,strong,195,QGR,qc.sdg(0),AssertionError,
+grover,strong,196,QGR,qc.tdg(1),AssertionError,
+grover,strong,197,QGR,qc.id(1),AssertionError,
+grover,strong,198,QGR,qc.sx(1),AssertionError,
+grover,strong,199,QGR,qc.h(1),AssertionError,
+grover,strong,200,QGR,qc.y(1),AssertionError,
+grover,strong,201,QGR,qc.z(1),AssertionError,
+grover,strong,202,QGR,qc.t(1),AssertionError,
+grover,strong,203,QGR,qc.s(1),AssertionError,
+grover,strong,204,QGR,qc.sdg(1),AssertionError,
+grover,strong,205,QGR,"qc.csx(0, 1)",AssertionError,
+grover,strong,206,QGR,"qc.iswap(0, 1)",AssertionError,
+grover,strong,207,QGR,"qc.cy(0, 1)",AssertionError,
+grover,strong,209,QGR,"qc.swap(0, 1)",AssertionError,
+grover,strong,210,QGR,"qc.cx(0, 1)",AssertionError,
+grover,strong,211,QGR,"qc.ch(0, 1)",AssertionError,
+grover,strong,212,QGR,"qc.ry(0, 1)",AssertionError,
+grover,strong,213,QGR,"qc.rz(0, 1)",AssertionError,
+grover,strong,214,QGR,"qc.dcx(0, 1)",AssertionError,
+grover,strong,215,QGR,"qc.rx(0, 1)",AssertionError,
+grover,strong,216,QGR,"qc.p(0, 1)",AssertionError,
+grover,strong,217,QGR,qc.tdg(0),AssertionError,
+grover,strong,220,QGR,qc.h(0),AssertionError,
+grover,strong,221,QGR,qc.y(0),AssertionError,
+grover,strong,222,QGR,qc.z(0),AssertionError,
+grover,strong,223,QGR,qc.t(0),AssertionError,
+grover,strong,224,QGR,qc.s(0),AssertionError,
+grover,strong,225,QGR,qc.sdg(0),AssertionError,
+grover,strong,226,QGR,qc.tdg(1),AssertionError,
+grover,strong,229,QGR,qc.h(1),AssertionError,
+grover,strong,230,QGR,qc.y(1),AssertionError,
+grover,strong,231,QGR,qc.z(1),AssertionError,
+grover,strong,232,QGR,qc.t(1),AssertionError,
+grover,strong,233,QGR,qc.s(1),AssertionError,
+grover,strong,234,QGR,qc.sdg(1),AssertionError,
+grover,strong,235,QGR,qc.tdg(0),AssertionError,
+grover,strong,236,QGR,qc.id(0),AssertionError,
+grover,strong,237,QGR,qc.sx(0),AssertionError,
+grover,strong,238,QGR,qc.y(0),AssertionError,
+grover,strong,239,QGR,qc.z(0),AssertionError,
+grover,strong,240,QGR,qc.t(0),AssertionError,
+grover,strong,241,QGR,qc.x(0),AssertionError,
+grover,strong,242,QGR,qc.s(0),AssertionError,
+grover,strong,243,QGR,qc.sdg(0),AssertionError,
+grover,strong,244,QGR,qc.tdg(1),AssertionError,
+grover,strong,245,QGR,qc.id(1),AssertionError,
+grover,strong,246,QGR,qc.sx(1),AssertionError,
+grover,strong,247,QGR,qc.y(1),AssertionError,
+grover,strong,248,QGR,qc.z(1),AssertionError,
+grover,strong,249,QGR,qc.t(1),AssertionError,
+grover,strong,250,QGR,qc.x(1),AssertionError,
+grover,strong,251,QGR,qc.s(1),AssertionError,
+grover,strong,252,QGR,qc.sdg(1),AssertionError,
+qft,weak,95,QGR,"qc.ccx(1.5707963267948966, 1, 0)",CircuitError,"""Invalid bit index: '1.5707963267948966' of type '<class 'float'>'"""
+qft,weak,96,QGR,"qc.cswap(1.5707963267948966, 1, 0)",CircuitError,"""Invalid bit index: '1.5707963267948966' of type '<class 'float'>'"""
+qft,weak,105,QGR,"qc.ccx(0.7853981633974483, 2, 0)",CircuitError,"""Invalid bit index: '0.7853981633974483' of type '<class 'float'>'"""
+qft,weak,106,QGR,"qc.cswap(0.7853981633974483, 2, 0)",CircuitError,"""Invalid bit index: '0.7853981633974483' of type '<class 'float'>'"""
+qft,weak,124,QGR,"qc.ccx(1.5707963267948966, 2, 1)",CircuitError,"""Invalid bit index: '1.5707963267948966' of type '<class 'float'>'"""
+qft,weak,125,QGR,"qc.cswap(1.5707963267948966, 2, 1)",CircuitError,"""Invalid bit index: '1.5707963267948966' of type '<class 'float'>'"""
+qft,strong,1,QGD,pass,AssertionError,
+qft,strong,4,QGD,pass,AssertionError,
+qft,strong,6,QGD,pass,AssertionError,
+qft,strong,84,QGR,qc.s(0),AssertionError,
+qft,strong,85,QGR,qc.tdg(0),AssertionError,
+qft,strong,86,QGR,qc.z(0),AssertionError,
+qft,strong,87,QGR,qc.sdg(0),AssertionError,
+qft,strong,88,QGR,qc.x(0),AssertionError,
+qft,strong,89,QGR,qc.y(0),AssertionError,
+qft,strong,90,QGR,qc.sx(0),AssertionError,
+qft,strong,91,QGR,qc.id(0),AssertionError,
+qft,strong,92,QGR,qc.t(0),AssertionError,
+qft,strong,94,QGR,"qc.ryy(1.5707963267948966, 1, 0)",AssertionError,
+qft,strong,95,QGR,"qc.r(1.5707963267948966, 1, 0)",AssertionError,
+qft,strong,96,QGR,"qc.cswap(1.5707963267948966, 1, 0)",CircuitError,"""Invalid bit index: '1.5707963267948966' of type '<class 'float'>'"""
+qft,strong,97,QGR,"qc.ccx(1.5707963267948966, 1, 0)",CircuitError,"""Invalid bit index: '1.5707963267948966' of type '<class 'float'>'"""
+qft,strong,98,QGR,"qc.rxx(1.5707963267948966, 1, 0)",AssertionError,
+qft,strong,100,QGR,"qc.rzz(1.5707963267948966, 1, 0)",AssertionError,
+qft,strong,104,QGR,"qc.ryy(0.7853981633974483, 2, 0)",AssertionError,
+qft,strong,105,QGR,"qc.r(0.7853981633974483, 2, 0)",AssertionError,
+qft,strong,106,QGR,"qc.cswap(0.7853981633974483, 2, 0)",CircuitError,"""Invalid bit index: '0.7853981633974483' of type '<class 'float'>'"""
+qft,strong,107,QGR,"qc.ccx(0.7853981633974483, 2, 0)",CircuitError,"""Invalid bit index: '0.7853981633974483' of type '<class 'float'>'"""
+qft,strong,108,QGR,"qc.rxx(0.7853981633974483, 2, 0)",AssertionError,
+qft,strong,110,QGR,"qc.rzz(0.7853981633974483, 2, 0)",AssertionError,
+qft,strong,113,QGR,qc.s(1),AssertionError,
+qft,strong,114,QGR,qc.tdg(1),AssertionError,
+qft,strong,115,QGR,qc.z(1),AssertionError,
+qft,strong,116,QGR,qc.sdg(1),AssertionError,
+qft,strong,117,QGR,qc.x(1),AssertionError,
+qft,strong,118,QGR,qc.y(1),AssertionError,
+qft,strong,119,QGR,qc.sx(1),AssertionError,
+qft,strong,120,QGR,qc.id(1),AssertionError,
+qft,strong,121,QGR,qc.t(1),AssertionError,
+qft,strong,123,QGR,"qc.ryy(1.5707963267948966, 2, 1)",AssertionError,
+qft,strong,124,QGR,"qc.r(1.5707963267948966, 2, 1)",AssertionError,
+qft,strong,125,QGR,"qc.cswap(1.5707963267948966, 2, 1)",CircuitError,"""Invalid bit index: '1.5707963267948966' of type '<class 'float'>'"""
+qft,strong,126,QGR,"qc.ccx(1.5707963267948966, 2, 1)",CircuitError,"""Invalid bit index: '1.5707963267948966' of type '<class 'float'>'"""
+qft,strong,127,QGR,"qc.rxx(1.5707963267948966, 2, 1)",AssertionError,
+qft,strong,129,QGR,"qc.rzz(1.5707963267948966, 2, 1)",AssertionError,
+qft,strong,132,QGR,qc.s(2),AssertionError,
+qft,strong,133,QGR,qc.tdg(2),AssertionError,
+qft,strong,134,QGR,qc.z(2),AssertionError,
+qft,strong,135,QGR,qc.sdg(2),AssertionError,
+qft,strong,136,QGR,qc.x(2),AssertionError,
+qft,strong,137,QGR,qc.y(2),AssertionError,
+qft,strong,138,QGR,qc.sx(2),AssertionError,
+qft,strong,139,QGR,qc.id(2),AssertionError,
+qft,strong,140,QGR,qc.t(2),AssertionError,
+qft,strong,141,QGR,"qc.cz(0, 2)",AssertionError,
+qft,strong,145,QGR,"qc.iswap(0, 2)",AssertionError,
+qft,strong,146,QGR,"qc.ch(0, 2)",AssertionError,
+qft,strong,149,QGR,"qc.cy(0, 2)",AssertionError,
+param,weak,28,QGR,qc.y(0),AssertionError,
+param,weak,34,QGR,qc.x(0),AssertionError,
+param,weak,35,QGR,"qc.cz(1.5707963267948966, 0)",CircuitError,"""Invalid bit index: '1.5707963267948966' of type '<class 'float'>'"""
+param,weak,36,QGR,"qc.cy(1.5707963267948966, 0)",CircuitError,"""Invalid bit index: '1.5707963267948966' of type '<class 'float'>'"""
+param,weak,39,QGR,"qc.dcx(1.5707963267948966, 0)",CircuitError,"""Invalid bit index: '1.5707963267948966' of type '<class 'float'>'"""
+param,weak,41,QGR,"qc.swap(1.5707963267948966, 0)",CircuitError,"""Invalid bit index: '1.5707963267948966' of type '<class 'float'>'"""
+param,weak,42,QGR,"qc.iswap(1.5707963267948966, 0)",CircuitError,"""Invalid bit index: '1.5707963267948966' of type '<class 'float'>'"""
+param,weak,43,QGR,"qc.ry(1.5707963267948966, 0)",AssertionError,
+param,weak,44,QGR,"qc.csx(1.5707963267948966, 0)",CircuitError,"""Invalid bit index: '1.5707963267948966' of type '<class 'float'>'"""
+param,weak,45,QGR,"qc.cx(1.5707963267948966, 0)",CircuitError,"""Invalid bit index: '1.5707963267948966' of type '<class 'float'>'"""
+param,weak,46,QGR,"qc.ch(1.5707963267948966, 0)",CircuitError,"""Invalid bit index: '1.5707963267948966' of type '<class 'float'>'"""
+param,strong,1,QGD,pass,AssertionError,
+param,strong,2,QGD,pass,AssertionError,
+param,strong,26,QGR,qc.z(0),AssertionError,
+param,strong,27,QGR,qc.tdg(0),AssertionError,
+param,strong,28,QGR,qc.id(0),AssertionError,
+param,strong,29,QGR,qc.x(0),AssertionError,
+param,strong,30,QGR,qc.y(0),AssertionError,
+param,strong,31,QGR,qc.s(0),AssertionError,
+param,strong,32,QGR,qc.sx(0),AssertionError,
+param,strong,33,QGR,qc.t(0),AssertionError,
+param,strong,34,QGR,qc.sdg(0),AssertionError,
+param,strong,35,QGR,"qc.rx(1.5707963267948966, 0)",AssertionError,
+param,strong,36,QGR,"qc.csx(1.5707963267948966, 0)",CircuitError,"""Invalid bit index: '1.5707963267948966' of type '<class 'float'>'"""
+param,strong,38,QGR,"qc.ch(1.5707963267948966, 0)",CircuitError,"""Invalid bit index: '1.5707963267948966' of type '<class 'float'>'"""
+param,strong,40,QGR,"qc.ry(1.5707963267948966, 0)",AssertionError,
+param,strong,41,QGR,"qc.swap(1.5707963267948966, 0)",CircuitError,"""Invalid bit index: '1.5707963267948966' of type '<class 'float'>'"""
+param,strong,42,QGR,"qc.cz(1.5707963267948966, 0)",CircuitError,"""Invalid bit index: '1.5707963267948966' of type '<class 'float'>'"""
+param,strong,43,QGR,"qc.dcx(1.5707963267948966, 0)",CircuitError,"""Invalid bit index: '1.5707963267948966' of type '<class 'float'>'"""
+param,strong,44,QGR,"qc.iswap(1.5707963267948966, 0)",CircuitError,"""Invalid bit index: '1.5707963267948966' of type '<class 'float'>'"""
+param,strong,45,QGR,"qc.cy(1.5707963267948966, 0)",CircuitError,"""Invalid bit index: '1.5707963267948966' of type '<class 'float'>'"""
+param,strong,46,QGR,"qc.cx(1.5707963267948966, 0)",CircuitError,"""Invalid bit index: '1.5707963267948966' of type '<class 'float'>'"""
+vqc,weak,156,QGR,"qc.cz(0.5, 0)",CircuitError,"""Invalid bit index: '0.5' of type '<class 'float'>'"""
+vqc,weak,158,QGR,"qc.dcx(0.5, 0)",CircuitError,"""Invalid bit index: '0.5' of type '<class 'float'>'"""
+vqc,weak,159,QGR,"qc.csx(0.5, 0)",CircuitError,"""Invalid bit index: '0.5' of type '<class 'float'>'"""
+vqc,weak,160,QGR,"qc.swap(0.5, 0)",CircuitError,"""Invalid bit index: '0.5' of type '<class 'float'>'"""
+vqc,weak,162,QGR,"qc.ch(0.5, 0)",CircuitError,"""Invalid bit index: '0.5' of type '<class 'float'>'"""
+vqc,weak,163,QGR,"qc.cx(0.5, 0)",CircuitError,"""Invalid bit index: '0.5' of type '<class 'float'>'"""
+vqc,weak,164,QGR,"qc.cy(0.5, 0)",CircuitError,"""Invalid bit index: '0.5' of type '<class 'float'>'"""
+vqc,weak,165,QGR,"qc.iswap(0.5, 0)",CircuitError,"""Invalid bit index: '0.5' of type '<class 'float'>'"""
+vqc,weak,168,QGR,"qc.cz(1.0, 1)",CircuitError,"""Invalid bit index: '1.0' of type '<class 'float'>'"""
+vqc,weak,170,QGR,"qc.dcx(1.0, 1)",CircuitError,"""Invalid bit index: '1.0' of type '<class 'float'>'"""
+vqc,weak,171,QGR,"qc.csx(1.0, 1)",CircuitError,"""Invalid bit index: '1.0' of type '<class 'float'>'"""
+vqc,weak,172,QGR,"qc.swap(1.0, 1)",CircuitError,"""Invalid bit index: '1.0' of type '<class 'float'>'"""
+vqc,weak,174,QGR,"qc.ch(1.0, 1)",CircuitError,"""Invalid bit index: '1.0' of type '<class 'float'>'"""
+vqc,weak,175,QGR,"qc.cx(1.0, 1)",CircuitError,"""Invalid bit index: '1.0' of type '<class 'float'>'"""
+vqc,weak,176,QGR,"qc.cy(1.0, 1)",CircuitError,"""Invalid bit index: '1.0' of type '<class 'float'>'"""
+vqc,weak,177,QGR,"qc.iswap(1.0, 1)",CircuitError,"""Invalid bit index: '1.0' of type '<class 'float'>'"""
+vqc,weak,180,QGR,"qc.cz(1.5, 2)",CircuitError,"""Invalid bit index: '1.5' of type '<class 'float'>'"""
+vqc,weak,182,QGR,"qc.dcx(1.5, 2)",CircuitError,"""Invalid bit index: '1.5' of type '<class 'float'>'"""
+vqc,weak,183,QGR,"qc.csx(1.5, 2)",CircuitError,"""Invalid bit index: '1.5' of type '<class 'float'>'"""
+vqc,weak,184,QGR,"qc.swap(1.5, 2)",CircuitError,"""Invalid bit index: '1.5' of type '<class 'float'>'"""
+vqc,weak,186,QGR,"qc.ch(1.5, 2)",CircuitError,"""Invalid bit index: '1.5' of type '<class 'float'>'"""
+vqc,weak,187,QGR,"qc.cx(1.5, 2)",CircuitError,"""Invalid bit index: '1.5' of type '<class 'float'>'"""
+vqc,weak,188,QGR,"qc.cy(1.5, 2)",CircuitError,"""Invalid bit index: '1.5' of type '<class 'float'>'"""
+vqc,weak,189,QGR,"qc.iswap(1.5, 2)",CircuitError,"""Invalid bit index: '1.5' of type '<class 'float'>'"""
+vqc,weak,192,QGR,"qc.cz(2.0, 3)",CircuitError,"""Invalid bit index: '2.0' of type '<class 'float'>'"""
+vqc,weak,194,QGR,"qc.dcx(2.0, 3)",CircuitError,"""Invalid bit index: '2.0' of type '<class 'float'>'"""
+vqc,weak,195,QGR,"qc.csx(2.0, 3)",CircuitError,"""Invalid bit index: '2.0' of type '<class 'float'>'"""
+vqc,weak,196,QGR,"qc.swap(2.0, 3)",CircuitError,"""Invalid bit index: '2.0' of type '<class 'float'>'"""
+vqc,weak,198,QGR,"qc.ch(2.0, 3)",CircuitError,"""Invalid bit index: '2.0' of type '<class 'float'>'"""
+vqc,weak,199,QGR,"qc.cx(2.0, 3)",CircuitError,"""Invalid bit index: '2.0' of type '<class 'float'>'"""
+vqc,weak,200,QGR,"qc.cy(2.0, 3)",CircuitError,"""Invalid bit index: '2.0' of type '<class 'float'>'"""
+vqc,weak,201,QGR,"qc.iswap(2.0, 3)",CircuitError,"""Invalid bit index: '2.0' of type '<class 'float'>'"""
+vqc,weak,204,QGR,"qc.cz(0.3, 0)",CircuitError,"""Invalid bit index: '0.3' of type '<class 'float'>'"""
+vqc,weak,206,QGR,"qc.dcx(0.3, 0)",CircuitError,"""Invalid bit index: '0.3' of type '<class 'float'>'"""
+vqc,weak,207,QGR,"qc.csx(0.3, 0)",CircuitError,"""Invalid bit index: '0.3' of type '<class 'float'>'"""
+vqc,weak,208,QGR,"qc.swap(0.3, 0)",CircuitError,"""Invalid bit index: '0.3' of type '<class 'float'>'"""
+vqc,weak,211,QGR,"qc.ch(0.3, 0)",CircuitError,"""Invalid bit index: '0.3' of type '<class 'float'>'"""
+vqc,weak,212,QGR,"qc.cx(0.3, 0)",CircuitError,"""Invalid bit index: '0.3' of type '<class 'float'>'"""
+vqc,weak,213,QGR,"qc.cy(0.3, 0)",CircuitError,"""Invalid bit index: '0.3' of type '<class 'float'>'"""
+vqc,weak,214,QGR,"qc.iswap(0.3, 0)",CircuitError,"""Invalid bit index: '0.3' of type '<class 'float'>'"""
+vqc,weak,216,QGR,"qc.cz(0.6, 1)",CircuitError,"""Invalid bit index: '0.6' of type '<class 'float'>'"""
+vqc,weak,218,QGR,"qc.dcx(0.6, 1)",CircuitError,"""Invalid bit index: '0.6' of type '<class 'float'>'"""
+vqc,weak,219,QGR,"qc.csx(0.6, 1)",CircuitError,"""Invalid bit index: '0.6' of type '<class 'float'>'"""
+vqc,weak,220,QGR,"qc.swap(0.6, 1)",CircuitError,"""Invalid bit index: '0.6' of type '<class 'float'>'"""
+vqc,weak,223,QGR,"qc.ch(0.6, 1)",CircuitError,"""Invalid bit index: '0.6' of type '<class 'float'>'"""
+vqc,weak,224,QGR,"qc.cx(0.6, 1)",CircuitError,"""Invalid bit index: '0.6' of type '<class 'float'>'"""
+vqc,weak,225,QGR,"qc.cy(0.6, 1)",CircuitError,"""Invalid bit index: '0.6' of type '<class 'float'>'"""
+vqc,weak,226,QGR,"qc.iswap(0.6, 1)",CircuitError,"""Invalid bit index: '0.6' of type '<class 'float'>'"""
+vqc,weak,228,QGR,"qc.cz(0.9, 2)",CircuitError,"""Invalid bit index: '0.9' of type '<class 'float'>'"""
+vqc,weak,230,QGR,"qc.dcx(0.9, 2)",CircuitError,"""Invalid bit index: '0.9' of type '<class 'float'>'"""
+vqc,weak,231,QGR,"qc.csx(0.9, 2)",CircuitError,"""Invalid bit index: '0.9' of type '<class 'float'>'"""
+vqc,weak,232,QGR,"qc.swap(0.9, 2)",CircuitError,"""Invalid bit index: '0.9' of type '<class 'float'>'"""
+vqc,weak,235,QGR,"qc.ch(0.9, 2)",CircuitError,"""Invalid bit index: '0.9' of type '<class 'float'>'"""
+vqc,weak,236,QGR,"qc.cx(0.9, 2)",CircuitError,"""Invalid bit index: '0.9' of type '<class 'float'>'"""
+vqc,weak,237,QGR,"qc.cy(0.9, 2)",CircuitError,"""Invalid bit index: '0.9' of type '<class 'float'>'"""
+vqc,weak,238,QGR,"qc.iswap(0.9, 2)",CircuitError,"""Invalid bit index: '0.9' of type '<class 'float'>'"""
+vqc,weak,240,QGR,"qc.cz(1.2, 3)",CircuitError,"""Invalid bit index: '1.2' of type '<class 'float'>'"""
+vqc,weak,242,QGR,"qc.dcx(1.2, 3)",CircuitError,"""Invalid bit index: '1.2' of type '<class 'float'>'"""
+vqc,weak,243,QGR,"qc.csx(1.2, 3)",CircuitError,"""Invalid bit index: '1.2' of type '<class 'float'>'"""
+vqc,weak,244,QGR,"qc.swap(1.2, 3)",CircuitError,"""Invalid bit index: '1.2' of type '<class 'float'>'"""
+vqc,weak,247,QGR,"qc.ch(1.2, 3)",CircuitError,"""Invalid bit index: '1.2' of type '<class 'float'>'"""
+vqc,weak,248,QGR,"qc.cx(1.2, 3)",CircuitError,"""Invalid bit index: '1.2' of type '<class 'float'>'"""
+vqc,weak,249,QGR,"qc.cy(1.2, 3)",CircuitError,"""Invalid bit index: '1.2' of type '<class 'float'>'"""
+vqc,weak,250,QGR,"qc.iswap(1.2, 3)",CircuitError,"""Invalid bit index: '1.2' of type '<class 'float'>'"""
+vqc,strong,1,QGD,pass,AssertionError,
+vqc,strong,2,QGD,pass,AssertionError,
+vqc,strong,3,QGD,pass,AssertionError,
+vqc,strong,4,QGD,pass,AssertionError,
+vqc,strong,5,QGD,pass,AssertionError,
+vqc,strong,6,QGD,pass,AssertionError,
+vqc,strong,7,QGD,pass,AssertionError,
+vqc,strong,8,QGD,pass,AssertionError,
+vqc,strong,9,QGD,pass,AssertionError,
+vqc,strong,10,QGD,pass,AssertionError,
+vqc,strong,11,QGD,pass,AssertionError,
+vqc,strong,155,QGR,"qc.cx(0.5, 0)",CircuitError,"""Invalid bit index: '0.5' of type '<class 'float'>'"""
+vqc,strong,156,QGR,"qc.cz(0.5, 0)",CircuitError,"""Invalid bit index: '0.5' of type '<class 'float'>'"""
+vqc,strong,157,QGR,"qc.iswap(0.5, 0)",CircuitError,"""Invalid bit index: '0.5' of type '<class 'float'>'"""
+vqc,strong,158,QGR,"qc.p(0.5, 0)",AssertionError,
+vqc,strong,159,QGR,"qc.rx(0.5, 0)",AssertionError,
+vqc,strong,160,QGR,"qc.swap(0.5, 0)",CircuitError,"""Invalid bit index: '0.5' of type '<class 'float'>'"""
+vqc,strong,161,QGR,"qc.ch(0.5, 0)",CircuitError,"""Invalid bit index: '0.5' of type '<class 'float'>'"""
+vqc,strong,162,QGR,"qc.csx(0.5, 0)",CircuitError,"""Invalid bit index: '0.5' of type '<class 'float'>'"""
+vqc,strong,164,QGR,"qc.rz(0.5, 0)",AssertionError,
+vqc,strong,165,QGR,"qc.cy(0.5, 0)",CircuitError,"""Invalid bit index: '0.5' of type '<class 'float'>'"""
+vqc,strong,166,QGR,"qc.dcx(0.5, 0)",CircuitError,"""Invalid bit index: '0.5' of type '<class 'float'>'"""
+vqc,strong,167,QGR,"qc.cx(1.0, 1)",CircuitError,"""Invalid bit index: '1.0' of type '<class 'float'>'"""
+vqc,strong,168,QGR,"qc.cz(1.0, 1)",CircuitError,"""Invalid bit index: '1.0' of type '<class 'float'>'"""
+vqc,strong,169,QGR,"qc.iswap(1.0, 1)",CircuitError,"""Invalid bit index: '1.0' of type '<class 'float'>'"""
+vqc,strong,170,QGR,"qc.p(1.0, 1)",AssertionError,
+vqc,strong,171,QGR,"qc.rx(1.0, 1)",AssertionError,
+vqc,strong,172,QGR,"qc.swap(1.0, 1)",CircuitError,"""Invalid bit index: '1.0' of type '<class 'float'>'"""
+vqc,strong,173,QGR,"qc.ch(1.0, 1)",CircuitError,"""Invalid bit index: '1.0' of type '<class 'float'>'"""
+vqc,strong,174,QGR,"qc.csx(1.0, 1)",CircuitError,"""Invalid bit index: '1.0' of type '<class 'float'>'"""
+vqc,strong,176,QGR,"qc.rz(1.0, 1)",AssertionError,
+vqc,strong,177,QGR,"qc.cy(1.0, 1)",CircuitError,"""Invalid bit index: '1.0' of type '<class 'float'>'"""
+vqc,strong,178,QGR,"qc.dcx(1.0, 1)",CircuitError,"""Invalid bit index: '1.0' of type '<class 'float'>'"""
+vqc,strong,179,QGR,"qc.cx(1.5, 2)",CircuitError,"""Invalid bit index: '1.5' of type '<class 'float'>'"""
+vqc,strong,180,QGR,"qc.cz(1.5, 2)",CircuitError,"""Invalid bit index: '1.5' of type '<class 'float'>'"""
+vqc,strong,181,QGR,"qc.iswap(1.5, 2)",CircuitError,"""Invalid bit index: '1.5' of type '<class 'float'>'"""
+vqc,strong,182,QGR,"qc.p(1.5, 2)",AssertionError,
+vqc,strong,183,QGR,"qc.rx(1.5, 2)",AssertionError,
+vqc,strong,184,QGR,"qc.swap(1.5, 2)",CircuitError,"""Invalid bit index: '1.5' of type '<class 'float'>'"""
+vqc,strong,185,QGR,"qc.ch(1.5, 2)",CircuitError,"""Invalid bit index: '1.5' of type '<class 'float'>'"""
+vqc,strong,186,QGR,"qc.csx(1.5, 2)",CircuitError,"""Invalid bit index: '1.5' of type '<class 'float'>'"""
+vqc,strong,188,QGR,"qc.rz(1.5, 2)",AssertionError,
+vqc,strong,189,QGR,"qc.cy(1.5, 2)",CircuitError,"""Invalid bit index: '1.5' of type '<class 'float'>'"""
+vqc,strong,190,QGR,"qc.dcx(1.5, 2)",CircuitError,"""Invalid bit index: '1.5' of type '<class 'float'>'"""
+vqc,strong,191,QGR,"qc.cx(2.0, 3)",CircuitError,"""Invalid bit index: '2.0' of type '<class 'float'>'"""
+vqc,strong,192,QGR,"qc.cz(2.0, 3)",CircuitError,"""Invalid bit index: '2.0' of type '<class 'float'>'"""
+vqc,strong,193,QGR,"qc.iswap(2.0, 3)",CircuitError,"""Invalid bit index: '2.0' of type '<class 'float'>'"""
+vqc,strong,194,QGR,"qc.p(2.0, 3)",AssertionError,
+vqc,strong,195,QGR,"qc.rx(2.0, 3)",AssertionError,
+vqc,strong,196,QGR,"qc.swap(2.0, 3)",CircuitError,"""Invalid bit index: '2.0' of type '<class 'float'>'"""
+vqc,strong,197,QGR,"qc.ch(2.0, 3)",CircuitError,"""Invalid bit index: '2.0' of type '<class 'float'>'"""
+vqc,strong,198,QGR,"qc.csx(2.0, 3)",CircuitError,"""Invalid bit index: '2.0' of type '<class 'float'>'"""
+vqc,strong,200,QGR,"qc.rz(2.0, 3)",AssertionError,
+vqc,strong,201,QGR,"qc.cy(2.0, 3)",CircuitError,"""Invalid bit index: '2.0' of type '<class 'float'>'"""
+vqc,strong,202,QGR,"qc.dcx(2.0, 3)",CircuitError,"""Invalid bit index: '2.0' of type '<class 'float'>'"""
+vqc,strong,203,QGR,"qc.ry(0.3, 0)",AssertionError,
+vqc,strong,204,QGR,"qc.cx(0.3, 0)",CircuitError,"""Invalid bit index: '0.3' of type '<class 'float'>'"""
+vqc,strong,205,QGR,"qc.cz(0.3, 0)",CircuitError,"""Invalid bit index: '0.3' of type '<class 'float'>'"""
+vqc,strong,206,QGR,"qc.iswap(0.3, 0)",CircuitError,"""Invalid bit index: '0.3' of type '<class 'float'>'"""
+vqc,strong,208,QGR,"qc.rx(0.3, 0)",AssertionError,
+vqc,strong,209,QGR,"qc.swap(0.3, 0)",CircuitError,"""Invalid bit index: '0.3' of type '<class 'float'>'"""
+vqc,strong,210,QGR,"qc.ch(0.3, 0)",CircuitError,"""Invalid bit index: '0.3' of type '<class 'float'>'"""
+vqc,strong,211,QGR,"qc.csx(0.3, 0)",CircuitError,"""Invalid bit index: '0.3' of type '<class 'float'>'"""
+vqc,strong,213,QGR,"qc.cy(0.3, 0)",CircuitError,"""Invalid bit index: '0.3' of type '<class 'float'>'"""
+vqc,strong,214,QGR,"qc.dcx(0.3, 0)",CircuitError,"""Invalid bit index: '0.3' of type '<class 'float'>'"""
+vqc,strong,215,QGR,"qc.ry(0.6, 1)",AssertionError,
+vqc,strong,216,QGR,"qc.cx(0.6, 1)",CircuitError,"""Invalid bit index: '0.6' of type '<class 'float'>'"""
+vqc,strong,217,QGR,"qc.cz(0.6, 1)",CircuitError,"""Invalid bit index: '0.6' of type '<class 'float'>'"""
+vqc,strong,218,QGR,"qc.iswap(0.6, 1)",CircuitError,"""Invalid bit index: '0.6' of type '<class 'float'>'"""
+vqc,strong,220,QGR,"qc.rx(0.6, 1)",AssertionError,
+vqc,strong,221,QGR,"qc.swap(0.6, 1)",CircuitError,"""Invalid bit index: '0.6' of type '<class 'float'>'"""
+vqc,strong,222,QGR,"qc.ch(0.6, 1)",CircuitError,"""Invalid bit index: '0.6' of type '<class 'float'>'"""
+vqc,strong,223,QGR,"qc.csx(0.6, 1)",CircuitError,"""Invalid bit index: '0.6' of type '<class 'float'>'"""
+vqc,strong,225,QGR,"qc.cy(0.6, 1)",CircuitError,"""Invalid bit index: '0.6' of type '<class 'float'>'"""
+vqc,strong,226,QGR,"qc.dcx(0.6, 1)",CircuitError,"""Invalid bit index: '0.6' of type '<class 'float'>'"""
+vqc,strong,227,QGR,"qc.ry(0.9, 2)",AssertionError,
+vqc,strong,228,QGR,"qc.cx(0.9, 2)",CircuitError,"""Invalid bit index: '0.9' of type '<class 'float'>'"""
+vqc,strong,229,QGR,"qc.cz(0.9, 2)",CircuitError,"""Invalid bit index: '0.9' of type '<class 'float'>'"""
+vqc,strong,230,QGR,"qc.iswap(0.9, 2)",CircuitError,"""Invalid bit index: '0.9' of type '<class 'float'>'"""
+vqc,strong,232,QGR,"qc.rx(0.9, 2)",AssertionError,
+vqc,strong,233,QGR,"qc.swap(0.9, 2)",CircuitError,"""Invalid bit index: '0.9' of type '<class 'float'>'"""
+vqc,strong,234,QGR,"qc.ch(0.9, 2)",CircuitError,"""Invalid bit index: '0.9' of type '<class 'float'>'"""
+vqc,strong,235,QGR,"qc.csx(0.9, 2)",CircuitError,"""Invalid bit index: '0.9' of type '<class 'float'>'"""
+vqc,strong,237,QGR,"qc.cy(0.9, 2)",CircuitError,"""Invalid bit index: '0.9' of type '<class 'float'>'"""
+vqc,strong,238,QGR,"qc.dcx(0.9, 2)",CircuitError,"""Invalid bit index: '0.9' of type '<class 'float'>'"""
+vqc,strong,239,QGR,"qc.ry(1.2, 3)",AssertionError,
+vqc,strong,240,QGR,"qc.cx(1.2, 3)",CircuitError,"""Invalid bit index: '1.2' of type '<class 'float'>'"""
+vqc,strong,241,QGR,"qc.cz(1.2, 3)",CircuitError,"""Invalid bit index: '1.2' of type '<class 'float'>'"""
+vqc,strong,242,QGR,"qc.iswap(1.2, 3)",CircuitError,"""Invalid bit index: '1.2' of type '<class 'float'>'"""
+vqc,strong,244,QGR,"qc.rx(1.2, 3)",AssertionError,
+vqc,strong,245,QGR,"qc.swap(1.2, 3)",CircuitError,"""Invalid bit index: '1.2' of type '<class 'float'>'"""
+vqc,strong,246,QGR,"qc.ch(1.2, 3)",CircuitError,"""Invalid bit index: '1.2' of type '<class 'float'>'"""
+vqc,strong,247,QGR,"qc.csx(1.2, 3)",CircuitError,"""Invalid bit index: '1.2' of type '<class 'float'>'"""
+vqc,strong,249,QGR,"qc.cy(1.2, 3)",CircuitError,"""Invalid bit index: '1.2' of type '<class 'float'>'"""
+vqc,strong,250,QGR,"qc.dcx(1.2, 3)",CircuitError,"""Invalid bit index: '1.2' of type '<class 'float'>'"""
+vqc,strong,251,QGR,"qc.ry(0, 1)",AssertionError,
+vqc,strong,252,QGR,"qc.cz(0, 1)",AssertionError,
+vqc,strong,253,QGR,"qc.iswap(0, 1)",AssertionError,
+vqc,strong,254,QGR,"qc.p(0, 1)",AssertionError,
+vqc,strong,255,QGR,"qc.rx(0, 1)",AssertionError,
+vqc,strong,256,QGR,"qc.swap(0, 1)",AssertionError,
+vqc,strong,257,QGR,"qc.ch(0, 1)",AssertionError,
+vqc,strong,258,QGR,"qc.csx(0, 1)",AssertionError,
+vqc,strong,260,QGR,"qc.rz(0, 1)",AssertionError,
+vqc,strong,261,QGR,"qc.cy(0, 1)",AssertionError,
+vqc,strong,262,QGR,"qc.dcx(0, 1)",AssertionError,
+vqc,strong,263,QGR,"qc.ry(1, 2)",AssertionError,
+vqc,strong,264,QGR,"qc.cz(1, 2)",AssertionError,
+vqc,strong,265,QGR,"qc.iswap(1, 2)",AssertionError,
+vqc,strong,266,QGR,"qc.p(1, 2)",AssertionError,
+vqc,strong,267,QGR,"qc.rx(1, 2)",AssertionError,
+vqc,strong,268,QGR,"qc.swap(1, 2)",AssertionError,
+vqc,strong,269,QGR,"qc.ch(1, 2)",AssertionError,
+vqc,strong,270,QGR,"qc.csx(1, 2)",AssertionError,
+vqc,strong,272,QGR,"qc.rz(1, 2)",AssertionError,
+vqc,strong,273,QGR,"qc.cy(1, 2)",AssertionError,
+vqc,strong,274,QGR,"qc.dcx(1, 2)",AssertionError,
+vqc,strong,275,QGR,"qc.ry(2, 3)",AssertionError,
+vqc,strong,276,QGR,"qc.cz(2, 3)",AssertionError,
+vqc,strong,277,QGR,"qc.iswap(2, 3)",AssertionError,
+vqc,strong,278,QGR,"qc.p(2, 3)",AssertionError,
+vqc,strong,279,QGR,"qc.rx(2, 3)",AssertionError,
+vqc,strong,280,QGR,"qc.swap(2, 3)",AssertionError,
+vqc,strong,281,QGR,"qc.ch(2, 3)",AssertionError,
+vqc,strong,282,QGR,"qc.csx(2, 3)",AssertionError,
+vqc,strong,284,QGR,"qc.rz(2, 3)",AssertionError,
+vqc,strong,285,QGR,"qc.cy(2, 3)",AssertionError,
+vqc,strong,286,QGR,"qc.dcx(2, 3)",AssertionError,
+shor,weak,1,QGD,pass,AssertionError,
+shor,weak,27,QGR,qc.sx(range(n_count)),AssertionError,
+shor,weak,28,QGR,qc.sx(range(n_count)),AssertionError,
+shor,weak,29,QGR,qc.sx(range(n_count)),AssertionError,
+shor,weak,30,QGR,qc.sx(range(n_count)),AssertionError,
+shor,weak,31,QGR,qc.sx(range(n_count)),AssertionError,
+shor,weak,32,QGR,qc.sx(range(n_count)),AssertionError,
+shor,weak,33,QGR,qc.sx(range(n_count)),AssertionError,
+shor,weak,34,QGR,qc.sx(range(n_count)),AssertionError,
+shor,weak,35,QGR,qc.sx(range(n_count)),AssertionError,
+shor,weak,36,QGR,qc.sx(range(n_count)),AssertionError,
+shor,weak,37,QGR,qc.sx(range(n_count)),AssertionError,
+shor,weak,38,QGR,qc.sx(range(n_count)),AssertionError,
+shor,weak,39,QGR,qc.sx(range(n_count)),AssertionError,
+shor,strong,1,QGD,pass,AssertionError,
+shor,strong,2,QGD,pass,AssertionError,
+shor,strong,27,QGR,qc.s(range(n_count)),AssertionError,
+shor,strong,28,QGR,qc.s(range(n_count)),AssertionError,
+shor,strong,29,QGR,qc.s(range(n_count)),AssertionError,
+shor,strong,30,QGR,qc.s(range(n_count)),AssertionError,
+shor,strong,31,QGR,qc.s(range(n_count)),AssertionError,
+shor,strong,32,QGR,qc.s(range(n_count)),AssertionError,
+shor,strong,33,QGR,qc.s(range(n_count)),AssertionError,
+shor,strong,34,QGR,qc.s(range(n_count)),AssertionError,
+shor,strong,35,QGR,qc.s(range(n_count)),AssertionError,
+shor,strong,36,QGR,qc.s(range(n_count)),AssertionError,
+shor,strong,37,QGR,qc.s(range(n_count)),AssertionError,
+shor,strong,38,QGR,qc.s(range(n_count)),AssertionError,
+shor,strong,39,QGR,qc.s(range(n_count)),AssertionError,
+shor,strong,40,QGR,qc.s(n_count),AssertionError,
+shor,strong,41,QGR,qc.t(n_count),AssertionError,
+shor,strong,43,QGR,qc.id(n_count),AssertionError,
+shor,strong,44,QGR,qc.sx(n_count),AssertionError,
+shor,strong,45,QGR,qc.z(n_count),AssertionError,
+shor,strong,46,QGR,qc.tdg(n_count),AssertionError,
+shor,strong,47,QGR,qc.h(n_count),AssertionError,
+shor,strong,48,QGR,qc.sdg(n_count),AssertionError,

@@ -1,0 +1,22 @@
+{
+  "tests/benchmarks/test_mqt_qft_5.py::test_mqt_qft_5": {
+    "test_kind": "behavioural",
+    "test_kind_evidence": [],
+    "total_generated": 1145,
+    "filtered_out": 500,
+    "excluded_breakdown": {
+      "input_masked": 483,
+      "equivalent_circuit": 12,
+      "duplicate": 5
+    },
+    "executed": 645,
+    "killed": 645,
+    "raw_score": 0.5633187772925764,
+    "effective_score": 1.0,
+    "survived": [],
+    "twins_copied": 260,
+    "tested": 645,
+    "stop_reason": null,
+    "eff_range": null
+  }
+}

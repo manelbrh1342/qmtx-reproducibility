@@ -1,0 +1,2537 @@
+[*] Start mutation process:
+   - targets: bench.circuits_src.qft
+   - tests: bench.qmutpy_tests.test_qft_operator_strong
+[*] 1 tests passed:
+   - bench.qmutpy_tests.test_qft_operator_strong [0.00375 s]
+[*] Start mutants generation and execution:
+   - [#   1] QGD bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.h(0)
++  6:     pass
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+--------------------------------------------------------------------------------
+[0.00308 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#   2] QGD bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+-  7:     qc.cp(1.5707963267948966, 1, 0)
++  7:     pass
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+--------------------------------------------------------------------------------
+[0.01411 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#   3] QGD bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+-  8:     qc.cp(0.7853981633974483, 2, 0)
++  8:     pass
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+--------------------------------------------------------------------------------
+[0.00192 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#   4] QGD bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+-  9:     qc.h(1)
++  9:     pass
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00195 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#   5] QGD bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+- 10:     qc.cp(1.5707963267948966, 2, 1)
++ 10:     pass
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#   6] QGD bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+- 11:     qc.h(2)
++ 11:     pass
+  12:     qc.swap(0, 2)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00292 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#   7] QGD bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+- 12:     qc.swap(0, 2)
++ 12:     pass
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#   8] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.h(0)
++  6:     __qmutpy_qgi_func__(qc, 0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.s(qubit)
+--------------------------------------------------------------------------------
+[0.00289 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#   9] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.h(0)
++  6:     __qmutpy_qgi_func__(qc, 0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.sdg(qubit)
+--------------------------------------------------------------------------------
+[0.00304 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  10] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.h(0)
++  6:     __qmutpy_qgi_func__(qc, 0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.sx(qubit)
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  11] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.h(0)
++  6:     __qmutpy_qgi_func__(qc, 0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.i(qubit)
+--------------------------------------------------------------------------------
+[0.00190 s] survived
+   - [#  12] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.h(0)
++  6:     __qmutpy_qgi_func__(qc, 0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.z(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  13] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.h(0)
++  6:     __qmutpy_qgi_func__(qc, 0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.tdg(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  14] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.h(0)
++  6:     __qmutpy_qgi_func__(qc, 0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.x(qubit)
+--------------------------------------------------------------------------------
+[0.00201 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  15] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.h(0)
++  6:     __qmutpy_qgi_func__(qc, 0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.t(qubit)
++ 17: def __qmutpy_qgi_func__(circ, qubit):
++ 18:     circ.h(qubit)
++ 19:     circ.t(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  16] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.h(0)
++  6:     __qmutpy_qgi_func__(qc, 0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.id(qubit)
+--------------------------------------------------------------------------------
+[0.00201 s] survived
+   - [#  17] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.h(0)
++  6:     __qmutpy_qgi_func__(qc, 0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.y(qubit)
+--------------------------------------------------------------------------------
+[0.00201 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  18] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.h(0)
++  6:     __qmutpy_qgi_func__(qc, 0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.h(qubit)
+--------------------------------------------------------------------------------
+[0.00251 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  19] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+-  7:     qc.cp(1.5707963267948966, 1, 0)
++  7:     __qmutpy_qgi_func__(qc, 1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 15:     circ.cp(arg1, arg2, arg3)
++ 16:     circ.crz(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00367 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  20] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+-  7:     qc.cp(1.5707963267948966, 1, 0)
++  7:     __qmutpy_qgi_func__(qc, 1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 15:     circ.cp(arg1, arg2, arg3)
++ 16:     circ.ryy(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00672 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  21] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+-  7:     qc.cp(1.5707963267948966, 1, 0)
++  7:     __qmutpy_qgi_func__(qc, 1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 15:     circ.cp(arg1, arg2, arg3)
++ 16:     circ.ccx(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00288 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  22] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+-  7:     qc.cp(1.5707963267948966, 1, 0)
++  7:     __qmutpy_qgi_func__(qc, 1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 15:     circ.cp(arg1, arg2, arg3)
++ 16:     circ.cry(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00290 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  23] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+-  7:     qc.cp(1.5707963267948966, 1, 0)
++  7:     __qmutpy_qgi_func__(qc, 1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 15:     circ.cp(arg1, arg2, arg3)
++ 16:     circ.rxx(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00208 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  24] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+-  7:     qc.cp(1.5707963267948966, 1, 0)
++  7:     __qmutpy_qgi_func__(qc, 1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 15:     circ.cp(arg1, arg2, arg3)
++ 16:     circ.cp(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  25] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+-  7:     qc.cp(1.5707963267948966, 1, 0)
++  7:     __qmutpy_qgi_func__(qc, 1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 15:     circ.cp(arg1, arg2, arg3)
++ 16:     circ.cswap(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00210 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  26] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+-  7:     qc.cp(1.5707963267948966, 1, 0)
++  7:     __qmutpy_qgi_func__(qc, 1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 15:     circ.cp(arg1, arg2, arg3)
++ 16:     circ.rzx(arg1, arg2, arg3)
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 18:     circ.cp(arg1, arg2, arg3)
++ 19:     circ.rzx(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  27] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+-  7:     qc.cp(1.5707963267948966, 1, 0)
++  7:     __qmutpy_qgi_func__(qc, 1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 15:     circ.cp(arg1, arg2, arg3)
++ 16:     circ.crx(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  28] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+-  7:     qc.cp(1.5707963267948966, 1, 0)
++  7:     __qmutpy_qgi_func__(qc, 1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 15:     circ.cp(arg1, arg2, arg3)
++ 16:     circ.r(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  29] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+-  7:     qc.cp(1.5707963267948966, 1, 0)
++  7:     __qmutpy_qgi_func__(qc, 1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 15:     circ.cp(arg1, arg2, arg3)
++ 16:     circ.rzz(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  30] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+-  8:     qc.cp(0.7853981633974483, 2, 0)
++  8:     __qmutpy_qgi_func__(qc, 0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 15:     circ.cp(arg1, arg2, arg3)
++ 16:     circ.crz(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00220 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  31] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+-  8:     qc.cp(0.7853981633974483, 2, 0)
++  8:     __qmutpy_qgi_func__(qc, 0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 15:     circ.cp(arg1, arg2, arg3)
++ 16:     circ.ryy(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  32] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+-  8:     qc.cp(0.7853981633974483, 2, 0)
++  8:     __qmutpy_qgi_func__(qc, 0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 15:     circ.cp(arg1, arg2, arg3)
++ 16:     circ.ccx(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  33] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+-  8:     qc.cp(0.7853981633974483, 2, 0)
++  8:     __qmutpy_qgi_func__(qc, 0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 15:     circ.cp(arg1, arg2, arg3)
++ 16:     circ.cry(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00194 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  34] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+-  8:     qc.cp(0.7853981633974483, 2, 0)
++  8:     __qmutpy_qgi_func__(qc, 0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 15:     circ.cp(arg1, arg2, arg3)
++ 16:     circ.rxx(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  35] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+-  8:     qc.cp(0.7853981633974483, 2, 0)
++  8:     __qmutpy_qgi_func__(qc, 0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 15:     circ.cp(arg1, arg2, arg3)
++ 16:     circ.cp(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00264 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  36] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+-  8:     qc.cp(0.7853981633974483, 2, 0)
++  8:     __qmutpy_qgi_func__(qc, 0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 15:     circ.cp(arg1, arg2, arg3)
++ 16:     circ.cswap(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00109 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  37] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+-  8:     qc.cp(0.7853981633974483, 2, 0)
++  8:     __qmutpy_qgi_func__(qc, 0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 15:     circ.cp(arg1, arg2, arg3)
++ 16:     circ.rzx(arg1, arg2, arg3)
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 18:     circ.cp(arg1, arg2, arg3)
++ 19:     circ.rzx(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00191 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  38] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+-  8:     qc.cp(0.7853981633974483, 2, 0)
++  8:     __qmutpy_qgi_func__(qc, 0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 15:     circ.cp(arg1, arg2, arg3)
++ 16:     circ.crx(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  39] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+-  8:     qc.cp(0.7853981633974483, 2, 0)
++  8:     __qmutpy_qgi_func__(qc, 0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 15:     circ.cp(arg1, arg2, arg3)
++ 16:     circ.r(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  40] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+-  8:     qc.cp(0.7853981633974483, 2, 0)
++  8:     __qmutpy_qgi_func__(qc, 0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 15:     circ.cp(arg1, arg2, arg3)
++ 16:     circ.rzz(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  41] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+-  9:     qc.h(1)
++  9:     __qmutpy_qgi_func__(qc, 1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.s(qubit)
+--------------------------------------------------------------------------------
+[0.01416 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  42] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+-  9:     qc.h(1)
++  9:     __qmutpy_qgi_func__(qc, 1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.sdg(qubit)
+--------------------------------------------------------------------------------
+[0.00397 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  43] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+-  9:     qc.h(1)
++  9:     __qmutpy_qgi_func__(qc, 1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.sx(qubit)
+--------------------------------------------------------------------------------
+[0.00289 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  44] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+-  9:     qc.h(1)
++  9:     __qmutpy_qgi_func__(qc, 1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.i(qubit)
+--------------------------------------------------------------------------------
+[0.00295 s] survived
+   - [#  45] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+-  9:     qc.h(1)
++  9:     __qmutpy_qgi_func__(qc, 1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.z(qubit)
+--------------------------------------------------------------------------------
+[0.00231 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  46] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+-  9:     qc.h(1)
++  9:     __qmutpy_qgi_func__(qc, 1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.tdg(qubit)
+--------------------------------------------------------------------------------
+[0.00291 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  47] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+-  9:     qc.h(1)
++  9:     __qmutpy_qgi_func__(qc, 1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.x(qubit)
+--------------------------------------------------------------------------------
+[0.00265 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  48] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+-  9:     qc.h(1)
++  9:     __qmutpy_qgi_func__(qc, 1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.t(qubit)
++ 17: def __qmutpy_qgi_func__(circ, qubit):
++ 18:     circ.h(qubit)
++ 19:     circ.t(qubit)
+--------------------------------------------------------------------------------
+[0.00214 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  49] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+-  9:     qc.h(1)
++  9:     __qmutpy_qgi_func__(qc, 1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.id(qubit)
+--------------------------------------------------------------------------------
+[0.00191 s] survived
+   - [#  50] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+-  9:     qc.h(1)
++  9:     __qmutpy_qgi_func__(qc, 1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.y(qubit)
+--------------------------------------------------------------------------------
+[0.00203 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  51] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+-  9:     qc.h(1)
++  9:     __qmutpy_qgi_func__(qc, 1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.h(qubit)
+--------------------------------------------------------------------------------
+[0.00290 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  52] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+- 10:     qc.cp(1.5707963267948966, 2, 1)
++ 10:     __qmutpy_qgi_func__(qc, 1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 15:     circ.cp(arg1, arg2, arg3)
++ 16:     circ.crz(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  53] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+- 10:     qc.cp(1.5707963267948966, 2, 1)
++ 10:     __qmutpy_qgi_func__(qc, 1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 15:     circ.cp(arg1, arg2, arg3)
++ 16:     circ.ryy(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.01012 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  54] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+- 10:     qc.cp(1.5707963267948966, 2, 1)
++ 10:     __qmutpy_qgi_func__(qc, 1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 15:     circ.cp(arg1, arg2, arg3)
++ 16:     circ.ccx(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00112 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  55] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+- 10:     qc.cp(1.5707963267948966, 2, 1)
++ 10:     __qmutpy_qgi_func__(qc, 1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 15:     circ.cp(arg1, arg2, arg3)
++ 16:     circ.cry(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00706 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  56] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+- 10:     qc.cp(1.5707963267948966, 2, 1)
++ 10:     __qmutpy_qgi_func__(qc, 1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 15:     circ.cp(arg1, arg2, arg3)
++ 16:     circ.rxx(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00332 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  57] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+- 10:     qc.cp(1.5707963267948966, 2, 1)
++ 10:     __qmutpy_qgi_func__(qc, 1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 15:     circ.cp(arg1, arg2, arg3)
++ 16:     circ.cp(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00208 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  58] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+- 10:     qc.cp(1.5707963267948966, 2, 1)
++ 10:     __qmutpy_qgi_func__(qc, 1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 15:     circ.cp(arg1, arg2, arg3)
++ 16:     circ.cswap(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00101 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  59] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+- 10:     qc.cp(1.5707963267948966, 2, 1)
++ 10:     __qmutpy_qgi_func__(qc, 1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 15:     circ.cp(arg1, arg2, arg3)
++ 16:     circ.rzx(arg1, arg2, arg3)
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 18:     circ.cp(arg1, arg2, arg3)
++ 19:     circ.rzx(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00202 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  60] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+- 10:     qc.cp(1.5707963267948966, 2, 1)
++ 10:     __qmutpy_qgi_func__(qc, 1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 15:     circ.cp(arg1, arg2, arg3)
++ 16:     circ.crx(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00201 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  61] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+- 10:     qc.cp(1.5707963267948966, 2, 1)
++ 10:     __qmutpy_qgi_func__(qc, 1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 15:     circ.cp(arg1, arg2, arg3)
++ 16:     circ.r(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00289 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  62] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+- 10:     qc.cp(1.5707963267948966, 2, 1)
++ 10:     __qmutpy_qgi_func__(qc, 1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2, arg3):
++ 15:     circ.cp(arg1, arg2, arg3)
++ 16:     circ.rzz(arg1, arg2, arg3)
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  63] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+- 11:     qc.h(2)
++ 11:     __qmutpy_qgi_func__(qc, 2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.s(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  64] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+- 11:     qc.h(2)
++ 11:     __qmutpy_qgi_func__(qc, 2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.sdg(qubit)
+--------------------------------------------------------------------------------
+[0.01193 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  65] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+- 11:     qc.h(2)
++ 11:     __qmutpy_qgi_func__(qc, 2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.sx(qubit)
+--------------------------------------------------------------------------------
+[0.00301 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  66] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+- 11:     qc.h(2)
++ 11:     __qmutpy_qgi_func__(qc, 2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.i(qubit)
+--------------------------------------------------------------------------------
+[0.00291 s] survived
+   - [#  67] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+- 11:     qc.h(2)
++ 11:     __qmutpy_qgi_func__(qc, 2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.z(qubit)
+--------------------------------------------------------------------------------
+[0.00335 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  68] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+- 11:     qc.h(2)
++ 11:     __qmutpy_qgi_func__(qc, 2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.tdg(qubit)
+--------------------------------------------------------------------------------
+[0.00300 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  69] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+- 11:     qc.h(2)
++ 11:     __qmutpy_qgi_func__(qc, 2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.x(qubit)
+--------------------------------------------------------------------------------
+[0.00303 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  70] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+- 11:     qc.h(2)
++ 11:     __qmutpy_qgi_func__(qc, 2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.t(qubit)
++ 17: def __qmutpy_qgi_func__(circ, qubit):
++ 18:     circ.h(qubit)
++ 19:     circ.t(qubit)
+--------------------------------------------------------------------------------
+[0.00199 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  71] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+- 11:     qc.h(2)
++ 11:     __qmutpy_qgi_func__(qc, 2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.id(qubit)
+--------------------------------------------------------------------------------
+[0.00200 s] survived
+   - [#  72] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+- 11:     qc.h(2)
++ 11:     __qmutpy_qgi_func__(qc, 2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.y(qubit)
+--------------------------------------------------------------------------------
+[0.00201 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  73] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+- 11:     qc.h(2)
++ 11:     __qmutpy_qgi_func__(qc, 2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, qubit):
++ 15:     circ.h(qubit)
++ 16:     circ.h(qubit)
+--------------------------------------------------------------------------------
+[0.00201 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  74] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+- 12:     qc.swap(0, 2)
++ 12:     __qmutpy_qgi_func__(qc, 0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 15:     circ.swap(arg1, arg2)
++ 16:     circ.rz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00198 s] survived
+   - [#  75] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+- 12:     qc.swap(0, 2)
++ 12:     __qmutpy_qgi_func__(qc, 0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 15:     circ.swap(arg1, arg2)
++ 16:     circ.cy(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00199 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  76] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+- 12:     qc.swap(0, 2)
++ 12:     __qmutpy_qgi_func__(qc, 0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 15:     circ.swap(arg1, arg2)
++ 16:     circ.ry(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00302 s] survived
+   - [#  77] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+- 12:     qc.swap(0, 2)
++ 12:     __qmutpy_qgi_func__(qc, 0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 15:     circ.swap(arg1, arg2)
++ 16:     circ.dcx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  78] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+- 12:     qc.swap(0, 2)
++ 12:     __qmutpy_qgi_func__(qc, 0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 15:     circ.swap(arg1, arg2)
++ 16:     circ.cz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  79] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+- 12:     qc.swap(0, 2)
++ 12:     __qmutpy_qgi_func__(qc, 0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 15:     circ.swap(arg1, arg2)
++ 16:     circ.ch(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00209 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  80] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+- 12:     qc.swap(0, 2)
++ 12:     __qmutpy_qgi_func__(qc, 0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 15:     circ.swap(arg1, arg2)
++ 16:     circ.rx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00200 s] survived
+   - [#  81] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+- 12:     qc.swap(0, 2)
++ 12:     __qmutpy_qgi_func__(qc, 0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 15:     circ.swap(arg1, arg2)
++ 16:     circ.csx(arg1, arg2)
++ 17: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 18:     circ.swap(arg1, arg2)
++ 19:     circ.csx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00203 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  82] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+- 12:     qc.swap(0, 2)
++ 12:     __qmutpy_qgi_func__(qc, 0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 15:     circ.swap(arg1, arg2)
++ 16:     circ.p(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00196 s] survived
+   - [#  83] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+- 12:     qc.swap(0, 2)
++ 12:     __qmutpy_qgi_func__(qc, 0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 15:     circ.swap(arg1, arg2)
++ 16:     circ.cx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00193 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  84] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+- 12:     qc.swap(0, 2)
++ 12:     __qmutpy_qgi_func__(qc, 0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 15:     circ.swap(arg1, arg2)
++ 16:     circ.swap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00291 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  85] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+- 12:     qc.swap(0, 2)
++ 12:     __qmutpy_qgi_func__(qc, 0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 15:     circ.swap(arg1, arg2)
++ 16:     circ.ms(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] incompetent
+   - [#  86] QGI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+- 12:     qc.swap(0, 2)
++ 12:     __qmutpy_qgi_func__(qc, 0, 2)
+  13:     return qc
++ 14: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 15:     circ.swap(arg1, arg2)
++ 16:     circ.iswap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  87] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.h(0)
++  6:     qc.s(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+--------------------------------------------------------------------------------
+[0.00300 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  88] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.h(0)
++  6:     qc.sdg(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+--------------------------------------------------------------------------------
+[0.00262 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  89] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.h(0)
++  6:     qc.sx(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  90] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.h(0)
++  6:     qc.i(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  91] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.h(0)
++  6:     qc.z(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+--------------------------------------------------------------------------------
+[0.00204 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  92] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.h(0)
++  6:     qc.tdg(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+--------------------------------------------------------------------------------
+[0.00100 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  93] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.h(0)
++  6:     qc.x(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+--------------------------------------------------------------------------------
+[0.00299 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  94] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.h(0)
++  6:     qc.t(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+--------------------------------------------------------------------------------
+[0.00262 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  95] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.h(0)
++  6:     qc.id(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  96] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.h(0)
++  6:     qc.y(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  97] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+-  7:     qc.cp(1.5707963267948966, 1, 0)
++  7:     qc.crz(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+--------------------------------------------------------------------------------
+[0.00300 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  98] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+-  7:     qc.cp(1.5707963267948966, 1, 0)
++  7:     qc.ryy(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+--------------------------------------------------------------------------------
+[0.00299 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [#  99] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+-  7:     qc.cp(1.5707963267948966, 1, 0)
++  7:     qc.ccx(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+--------------------------------------------------------------------------------
+[0.00110 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 100] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+-  7:     qc.cp(1.5707963267948966, 1, 0)
++  7:     qc.cry(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+--------------------------------------------------------------------------------
+[0.00199 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 101] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+-  7:     qc.cp(1.5707963267948966, 1, 0)
++  7:     qc.rxx(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+--------------------------------------------------------------------------------
+[0.00301 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 102] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+-  7:     qc.cp(1.5707963267948966, 1, 0)
++  7:     qc.cswap(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 103] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+-  7:     qc.cp(1.5707963267948966, 1, 0)
++  7:     qc.rzx(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 104] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+-  7:     qc.cp(1.5707963267948966, 1, 0)
++  7:     qc.crx(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+--------------------------------------------------------------------------------
+[0.00201 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 105] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+-  7:     qc.cp(1.5707963267948966, 1, 0)
++  7:     qc.r(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+--------------------------------------------------------------------------------
+[0.00201 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 106] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+-  7:     qc.cp(1.5707963267948966, 1, 0)
++  7:     qc.rzz(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+--------------------------------------------------------------------------------
+[0.00162 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 107] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+-  8:     qc.cp(0.7853981633974483, 2, 0)
++  8:     qc.crz(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 108] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+-  8:     qc.cp(0.7853981633974483, 2, 0)
++  8:     qc.ryy(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 109] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+-  8:     qc.cp(0.7853981633974483, 2, 0)
++  8:     qc.ccx(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+--------------------------------------------------------------------------------
+[0.01445 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 110] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+-  8:     qc.cp(0.7853981633974483, 2, 0)
++  8:     qc.cry(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 111] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+-  8:     qc.cp(0.7853981633974483, 2, 0)
++  8:     qc.rxx(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 112] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+-  8:     qc.cp(0.7853981633974483, 2, 0)
++  8:     qc.cswap(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+--------------------------------------------------------------------------------
+[0.01388 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 113] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+-  8:     qc.cp(0.7853981633974483, 2, 0)
++  8:     qc.rzx(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+--------------------------------------------------------------------------------
+[0.00191 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 114] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+-  8:     qc.cp(0.7853981633974483, 2, 0)
++  8:     qc.crx(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 115] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+-  8:     qc.cp(0.7853981633974483, 2, 0)
++  8:     qc.r(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+--------------------------------------------------------------------------------
+[0.00193 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 116] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+-  8:     qc.cp(0.7853981633974483, 2, 0)
++  8:     qc.rzz(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 117] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+-  9:     qc.h(1)
++  9:     qc.s(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 118] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+-  9:     qc.h(1)
++  9:     qc.sdg(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 119] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+-  9:     qc.h(1)
++  9:     qc.sx(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00199 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 120] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+-  9:     qc.h(1)
++  9:     qc.i(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00247 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 121] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+-  9:     qc.h(1)
++  9:     qc.z(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00690 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 122] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+-  9:     qc.h(1)
++  9:     qc.tdg(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00665 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 123] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+-  9:     qc.h(1)
++  9:     qc.x(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00191 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 124] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+-  9:     qc.h(1)
++  9:     qc.t(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00290 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 125] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+-  9:     qc.h(1)
++  9:     qc.id(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00304 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 126] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+-  9:     qc.h(1)
++  9:     qc.y(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00199 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 127] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+- 10:     qc.cp(1.5707963267948966, 2, 1)
++ 10:     qc.crz(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00209 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 128] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+- 10:     qc.cp(1.5707963267948966, 2, 1)
++ 10:     qc.ryy(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00247 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 129] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+- 10:     qc.cp(1.5707963267948966, 2, 1)
++ 10:     qc.ccx(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00101 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 130] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+- 10:     qc.cp(1.5707963267948966, 2, 1)
++ 10:     qc.cry(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00202 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 131] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+- 10:     qc.cp(1.5707963267948966, 2, 1)
++ 10:     qc.rxx(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00198 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 132] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+- 10:     qc.cp(1.5707963267948966, 2, 1)
++ 10:     qc.cswap(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00101 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 133] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+- 10:     qc.cp(1.5707963267948966, 2, 1)
++ 10:     qc.rzx(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00218 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 134] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+- 10:     qc.cp(1.5707963267948966, 2, 1)
++ 10:     qc.crx(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 135] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+- 10:     qc.cp(1.5707963267948966, 2, 1)
++ 10:     qc.r(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 136] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+- 10:     qc.cp(1.5707963267948966, 2, 1)
++ 10:     qc.rzz(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00301 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 137] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+- 11:     qc.h(2)
++ 11:     qc.s(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00407 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 138] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+- 11:     qc.h(2)
++ 11:     qc.sdg(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 139] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+- 11:     qc.h(2)
++ 11:     qc.sx(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00292 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 140] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+- 11:     qc.h(2)
++ 11:     qc.i(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00199 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 141] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+- 11:     qc.h(2)
++ 11:     qc.z(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00190 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 142] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+- 11:     qc.h(2)
++ 11:     qc.tdg(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 143] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+- 11:     qc.h(2)
++ 11:     qc.x(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00202 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 144] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+- 11:     qc.h(2)
++ 11:     qc.t(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00199 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 145] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+- 11:     qc.h(2)
++ 11:     qc.id(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00201 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 146] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+- 11:     qc.h(2)
++ 11:     qc.y(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00149 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 147] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+- 12:     qc.swap(0, 2)
++ 12:     qc.rz(0, 2)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00301 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 148] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+- 12:     qc.swap(0, 2)
++ 12:     qc.cy(0, 2)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00207 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 149] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+- 12:     qc.swap(0, 2)
++ 12:     qc.ry(0, 2)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00203 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 150] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+- 12:     qc.swap(0, 2)
++ 12:     qc.dcx(0, 2)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00202 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 151] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+- 12:     qc.swap(0, 2)
++ 12:     qc.cz(0, 2)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 152] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+- 12:     qc.swap(0, 2)
++ 12:     qc.ch(0, 2)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 153] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+- 12:     qc.swap(0, 2)
++ 12:     qc.rx(0, 2)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00201 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 154] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+- 12:     qc.swap(0, 2)
++ 12:     qc.csx(0, 2)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00201 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 155] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+- 12:     qc.swap(0, 2)
++ 12:     qc.p(0, 2)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00301 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 156] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+- 12:     qc.swap(0, 2)
++ 12:     qc.cx(0, 2)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00172 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 157] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+- 12:     qc.swap(0, 2)
++ 12:     qc.ms(0, 2)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] incompetent
+   - [# 158] QGR bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+- 12:     qc.swap(0, 2)
++ 12:     qc.iswap(0, 2)
+  13:     return qc
+--------------------------------------------------------------------------------
+[0.00513 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 159] QMI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.h(0)
++  6:     __qmutpy_qmi_func__(qc, 0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qmi_func__(circ, qubit):
++ 15:     circ.x(qubit)
++ 16:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 17:     circ.add_register(measur_cr)
++ 18:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 160] QMI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+-  7:     qc.cp(1.5707963267948966, 1, 0)
++  7:     __qmutpy_qmi_func__(qc, 1.5707963267948966)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qmi_func__(circ, qubit):
++ 15:     circ.x(qubit)
++ 16:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 17:     circ.add_register(measur_cr)
++ 18:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 161] QMI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+-  8:     qc.cp(0.7853981633974483, 2, 0)
++  8:     __qmutpy_qmi_func__(qc, 0.7853981633974483)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qmi_func__(circ, qubit):
++ 15:     circ.x(qubit)
++ 16:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 17:     circ.add_register(measur_cr)
++ 18:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00174 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 162] QMI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+-  9:     qc.h(1)
++  9:     __qmutpy_qmi_func__(qc, 1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qmi_func__(circ, qubit):
++ 15:     circ.x(qubit)
++ 16:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 17:     circ.add_register(measur_cr)
++ 18:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 163] QMI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+- 10:     qc.cp(1.5707963267948966, 2, 1)
++ 10:     __qmutpy_qmi_func__(qc, 1.5707963267948966)
+  11:     qc.h(2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qmi_func__(circ, qubit):
++ 15:     circ.x(qubit)
++ 16:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 17:     circ.add_register(measur_cr)
++ 18:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00110 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 164] QMI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   7:     qc.cp(1.5707963267948966, 1, 0)
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+- 11:     qc.h(2)
++ 11:     __qmutpy_qmi_func__(qc, 2)
+  12:     qc.swap(0, 2)
+  13:     return qc
++ 14: def __qmutpy_qmi_func__(circ, qubit):
++ 15:     circ.x(qubit)
++ 16:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 17:     circ.add_register(measur_cr)
++ 18:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00198 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+   - [# 165] QMI bench.circuits_src.qft: 
+--------------------------------------------------------------------------------
+   8:     qc.cp(0.7853981633974483, 2, 0)
+   9:     qc.h(1)
+  10:     qc.cp(1.5707963267948966, 2, 1)
+  11:     qc.h(2)
+- 12:     qc.swap(0, 2)
++ 12:     __qmutpy_qmi_func__(qc, 0)
+  13:     return qc
++ 14: def __qmutpy_qmi_func__(circ, qubit):
++ 15:     circ.x(qubit)
++ 16:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 17:     circ.add_register(measur_cr)
++ 18:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00100 s] killed by test_qft_operator_strong (bench.qmutpy_tests.test_qft_operator_strong.T)
+[*] Mutation score [1.85453 s]: 93.9%
+   - all: 165
+   - killed: 153 (92.7%)
+   - survived: 10 (6.1%)
+   - incompetent: 2 (1.2%)
+   - timeout: 0 (0.0%)

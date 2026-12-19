@@ -1,0 +1,14 @@
+{
+ "_about": "Facts about qtest's source that the chapter generators check or print. Recorded once from the qtest commit below, because the source is not part of this package.",
+ "qtest_commit": "12f8601757d49e3102f160e10686f6ce5a8ba5bb",
+ "qtest_tree_clean": true,
+ "STATEVECTOR_QUBIT_LIMIT": 16,
+ "checks": {
+  "mutant_filter_twins_copy_result": true,
+  "plugin_no_twins_for_structural": true,
+  "equivalence_undetermined_kept_and_run": true,
+  "diagnosis_labels_undetermined_survivors": true,
+  "oracle_rejects_non_unitary": true,
+  "oracle_has_noisy_and_hardware_modes": true
+ }
+}

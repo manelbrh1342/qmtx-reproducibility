@@ -1,0 +1,6 @@
+from qiskit import QuantumRegister, ClassicalRegister, QuantumCircuit
+
+q = QuantumRegister(3, "q")
+qc = QuantumCircuit(q)
+qc.h(q[0])
+qc.h(q[2])

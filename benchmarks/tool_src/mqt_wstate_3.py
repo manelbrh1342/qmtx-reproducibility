@@ -1,0 +1,15 @@
+from qiskit import QuantumCircuit
+
+
+def build():
+    qc = QuantumCircuit(3)
+    qc.ry(-0.7853981633974483, 0)
+    qc.ry(-0.9553166181245093, 1)
+    qc.x(2)
+    qc.cz(2, 1)
+    qc.ry(0.9553166181245093, 1)
+    qc.cz(1, 0)
+    qc.ry(0.7853981633974483, 0)
+    qc.cx(1, 2)
+    qc.cx(0, 1)
+    return qc

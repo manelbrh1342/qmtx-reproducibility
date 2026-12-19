@@ -1,0 +1,22 @@
+{
+  "tests/benchmarks/test_mqt_qpeexact_5.py::test_mqt_qpeexact_5": {
+    "test_kind": "behavioural",
+    "test_kind_evidence": [],
+    "total_generated": 1377,
+    "filtered_out": 452,
+    "excluded_breakdown": {
+      "input_masked": 430,
+      "equivalent_circuit": 13,
+      "duplicate": 9
+    },
+    "executed": 925,
+    "killed": 925,
+    "raw_score": 0.6717501815541032,
+    "effective_score": 1.0,
+    "survived": [],
+    "twins_copied": 384,
+    "tested": 925,
+    "stop_reason": null,
+    "eff_range": null
+  }
+}

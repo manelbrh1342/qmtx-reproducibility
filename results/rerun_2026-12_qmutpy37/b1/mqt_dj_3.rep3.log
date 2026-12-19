@@ -1,0 +1,4666 @@
+[*] Start mutation process:
+   - targets: benchmarks.tool_src.mqt_dj_3
+   - tests: tests.qmutpy.test_mqt_dj_3
+[*] 1 tests passed:
+   - tests.qmutpy.test_mqt_dj_3 [0.00000 s]
+[*] Start mutants generation and execution:
+   - [#   1] QGD benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.h(0)
++  6:     pass
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [#   2] QGD benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+-  7:     qc.x(0)
++  7:     pass
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+--------------------------------------------------------------------------------
+[0.00201 s] survived
+   - [#   3] QGD benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.x(0)
+-  8:     qc.h(1)
++  8:     pass
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [#   4] QGD benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+-  9:     qc.x(1)
++  9:     pass
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+--------------------------------------------------------------------------------
+[0.00201 s] survived
+   - [#   5] QGD benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+- 10:     qc.x(2)
++ 10:     pass
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [#   6] QGD benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+- 11:     qc.h(2)
++ 11:     pass
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+--------------------------------------------------------------------------------
+[0.00100 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [#   7] QGD benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+- 12:     qc.cx(0, 2)
++ 12:     pass
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#   8] QGD benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+- 13:     qc.x(0)
++ 13:     pass
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+--------------------------------------------------------------------------------
+[0.00101 s] survived
+   - [#   9] QGD benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+- 14:     qc.h(0)
++ 14:     pass
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [#  10] QGD benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+- 15:     qc.cx(1, 2)
++ 15:     pass
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
+--------------------------------------------------------------------------------
+[0.00200 s] survived
+   - [#  11] QGD benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+- 16:     qc.x(1)
++ 16:     pass
+  17:     qc.h(1)
+  18:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  12] QGD benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+- 17:     qc.h(1)
++ 17:     pass
+  18:     return qc
+--------------------------------------------------------------------------------
+[0.00177 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [#  13] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.h(0)
++  6:     __qmutpy_qgi_func__(qc, 0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.id(qubit)
+--------------------------------------------------------------------------------
+[0.00200 s] survived
+   - [#  14] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.h(0)
++  6:     __qmutpy_qgi_func__(qc, 0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.x(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  15] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.h(0)
++  6:     __qmutpy_qgi_func__(qc, 0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.y(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  16] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.h(0)
++  6:     __qmutpy_qgi_func__(qc, 0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.h(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [#  17] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.h(0)
++  6:     __qmutpy_qgi_func__(qc, 0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.z(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  18] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.h(0)
++  6:     __qmutpy_qgi_func__(qc, 0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.sdg(qubit)
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [#  19] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.h(0)
++  6:     __qmutpy_qgi_func__(qc, 0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.s(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [#  20] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.h(0)
++  6:     __qmutpy_qgi_func__(qc, 0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.tdg(qubit)
++ 22: def __qmutpy_qgi_func__(circ, qubit):
++ 23:     circ.h(qubit)
++ 24:     circ.tdg(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [#  21] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.h(0)
++  6:     __qmutpy_qgi_func__(qc, 0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.sx(qubit)
+--------------------------------------------------------------------------------
+[0.00200 s] survived
+   - [#  22] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.h(0)
++  6:     __qmutpy_qgi_func__(qc, 0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.t(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [#  23] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.h(0)
++  6:     __qmutpy_qgi_func__(qc, 0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.i(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  24] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+-  7:     qc.x(0)
++  7:     __qmutpy_qgi_func__(qc, 0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.id(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  25] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+-  7:     qc.x(0)
++  7:     __qmutpy_qgi_func__(qc, 0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.x(qubit)
+--------------------------------------------------------------------------------
+[0.00200 s] survived
+   - [#  26] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+-  7:     qc.x(0)
++  7:     __qmutpy_qgi_func__(qc, 0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.y(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  27] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+-  7:     qc.x(0)
++  7:     __qmutpy_qgi_func__(qc, 0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.h(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [#  28] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+-  7:     qc.x(0)
++  7:     __qmutpy_qgi_func__(qc, 0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.z(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  29] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+-  7:     qc.x(0)
++  7:     __qmutpy_qgi_func__(qc, 0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.sdg(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [#  30] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+-  7:     qc.x(0)
++  7:     __qmutpy_qgi_func__(qc, 0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.s(qubit)
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [#  31] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+-  7:     qc.x(0)
++  7:     __qmutpy_qgi_func__(qc, 0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.tdg(qubit)
++ 22: def __qmutpy_qgi_func__(circ, qubit):
++ 23:     circ.x(qubit)
++ 24:     circ.tdg(qubit)
+--------------------------------------------------------------------------------
+[0.00301 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [#  32] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+-  7:     qc.x(0)
++  7:     __qmutpy_qgi_func__(qc, 0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.sx(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  33] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+-  7:     qc.x(0)
++  7:     __qmutpy_qgi_func__(qc, 0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.t(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [#  34] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+-  7:     qc.x(0)
++  7:     __qmutpy_qgi_func__(qc, 0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.i(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  35] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.x(0)
+-  8:     qc.h(1)
++  8:     __qmutpy_qgi_func__(qc, 1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.id(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  36] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.x(0)
+-  8:     qc.h(1)
++  8:     __qmutpy_qgi_func__(qc, 1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.x(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  37] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.x(0)
+-  8:     qc.h(1)
++  8:     __qmutpy_qgi_func__(qc, 1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.y(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  38] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.x(0)
+-  8:     qc.h(1)
++  8:     __qmutpy_qgi_func__(qc, 1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.h(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [#  39] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.x(0)
+-  8:     qc.h(1)
++  8:     __qmutpy_qgi_func__(qc, 1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.z(qubit)
+--------------------------------------------------------------------------------
+[0.00200 s] survived
+   - [#  40] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.x(0)
+-  8:     qc.h(1)
++  8:     __qmutpy_qgi_func__(qc, 1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.sdg(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [#  41] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.x(0)
+-  8:     qc.h(1)
++  8:     __qmutpy_qgi_func__(qc, 1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.s(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [#  42] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.x(0)
+-  8:     qc.h(1)
++  8:     __qmutpy_qgi_func__(qc, 1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.tdg(qubit)
++ 22: def __qmutpy_qgi_func__(circ, qubit):
++ 23:     circ.h(qubit)
++ 24:     circ.tdg(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [#  43] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.x(0)
+-  8:     qc.h(1)
++  8:     __qmutpy_qgi_func__(qc, 1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.sx(qubit)
+--------------------------------------------------------------------------------
+[0.00200 s] survived
+   - [#  44] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.x(0)
+-  8:     qc.h(1)
++  8:     __qmutpy_qgi_func__(qc, 1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.t(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [#  45] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.x(0)
+-  8:     qc.h(1)
++  8:     __qmutpy_qgi_func__(qc, 1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.i(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  46] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+-  9:     qc.x(1)
++  9:     __qmutpy_qgi_func__(qc, 1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.id(qubit)
+--------------------------------------------------------------------------------
+[0.00141 s] survived
+   - [#  47] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+-  9:     qc.x(1)
++  9:     __qmutpy_qgi_func__(qc, 1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.x(qubit)
+--------------------------------------------------------------------------------
+[0.00201 s] survived
+   - [#  48] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+-  9:     qc.x(1)
++  9:     __qmutpy_qgi_func__(qc, 1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.y(qubit)
+--------------------------------------------------------------------------------
+[0.00100 s] survived
+   - [#  49] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+-  9:     qc.x(1)
++  9:     __qmutpy_qgi_func__(qc, 1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.h(qubit)
+--------------------------------------------------------------------------------
+[0.00191 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [#  50] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+-  9:     qc.x(1)
++  9:     __qmutpy_qgi_func__(qc, 1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.z(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  51] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+-  9:     qc.x(1)
++  9:     __qmutpy_qgi_func__(qc, 1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.sdg(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [#  52] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+-  9:     qc.x(1)
++  9:     __qmutpy_qgi_func__(qc, 1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.s(qubit)
+--------------------------------------------------------------------------------
+[0.01586 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [#  53] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+-  9:     qc.x(1)
++  9:     __qmutpy_qgi_func__(qc, 1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.tdg(qubit)
++ 22: def __qmutpy_qgi_func__(circ, qubit):
++ 23:     circ.x(qubit)
++ 24:     circ.tdg(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [#  54] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+-  9:     qc.x(1)
++  9:     __qmutpy_qgi_func__(qc, 1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.sx(qubit)
+--------------------------------------------------------------------------------
+[0.00301 s] survived
+   - [#  55] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+-  9:     qc.x(1)
++  9:     __qmutpy_qgi_func__(qc, 1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.t(qubit)
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [#  56] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+-  9:     qc.x(1)
++  9:     __qmutpy_qgi_func__(qc, 1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.i(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  57] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+- 10:     qc.x(2)
++ 10:     __qmutpy_qgi_func__(qc, 2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.id(qubit)
+--------------------------------------------------------------------------------
+[0.00605 s] survived
+   - [#  58] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+- 10:     qc.x(2)
++ 10:     __qmutpy_qgi_func__(qc, 2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.x(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [#  59] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+- 10:     qc.x(2)
++ 10:     __qmutpy_qgi_func__(qc, 2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.y(qubit)
+--------------------------------------------------------------------------------
+[0.00211 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [#  60] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+- 10:     qc.x(2)
++ 10:     __qmutpy_qgi_func__(qc, 2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.h(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [#  61] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+- 10:     qc.x(2)
++ 10:     __qmutpy_qgi_func__(qc, 2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.z(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  62] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+- 10:     qc.x(2)
++ 10:     __qmutpy_qgi_func__(qc, 2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.sdg(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  63] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+- 10:     qc.x(2)
++ 10:     __qmutpy_qgi_func__(qc, 2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.s(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  64] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+- 10:     qc.x(2)
++ 10:     __qmutpy_qgi_func__(qc, 2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.tdg(qubit)
++ 22: def __qmutpy_qgi_func__(circ, qubit):
++ 23:     circ.x(qubit)
++ 24:     circ.tdg(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  65] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+- 10:     qc.x(2)
++ 10:     __qmutpy_qgi_func__(qc, 2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.sx(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [#  66] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+- 10:     qc.x(2)
++ 10:     __qmutpy_qgi_func__(qc, 2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.t(qubit)
+--------------------------------------------------------------------------------
+[0.00150 s] survived
+   - [#  67] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+- 10:     qc.x(2)
++ 10:     __qmutpy_qgi_func__(qc, 2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.i(qubit)
+--------------------------------------------------------------------------------
+[0.00200 s] survived
+   - [#  68] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+- 11:     qc.h(2)
++ 11:     __qmutpy_qgi_func__(qc, 2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.id(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  69] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+- 11:     qc.h(2)
++ 11:     __qmutpy_qgi_func__(qc, 2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.x(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  70] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+- 11:     qc.h(2)
++ 11:     __qmutpy_qgi_func__(qc, 2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.y(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [#  71] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+- 11:     qc.h(2)
++ 11:     __qmutpy_qgi_func__(qc, 2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.h(qubit)
+--------------------------------------------------------------------------------
+[0.01617 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [#  72] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+- 11:     qc.h(2)
++ 11:     __qmutpy_qgi_func__(qc, 2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.z(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [#  73] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+- 11:     qc.h(2)
++ 11:     __qmutpy_qgi_func__(qc, 2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.sdg(qubit)
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [#  74] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+- 11:     qc.h(2)
++ 11:     __qmutpy_qgi_func__(qc, 2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.s(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [#  75] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+- 11:     qc.h(2)
++ 11:     __qmutpy_qgi_func__(qc, 2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.tdg(qubit)
++ 22: def __qmutpy_qgi_func__(circ, qubit):
++ 23:     circ.h(qubit)
++ 24:     circ.tdg(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [#  76] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+- 11:     qc.h(2)
++ 11:     __qmutpy_qgi_func__(qc, 2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.sx(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  77] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+- 11:     qc.h(2)
++ 11:     __qmutpy_qgi_func__(qc, 2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.t(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [#  78] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+- 11:     qc.h(2)
++ 11:     __qmutpy_qgi_func__(qc, 2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.i(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  79] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+- 12:     qc.cx(0, 2)
++ 12:     __qmutpy_qgi_func__(qc, 0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 20:     circ.cx(arg1, arg2)
++ 21:     circ.dcx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  80] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+- 12:     qc.cx(0, 2)
++ 12:     __qmutpy_qgi_func__(qc, 0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 20:     circ.cx(arg1, arg2)
++ 21:     circ.ry(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  81] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+- 12:     qc.cx(0, 2)
++ 12:     __qmutpy_qgi_func__(qc, 0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 20:     circ.cx(arg1, arg2)
++ 21:     circ.swap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  82] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+- 12:     qc.cx(0, 2)
++ 12:     __qmutpy_qgi_func__(qc, 0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 20:     circ.cx(arg1, arg2)
++ 21:     circ.csx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [#  83] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+- 12:     qc.cx(0, 2)
++ 12:     __qmutpy_qgi_func__(qc, 0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 20:     circ.cx(arg1, arg2)
++ 21:     circ.p(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  84] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+- 12:     qc.cx(0, 2)
++ 12:     __qmutpy_qgi_func__(qc, 0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 20:     circ.cx(arg1, arg2)
++ 21:     circ.rx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  85] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+- 12:     qc.cx(0, 2)
++ 12:     __qmutpy_qgi_func__(qc, 0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 20:     circ.cx(arg1, arg2)
++ 21:     circ.ms(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] incompetent
+   - [#  86] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+- 12:     qc.cx(0, 2)
++ 12:     __qmutpy_qgi_func__(qc, 0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 20:     circ.cx(arg1, arg2)
++ 21:     circ.cx(arg1, arg2)
++ 22: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 23:     circ.cx(arg1, arg2)
++ 24:     circ.cx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  87] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+- 12:     qc.cx(0, 2)
++ 12:     __qmutpy_qgi_func__(qc, 0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 20:     circ.cx(arg1, arg2)
++ 21:     circ.cy(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [#  88] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+- 12:     qc.cx(0, 2)
++ 12:     __qmutpy_qgi_func__(qc, 0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 20:     circ.cx(arg1, arg2)
++ 21:     circ.cz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [#  89] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+- 12:     qc.cx(0, 2)
++ 12:     __qmutpy_qgi_func__(qc, 0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 20:     circ.cx(arg1, arg2)
++ 21:     circ.rz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  90] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+- 12:     qc.cx(0, 2)
++ 12:     __qmutpy_qgi_func__(qc, 0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 20:     circ.cx(arg1, arg2)
++ 21:     circ.iswap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [#  91] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+- 12:     qc.cx(0, 2)
++ 12:     __qmutpy_qgi_func__(qc, 0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 20:     circ.cx(arg1, arg2)
++ 21:     circ.ch(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [#  92] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+- 13:     qc.x(0)
++ 13:     __qmutpy_qgi_func__(qc, 0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.id(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  93] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+- 13:     qc.x(0)
++ 13:     __qmutpy_qgi_func__(qc, 0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.x(qubit)
+--------------------------------------------------------------------------------
+[0.00196 s] survived
+   - [#  94] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+- 13:     qc.x(0)
++ 13:     __qmutpy_qgi_func__(qc, 0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.y(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  95] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+- 13:     qc.x(0)
++ 13:     __qmutpy_qgi_func__(qc, 0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.h(qubit)
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [#  96] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+- 13:     qc.x(0)
++ 13:     __qmutpy_qgi_func__(qc, 0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.z(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [#  97] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+- 13:     qc.x(0)
++ 13:     __qmutpy_qgi_func__(qc, 0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.sdg(qubit)
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [#  98] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+- 13:     qc.x(0)
++ 13:     __qmutpy_qgi_func__(qc, 0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.s(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [#  99] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+- 13:     qc.x(0)
++ 13:     __qmutpy_qgi_func__(qc, 0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.tdg(qubit)
++ 22: def __qmutpy_qgi_func__(circ, qubit):
++ 23:     circ.x(qubit)
++ 24:     circ.tdg(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 100] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+- 13:     qc.x(0)
++ 13:     __qmutpy_qgi_func__(qc, 0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.sx(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 101] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+- 13:     qc.x(0)
++ 13:     __qmutpy_qgi_func__(qc, 0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.t(qubit)
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 102] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+- 13:     qc.x(0)
++ 13:     __qmutpy_qgi_func__(qc, 0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.i(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 103] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+- 14:     qc.h(0)
++ 14:     __qmutpy_qgi_func__(qc, 0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.id(qubit)
+--------------------------------------------------------------------------------
+[0.00191 s] survived
+   - [# 104] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+- 14:     qc.h(0)
++ 14:     __qmutpy_qgi_func__(qc, 0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.x(qubit)
+--------------------------------------------------------------------------------
+[0.00191 s] survived
+   - [# 105] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+- 14:     qc.h(0)
++ 14:     __qmutpy_qgi_func__(qc, 0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.y(qubit)
+--------------------------------------------------------------------------------
+[0.00191 s] survived
+   - [# 106] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+- 14:     qc.h(0)
++ 14:     __qmutpy_qgi_func__(qc, 0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.h(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 107] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+- 14:     qc.h(0)
++ 14:     __qmutpy_qgi_func__(qc, 0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.z(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 108] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+- 14:     qc.h(0)
++ 14:     __qmutpy_qgi_func__(qc, 0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.sdg(qubit)
+--------------------------------------------------------------------------------
+[0.01576 s] survived
+   - [# 109] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+- 14:     qc.h(0)
++ 14:     __qmutpy_qgi_func__(qc, 0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.s(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 110] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+- 14:     qc.h(0)
++ 14:     __qmutpy_qgi_func__(qc, 0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.tdg(qubit)
++ 22: def __qmutpy_qgi_func__(circ, qubit):
++ 23:     circ.h(qubit)
++ 24:     circ.tdg(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 111] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+- 14:     qc.h(0)
++ 14:     __qmutpy_qgi_func__(qc, 0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.sx(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 112] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+- 14:     qc.h(0)
++ 14:     __qmutpy_qgi_func__(qc, 0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.t(qubit)
+--------------------------------------------------------------------------------
+[0.00200 s] survived
+   - [# 113] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+- 14:     qc.h(0)
++ 14:     __qmutpy_qgi_func__(qc, 0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.i(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 114] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+- 15:     qc.cx(1, 2)
++ 15:     __qmutpy_qgi_func__(qc, 1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 20:     circ.cx(arg1, arg2)
++ 21:     circ.dcx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 115] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+- 15:     qc.cx(1, 2)
++ 15:     __qmutpy_qgi_func__(qc, 1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 20:     circ.cx(arg1, arg2)
++ 21:     circ.ry(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 116] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+- 15:     qc.cx(1, 2)
++ 15:     __qmutpy_qgi_func__(qc, 1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 20:     circ.cx(arg1, arg2)
++ 21:     circ.swap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00200 s] survived
+   - [# 117] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+- 15:     qc.cx(1, 2)
++ 15:     __qmutpy_qgi_func__(qc, 1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 20:     circ.cx(arg1, arg2)
++ 21:     circ.csx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 118] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+- 15:     qc.cx(1, 2)
++ 15:     __qmutpy_qgi_func__(qc, 1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 20:     circ.cx(arg1, arg2)
++ 21:     circ.p(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 119] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+- 15:     qc.cx(1, 2)
++ 15:     __qmutpy_qgi_func__(qc, 1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 20:     circ.cx(arg1, arg2)
++ 21:     circ.rx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 120] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+- 15:     qc.cx(1, 2)
++ 15:     __qmutpy_qgi_func__(qc, 1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 20:     circ.cx(arg1, arg2)
++ 21:     circ.ms(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] incompetent
+   - [# 121] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+- 15:     qc.cx(1, 2)
++ 15:     __qmutpy_qgi_func__(qc, 1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 20:     circ.cx(arg1, arg2)
++ 21:     circ.cx(arg1, arg2)
++ 22: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 23:     circ.cx(arg1, arg2)
++ 24:     circ.cx(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00200 s] survived
+   - [# 122] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+- 15:     qc.cx(1, 2)
++ 15:     __qmutpy_qgi_func__(qc, 1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 20:     circ.cx(arg1, arg2)
++ 21:     circ.cy(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 123] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+- 15:     qc.cx(1, 2)
++ 15:     __qmutpy_qgi_func__(qc, 1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 20:     circ.cx(arg1, arg2)
++ 21:     circ.cz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 124] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+- 15:     qc.cx(1, 2)
++ 15:     __qmutpy_qgi_func__(qc, 1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 20:     circ.cx(arg1, arg2)
++ 21:     circ.rz(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 125] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+- 15:     qc.cx(1, 2)
++ 15:     __qmutpy_qgi_func__(qc, 1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 20:     circ.cx(arg1, arg2)
++ 21:     circ.iswap(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 126] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+- 15:     qc.cx(1, 2)
++ 15:     __qmutpy_qgi_func__(qc, 1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, arg1, arg2):
++ 20:     circ.cx(arg1, arg2)
++ 21:     circ.ch(arg1, arg2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 127] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+- 16:     qc.x(1)
++ 16:     __qmutpy_qgi_func__(qc, 1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.id(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 128] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+- 16:     qc.x(1)
++ 16:     __qmutpy_qgi_func__(qc, 1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.x(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 129] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+- 16:     qc.x(1)
++ 16:     __qmutpy_qgi_func__(qc, 1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.y(qubit)
+--------------------------------------------------------------------------------
+[0.00200 s] survived
+   - [# 130] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+- 16:     qc.x(1)
++ 16:     __qmutpy_qgi_func__(qc, 1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.h(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 131] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+- 16:     qc.x(1)
++ 16:     __qmutpy_qgi_func__(qc, 1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.z(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 132] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+- 16:     qc.x(1)
++ 16:     __qmutpy_qgi_func__(qc, 1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.sdg(qubit)
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 133] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+- 16:     qc.x(1)
++ 16:     __qmutpy_qgi_func__(qc, 1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.s(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 134] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+- 16:     qc.x(1)
++ 16:     __qmutpy_qgi_func__(qc, 1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.tdg(qubit)
++ 22: def __qmutpy_qgi_func__(circ, qubit):
++ 23:     circ.x(qubit)
++ 24:     circ.tdg(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 135] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+- 16:     qc.x(1)
++ 16:     __qmutpy_qgi_func__(qc, 1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.sx(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 136] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+- 16:     qc.x(1)
++ 16:     __qmutpy_qgi_func__(qc, 1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.t(qubit)
+--------------------------------------------------------------------------------
+[0.00175 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 137] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+- 16:     qc.x(1)
++ 16:     __qmutpy_qgi_func__(qc, 1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     circ.i(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 138] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+- 17:     qc.h(1)
++ 17:     __qmutpy_qgi_func__(qc, 1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.id(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 139] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+- 17:     qc.h(1)
++ 17:     __qmutpy_qgi_func__(qc, 1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.x(qubit)
+--------------------------------------------------------------------------------
+[0.00200 s] survived
+   - [# 140] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+- 17:     qc.h(1)
++ 17:     __qmutpy_qgi_func__(qc, 1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.y(qubit)
+--------------------------------------------------------------------------------
+[0.00200 s] survived
+   - [# 141] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+- 17:     qc.h(1)
++ 17:     __qmutpy_qgi_func__(qc, 1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.h(qubit)
+--------------------------------------------------------------------------------
+[0.00782 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 142] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+- 17:     qc.h(1)
++ 17:     __qmutpy_qgi_func__(qc, 1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.z(qubit)
+--------------------------------------------------------------------------------
+[0.00648 s] survived
+   - [# 143] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+- 17:     qc.h(1)
++ 17:     __qmutpy_qgi_func__(qc, 1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.sdg(qubit)
+--------------------------------------------------------------------------------
+[0.00237 s] survived
+   - [# 144] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+- 17:     qc.h(1)
++ 17:     __qmutpy_qgi_func__(qc, 1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.s(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 145] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+- 17:     qc.h(1)
++ 17:     __qmutpy_qgi_func__(qc, 1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.tdg(qubit)
++ 22: def __qmutpy_qgi_func__(circ, qubit):
++ 23:     circ.h(qubit)
++ 24:     circ.tdg(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 146] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+- 17:     qc.h(1)
++ 17:     __qmutpy_qgi_func__(qc, 1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.sx(qubit)
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 147] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+- 17:     qc.h(1)
++ 17:     __qmutpy_qgi_func__(qc, 1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.t(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 148] QGI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+- 17:     qc.h(1)
++ 17:     __qmutpy_qgi_func__(qc, 1)
+  18:     return qc
++ 19: def __qmutpy_qgi_func__(circ, qubit):
++ 20:     circ.h(qubit)
++ 21:     circ.i(qubit)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 149] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.h(0)
++  6:     qc.id(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+--------------------------------------------------------------------------------
+[0.00463 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 150] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.h(0)
++  6:     qc.x(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 151] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.h(0)
++  6:     qc.y(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 152] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.h(0)
++  6:     qc.z(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 153] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.h(0)
++  6:     qc.sdg(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 154] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.h(0)
++  6:     qc.s(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+--------------------------------------------------------------------------------
+[0.00039 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 155] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.h(0)
++  6:     qc.tdg(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 156] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.h(0)
++  6:     qc.sx(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+--------------------------------------------------------------------------------
+[0.00803 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 157] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.h(0)
++  6:     qc.t(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 158] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.h(0)
++  6:     qc.i(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+--------------------------------------------------------------------------------
+[0.00190 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 159] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+-  7:     qc.x(0)
++  7:     qc.id(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 160] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+-  7:     qc.x(0)
++  7:     qc.y(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 161] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+-  7:     qc.x(0)
++  7:     qc.h(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+--------------------------------------------------------------------------------
+[0.00664 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 162] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+-  7:     qc.x(0)
++  7:     qc.z(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 163] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+-  7:     qc.x(0)
++  7:     qc.sdg(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 164] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+-  7:     qc.x(0)
++  7:     qc.s(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 165] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+-  7:     qc.x(0)
++  7:     qc.tdg(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+--------------------------------------------------------------------------------
+[0.00201 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 166] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+-  7:     qc.x(0)
++  7:     qc.sx(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+--------------------------------------------------------------------------------
+[0.00556 s] survived
+   - [# 167] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+-  7:     qc.x(0)
++  7:     qc.t(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 168] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+-  7:     qc.x(0)
++  7:     qc.i(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+--------------------------------------------------------------------------------
+[0.00200 s] survived
+   - [# 169] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.x(0)
+-  8:     qc.h(1)
++  8:     qc.id(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 170] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.x(0)
+-  8:     qc.h(1)
++  8:     qc.x(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 171] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.x(0)
+-  8:     qc.h(1)
++  8:     qc.y(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+--------------------------------------------------------------------------------
+[0.00643 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 172] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.x(0)
+-  8:     qc.h(1)
++  8:     qc.z(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 173] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.x(0)
+-  8:     qc.h(1)
++  8:     qc.sdg(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 174] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.x(0)
+-  8:     qc.h(1)
++  8:     qc.s(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 175] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.x(0)
+-  8:     qc.h(1)
++  8:     qc.tdg(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 176] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.x(0)
+-  8:     qc.h(1)
++  8:     qc.sx(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 177] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.x(0)
+-  8:     qc.h(1)
++  8:     qc.t(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 178] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.x(0)
+-  8:     qc.h(1)
++  8:     qc.i(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+--------------------------------------------------------------------------------
+[0.00201 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 179] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+-  9:     qc.x(1)
++  9:     qc.id(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+--------------------------------------------------------------------------------
+[0.01018 s] survived
+   - [# 180] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+-  9:     qc.x(1)
++  9:     qc.y(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 181] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+-  9:     qc.x(1)
++  9:     qc.h(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 182] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+-  9:     qc.x(1)
++  9:     qc.z(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 183] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+-  9:     qc.x(1)
++  9:     qc.sdg(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 184] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+-  9:     qc.x(1)
++  9:     qc.s(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+--------------------------------------------------------------------------------
+[0.00201 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 185] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+-  9:     qc.x(1)
++  9:     qc.tdg(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+--------------------------------------------------------------------------------
+[0.00600 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 186] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+-  9:     qc.x(1)
++  9:     qc.sx(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 187] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+-  9:     qc.x(1)
++  9:     qc.t(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 188] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+-  9:     qc.x(1)
++  9:     qc.i(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 189] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+- 10:     qc.x(2)
++ 10:     qc.id(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 190] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+- 10:     qc.x(2)
++ 10:     qc.y(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 191] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+- 10:     qc.x(2)
++ 10:     qc.h(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 192] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+- 10:     qc.x(2)
++ 10:     qc.z(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+--------------------------------------------------------------------------------
+[0.00201 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 193] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+- 10:     qc.x(2)
++ 10:     qc.sdg(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+--------------------------------------------------------------------------------
+[0.00151 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 194] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+- 10:     qc.x(2)
++ 10:     qc.s(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 195] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+- 10:     qc.x(2)
++ 10:     qc.tdg(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 196] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+- 10:     qc.x(2)
++ 10:     qc.sx(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 197] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+- 10:     qc.x(2)
++ 10:     qc.t(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 198] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+- 10:     qc.x(2)
++ 10:     qc.i(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+--------------------------------------------------------------------------------
+[0.00179 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 199] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+- 11:     qc.h(2)
++ 11:     qc.id(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 200] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+- 11:     qc.h(2)
++ 11:     qc.x(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 201] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+- 11:     qc.h(2)
++ 11:     qc.y(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+--------------------------------------------------------------------------------
+[0.00201 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 202] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+- 11:     qc.h(2)
++ 11:     qc.z(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 203] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+- 11:     qc.h(2)
++ 11:     qc.sdg(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 204] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+- 11:     qc.h(2)
++ 11:     qc.s(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+--------------------------------------------------------------------------------
+[0.00201 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 205] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+- 11:     qc.h(2)
++ 11:     qc.tdg(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 206] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+- 11:     qc.h(2)
++ 11:     qc.sx(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 207] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+- 11:     qc.h(2)
++ 11:     qc.t(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 208] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+- 11:     qc.h(2)
++ 11:     qc.i(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 209] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+- 12:     qc.cx(0, 2)
++ 12:     qc.dcx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+--------------------------------------------------------------------------------
+[0.00301 s] survived
+   - [# 210] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+- 12:     qc.cx(0, 2)
++ 12:     qc.ry(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 211] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+- 12:     qc.cx(0, 2)
++ 12:     qc.swap(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+--------------------------------------------------------------------------------
+[0.00201 s] survived
+   - [# 212] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+- 12:     qc.cx(0, 2)
++ 12:     qc.csx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 213] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+- 12:     qc.cx(0, 2)
++ 12:     qc.p(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+--------------------------------------------------------------------------------
+[0.00201 s] survived
+   - [# 214] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+- 12:     qc.cx(0, 2)
++ 12:     qc.rx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+--------------------------------------------------------------------------------
+[0.00100 s] survived
+   - [# 215] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+- 12:     qc.cx(0, 2)
++ 12:     qc.ms(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+--------------------------------------------------------------------------------
+[0.00100 s] incompetent
+   - [# 216] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+- 12:     qc.cx(0, 2)
++ 12:     qc.cy(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+--------------------------------------------------------------------------------
+[0.00100 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 217] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+- 12:     qc.cx(0, 2)
++ 12:     qc.cz(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+--------------------------------------------------------------------------------
+[0.00198 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 218] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+- 12:     qc.cx(0, 2)
++ 12:     qc.rz(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 219] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+- 12:     qc.cx(0, 2)
++ 12:     qc.iswap(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 220] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+- 12:     qc.cx(0, 2)
++ 12:     qc.ch(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 221] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+- 13:     qc.x(0)
++ 13:     qc.id(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 222] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+- 13:     qc.x(0)
++ 13:     qc.y(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 223] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+- 13:     qc.x(0)
++ 13:     qc.h(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 224] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+- 13:     qc.x(0)
++ 13:     qc.z(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 225] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+- 13:     qc.x(0)
++ 13:     qc.sdg(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+--------------------------------------------------------------------------------
+[0.00101 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 226] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+- 13:     qc.x(0)
++ 13:     qc.s(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 227] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+- 13:     qc.x(0)
++ 13:     qc.tdg(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 228] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+- 13:     qc.x(0)
++ 13:     qc.sx(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+--------------------------------------------------------------------------------
+[0.00588 s] survived
+   - [# 229] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+- 13:     qc.x(0)
++ 13:     qc.t(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 230] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+- 13:     qc.x(0)
++ 13:     qc.i(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 231] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+- 14:     qc.h(0)
++ 14:     qc.id(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 232] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+- 14:     qc.h(0)
++ 14:     qc.x(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 233] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+- 14:     qc.h(0)
++ 14:     qc.y(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 234] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+- 14:     qc.h(0)
++ 14:     qc.z(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 235] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+- 14:     qc.h(0)
++ 14:     qc.sdg(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
+--------------------------------------------------------------------------------
+[0.00174 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 236] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+- 14:     qc.h(0)
++ 14:     qc.s(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
+--------------------------------------------------------------------------------
+[0.00174 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 237] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+- 14:     qc.h(0)
++ 14:     qc.tdg(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 238] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+- 14:     qc.h(0)
++ 14:     qc.sx(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 239] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+- 14:     qc.h(0)
++ 14:     qc.t(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 240] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+- 14:     qc.h(0)
++ 14:     qc.i(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 241] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+- 15:     qc.cx(1, 2)
++ 15:     qc.dcx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
+--------------------------------------------------------------------------------
+[0.00200 s] survived
+   - [# 242] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+- 15:     qc.cx(1, 2)
++ 15:     qc.ry(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
+--------------------------------------------------------------------------------
+[0.00581 s] survived
+   - [# 243] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+- 15:     qc.cx(1, 2)
++ 15:     qc.swap(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 244] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+- 15:     qc.cx(1, 2)
++ 15:     qc.csx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 245] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+- 15:     qc.cx(1, 2)
++ 15:     qc.p(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 246] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+- 15:     qc.cx(1, 2)
++ 15:     qc.rx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 247] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+- 15:     qc.cx(1, 2)
++ 15:     qc.ms(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
+--------------------------------------------------------------------------------
+[0.00669 s] incompetent
+   - [# 248] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+- 15:     qc.cx(1, 2)
++ 15:     qc.cy(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 249] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+- 15:     qc.cx(1, 2)
++ 15:     qc.cz(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 250] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+- 15:     qc.cx(1, 2)
++ 15:     qc.rz(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 251] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+- 15:     qc.cx(1, 2)
++ 15:     qc.iswap(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 252] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+- 15:     qc.cx(1, 2)
++ 15:     qc.ch(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
+--------------------------------------------------------------------------------
+[0.00201 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 253] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+- 16:     qc.x(1)
++ 16:     qc.id(1)
+  17:     qc.h(1)
+  18:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 254] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+- 16:     qc.x(1)
++ 16:     qc.y(1)
+  17:     qc.h(1)
+  18:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 255] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+- 16:     qc.x(1)
++ 16:     qc.h(1)
+  17:     qc.h(1)
+  18:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 256] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+- 16:     qc.x(1)
++ 16:     qc.z(1)
+  17:     qc.h(1)
+  18:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 257] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+- 16:     qc.x(1)
++ 16:     qc.sdg(1)
+  17:     qc.h(1)
+  18:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 258] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+- 16:     qc.x(1)
++ 16:     qc.s(1)
+  17:     qc.h(1)
+  18:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 259] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+- 16:     qc.x(1)
++ 16:     qc.tdg(1)
+  17:     qc.h(1)
+  18:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 260] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+- 16:     qc.x(1)
++ 16:     qc.sx(1)
+  17:     qc.h(1)
+  18:     return qc
+--------------------------------------------------------------------------------
+[0.00200 s] survived
+   - [# 261] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+- 16:     qc.x(1)
++ 16:     qc.t(1)
+  17:     qc.h(1)
+  18:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 262] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+- 16:     qc.x(1)
++ 16:     qc.i(1)
+  17:     qc.h(1)
+  18:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] survived
+   - [# 263] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+- 17:     qc.h(1)
++ 17:     qc.id(1)
+  18:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 264] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+- 17:     qc.h(1)
++ 17:     qc.x(1)
+  18:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 265] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+- 17:     qc.h(1)
++ 17:     qc.y(1)
+  18:     return qc
+--------------------------------------------------------------------------------
+[0.00904 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 266] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+- 17:     qc.h(1)
++ 17:     qc.z(1)
+  18:     return qc
+--------------------------------------------------------------------------------
+[0.00104 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 267] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+- 17:     qc.h(1)
++ 17:     qc.sdg(1)
+  18:     return qc
+--------------------------------------------------------------------------------
+[0.00205 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 268] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+- 17:     qc.h(1)
++ 17:     qc.s(1)
+  18:     return qc
+--------------------------------------------------------------------------------
+[0.00100 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 269] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+- 17:     qc.h(1)
++ 17:     qc.tdg(1)
+  18:     return qc
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 270] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+- 17:     qc.h(1)
++ 17:     qc.sx(1)
+  18:     return qc
+--------------------------------------------------------------------------------
+[0.00191 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 271] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+- 17:     qc.h(1)
++ 17:     qc.t(1)
+  18:     return qc
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 272] QGR benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+- 17:     qc.h(1)
++ 17:     qc.i(1)
+  18:     return qc
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 273] QMI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   2: 
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+-  6:     qc.h(0)
++  6:     __qmutpy_qmi_func__(qc, 0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qmi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 22:     circ.add_register(measur_cr)
++ 23:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 274] QMI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   3: 
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+-  7:     qc.x(0)
++  7:     __qmutpy_qmi_func__(qc, 0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qmi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 22:     circ.add_register(measur_cr)
++ 23:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 275] QMI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   4: def build():
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.x(0)
+-  8:     qc.h(1)
++  8:     __qmutpy_qmi_func__(qc, 1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qmi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 22:     circ.add_register(measur_cr)
++ 23:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00200 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 276] QMI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   5:     qc = QuantumCircuit(3)
+   6:     qc.h(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+-  9:     qc.x(1)
++  9:     __qmutpy_qmi_func__(qc, 1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qmi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 22:     circ.add_register(measur_cr)
++ 23:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 277] QMI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   6:     qc.h(0)
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+- 10:     qc.x(2)
++ 10:     __qmutpy_qmi_func__(qc, 2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qmi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 22:     circ.add_register(measur_cr)
++ 23:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 278] QMI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   7:     qc.x(0)
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+- 11:     qc.h(2)
++ 11:     __qmutpy_qmi_func__(qc, 2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qmi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 22:     circ.add_register(measur_cr)
++ 23:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 279] QMI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   8:     qc.h(1)
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+- 12:     qc.cx(0, 2)
++ 12:     __qmutpy_qmi_func__(qc, 0)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qmi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 22:     circ.add_register(measur_cr)
++ 23:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 280] QMI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+   9:     qc.x(1)
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+- 13:     qc.x(0)
++ 13:     __qmutpy_qmi_func__(qc, 0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qmi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 22:     circ.add_register(measur_cr)
++ 23:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00220 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 281] QMI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  10:     qc.x(2)
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+- 14:     qc.h(0)
++ 14:     __qmutpy_qmi_func__(qc, 0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qmi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 22:     circ.add_register(measur_cr)
++ 23:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 282] QMI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  11:     qc.h(2)
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+- 15:     qc.cx(1, 2)
++ 15:     __qmutpy_qmi_func__(qc, 1)
+  16:     qc.x(1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qmi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 22:     circ.add_register(measur_cr)
++ 23:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 283] QMI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  12:     qc.cx(0, 2)
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+- 16:     qc.x(1)
++ 16:     __qmutpy_qmi_func__(qc, 1)
+  17:     qc.h(1)
+  18:     return qc
++ 19: def __qmutpy_qmi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 22:     circ.add_register(measur_cr)
++ 23:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+   - [# 284] QMI benchmarks.tool_src.mqt_dj_3: 
+--------------------------------------------------------------------------------
+  13:     qc.x(0)
+  14:     qc.h(0)
+  15:     qc.cx(1, 2)
+  16:     qc.x(1)
+- 17:     qc.h(1)
++ 17:     __qmutpy_qmi_func__(qc, 1)
+  18:     return qc
++ 19: def __qmutpy_qmi_func__(circ, qubit):
++ 20:     circ.x(qubit)
++ 21:     measur_cr = ClassicalRegister(circ.num_qubits)
++ 22:     circ.add_register(measur_cr)
++ 23:     circ.measure(qubit, measur_cr)
+--------------------------------------------------------------------------------
+[0.00000 s] killed by test_property (tests.qmutpy.test_mqt_dj_3.T)
+[*] Mutation score [3.43721 s]: 57.9%
+   - all: 284
+   - killed: 162 (57.0%)
+   - survived: 118 (41.5%)
+   - incompetent: 4 (1.4%)
+   - timeout: 0 (0.0%)

@@ -1,0 +1,23 @@
+.                                                                        [100%]
+=========================== qtest mutation summary ============================
+
+bench/qtest_tests/test_qft_operator_strong.py::test_qft_operator_strong
+  Test kind                    : operator
+      - compares full operators via Operator (line 3)
+    Only exact duplicates were filtered (the semantic filter assumes a behavioural test).
+  Mutant Accounting:
+    Total Generated            : 286
+    Filtered Out (Pre-Oracle)  : 7
+      - duplicate            : 3
+      - equivalent_circuit   : 4
+    Executed Mutants           : 279
+    Verdicts Copied (twins)    : 58
+
+  Results:
+    Killed Mutants             : 279
+    Survived Mutants           : 0
+
+  Mutation Scores:
+    Raw Mutation Score         : 97.6% (279 / 286)
+    Effective Mutation Score   : 100.0% (279 / 279)
+1 passed in 0.57s

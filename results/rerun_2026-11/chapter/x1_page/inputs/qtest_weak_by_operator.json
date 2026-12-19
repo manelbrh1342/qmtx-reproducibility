@@ -1,0 +1,30 @@
+{
+ "deletion": {
+  "executed": 49,
+  "killed": 14
+ },
+ "replacement": {
+  "executed": 489,
+  "killed": 162
+ },
+ "qubit_swap": {
+  "executed": 7,
+  "killed": 3
+ },
+ "gate_insertion": {
+  "executed": 1035,
+  "killed": 209
+ },
+ "control_flip": {
+  "executed": 11,
+  "killed": 5
+ },
+ "param_negation": {
+  "executed": 9,
+  "killed": 0
+ },
+ "param_perturbation": {
+  "executed": 9,
+  "killed": 0
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "deletion": {
+  "executed": 55,
+  "op_weak": 44,
+  "op_strong": 55
+ },
+ "replacement": {
+  "executed": 523,
+  "op_weak": 452,
+  "op_strong": 518
+ },
+ "qubit_swap": {
+  "executed": 7,
+  "op_weak": 7,
+  "op_strong": 7
+ },
+ "gate_insertion": {
+  "executed": 1376,
+  "op_strong": 1376,
+  "op_weak": 748
+ },
+ "control_flip": {
+  "executed": 12,
+  "op_weak": 8,
+  "op_strong": 12
+ },
+ "param_negation": {
+  "executed": 12,
+  "op_strong": 12
+ },
+ "param_perturbation": {
+  "executed": 12,
+  "op_strong": 12,
+  "op_weak": 4
+ }
+}
