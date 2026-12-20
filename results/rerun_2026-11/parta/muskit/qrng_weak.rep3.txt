@@ -1,0 +1,12 @@
+[Muskit] circuit=qrng  n_qubits=3  n_gates=3
+The ADD mutated files are located in: C:\Users\MANEL1\Desktop\comparison (1)\muskit\mutants\qrng\AddMutations
+The REMOVE mutated files are located in: C:\Users\MANEL1\Desktop\comparison (1)\muskit\mutants\qrng\RemoveMutations
+The REPLACE mutated files are located in: C:\Users\MANEL1\Desktop\comparison (1)\muskit\mutants\qrng\ReplaceMutations
+Number of mutants created: 150
+[Muskit] generated 150 mutants (Add=114, Remove=3, Replace=33)
+
+[Muskit] circuit=qrng  test=weak
+  Generated : 150
+  Killed    : 0
+  Survived  : 150
+  Errored   : 0

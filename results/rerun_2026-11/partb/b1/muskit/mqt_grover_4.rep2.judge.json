@@ -1,0 +1,25 @@
+{
+ "tag": "mqt_grover_4",
+ "generated": 3276,
+ "export_errors": 0,
+ "load_errors": 0,
+ "killed": 2839,
+ "survived": 437,
+ "by_category": {
+  "AddMutations": {
+   "killed": 1771,
+   "survived": 433
+  },
+  "RemoveMutations": {
+   "killed": 112
+  },
+  "ReplaceMutations": {
+   "killed": 956,
+   "survived": 4
+  }
+ },
+ "gen_seconds": 4.65,
+ "judge_seconds": 20.54,
+ "fatal": null,
+ "n_gates": 112
+}

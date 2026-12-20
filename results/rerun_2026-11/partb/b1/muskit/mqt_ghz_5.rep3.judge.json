@@ -1,0 +1,24 @@
+{
+ "tag": "mqt_ghz_5",
+ "generated": 222,
+ "export_errors": 0,
+ "load_errors": 0,
+ "killed": 154,
+ "survived": 68,
+ "by_category": {
+  "AddMutations": {
+   "killed": 122,
+   "survived": 68
+  },
+  "RemoveMutations": {
+   "killed": 5
+  },
+  "ReplaceMutations": {
+   "killed": 27
+  }
+ },
+ "gen_seconds": 0.19,
+ "judge_seconds": 0.13,
+ "fatal": null,
+ "n_gates": 5
+}

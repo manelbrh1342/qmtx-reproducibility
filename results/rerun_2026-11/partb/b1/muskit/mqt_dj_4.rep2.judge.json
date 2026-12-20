@@ -1,0 +1,26 @@
+{
+ "tag": "mqt_dj_4",
+ "generated": 520,
+ "export_errors": 0,
+ "load_errors": 0,
+ "killed": 238,
+ "survived": 282,
+ "by_category": {
+  "AddMutations": {
+   "survived": 237,
+   "killed": 124
+  },
+  "RemoveMutations": {
+   "killed": 8,
+   "survived": 7
+  },
+  "ReplaceMutations": {
+   "killed": 106,
+   "survived": 38
+  }
+ },
+ "gen_seconds": 0.37,
+ "judge_seconds": 0.35,
+ "fatal": null,
+ "n_gates": 15
+}

@@ -1,0 +1,25 @@
+{
+ "tag": "mqt_ghz_3",
+ "generated": 136,
+ "export_errors": 0,
+ "load_errors": 0,
+ "killed": 88,
+ "survived": 48,
+ "by_category": {
+  "AddMutations": {
+   "killed": 67,
+   "survived": 47
+  },
+  "RemoveMutations": {
+   "killed": 3
+  },
+  "ReplaceMutations": {
+   "killed": 18,
+   "survived": 1
+  }
+ },
+ "gen_seconds": 0.09,
+ "judge_seconds": 0.05,
+ "fatal": null,
+ "n_gates": 3
+}

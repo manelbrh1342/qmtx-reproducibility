@@ -1,0 +1,24 @@
+{
+ "tag": "mqt_qftentangled_4",
+ "generated": 351,
+ "export_errors": 0,
+ "load_errors": 0,
+ "killed": 276,
+ "survived": 75,
+ "by_category": {
+  "AddMutations": {
+   "killed": 191,
+   "survived": 75
+  },
+  "RemoveMutations": {
+   "killed": 10
+  },
+  "ReplaceMutations": {
+   "killed": 75
+  }
+ },
+ "gen_seconds": 0.23,
+ "judge_seconds": 0.31,
+ "fatal": null,
+ "n_gates": 10
+}

@@ -1,0 +1,23 @@
+[Muskit] circuit=param  n_qubits=1  n_gates=2
+The ADD mutated files are located in: C:\Users\MANEL1\Desktop\comparison (1)\muskit\mutants\param\AddMutations
+The REMOVE mutated files are located in: C:\Users\MANEL1\Desktop\comparison (1)\muskit\mutants\param\RemoveMutations
+The REPLACE mutated files are located in: C:\Users\MANEL1\Desktop\comparison (1)\muskit\mutants\param\ReplaceMutations
+Number of mutants created: 81
+[Muskit] generated 81 mutants (Add=57, Remove=2, Replace=22)
+
+[Muskit] circuit=param  test=strong
+  Generated : 81
+  Killed    : 44
+  Survived  : 16
+  Errored   : 21
+  - [Add] 13AddGate_swap_inGap_1_.py: CircuitError('duplicate qubit arguments')
+  - [Add] 14AddGate_rzz_inGap_1_.py: CircuitError('duplicate qubit arguments')
+  - [Add] 15AddGate_rxx_inGap_1_.py: CircuitError('duplicate qubit arguments')
+  - [Add] 16AddGate_cx_inGap_1_.py: CircuitError('duplicate qubit arguments')
+  - [Add] 17AddGate_cz_inGap_1_.py: CircuitError('duplicate qubit arguments')
+  - [Add] 18AddGate_ccx_inGap_1_.py: IndexError('list index out of range')
+  - [Add] 19AddGate_cswap_inGap_1_.py: IndexError('list index out of range')
+  - [Add] 32AddGate_swap_inGap_2_.py: CircuitError('duplicate qubit arguments')
+  - [Add] 33AddGate_rzz_inGap_2_.py: CircuitError('duplicate qubit arguments')
+  - [Add] 34AddGate_rxx_inGap_2_.py: CircuitError('duplicate qubit arguments')
+  ... and 11 more errors

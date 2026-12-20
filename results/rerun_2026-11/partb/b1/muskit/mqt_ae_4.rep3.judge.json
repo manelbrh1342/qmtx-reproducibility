@@ -1,0 +1,26 @@
+{
+ "tag": "mqt_ae_4",
+ "generated": 4066,
+ "export_errors": 0,
+ "load_errors": 0,
+ "killed": 3579,
+ "survived": 487,
+ "by_category": {
+  "AddMutations": {
+   "killed": 1648,
+   "survived": 423
+  },
+  "RemoveMutations": {
+   "killed": 91,
+   "survived": 14
+  },
+  "ReplaceMutations": {
+   "killed": 1840,
+   "survived": 50
+  }
+ },
+ "gen_seconds": 7.17,
+ "judge_seconds": 16.13,
+ "fatal": null,
+ "n_gates": 105
+}

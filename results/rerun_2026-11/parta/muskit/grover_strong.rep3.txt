@@ -1,0 +1,23 @@
+[Muskit] circuit=grover  n_qubits=2  n_gates=12
+The ADD mutated files are located in: C:\Users\MANEL1\Desktop\comparison (1)\muskit\mutants\grover\AddMutations
+The REMOVE mutated files are located in: C:\Users\MANEL1\Desktop\comparison (1)\muskit\mutants\grover\RemoveMutations
+The REPLACE mutated files are located in: C:\Users\MANEL1\Desktop\comparison (1)\muskit\mutants\grover\ReplaceMutations
+Number of mutants created: 396
+[Muskit] generated 396 mutants (Add=266, Remove=12, Replace=118)
+
+[Muskit] circuit=grover  test=strong
+  Generated : 396
+  Killed    : 272
+  Survived  : 96
+  Errored   : 28
+  - [Add] 113AddGate_ccx_inGap_6_.py: CircuitError('duplicate qubit arguments')
+  - [Add] 114AddGate_cswap_inGap_6_.py: CircuitError('duplicate qubit arguments')
+  - [Add] 132AddGate_ccx_inGap_7_.py: CircuitError('duplicate qubit arguments')
+  - [Add] 133AddGate_cswap_inGap_7_.py: CircuitError('duplicate qubit arguments')
+  - [Add] 151AddGate_ccx_inGap_8_.py: CircuitError('duplicate qubit arguments')
+  - [Add] 152AddGate_cswap_inGap_8_.py: CircuitError('duplicate qubit arguments')
+  - [Add] 170AddGate_ccx_inGap_9_.py: CircuitError('duplicate qubit arguments')
+  - [Add] 171AddGate_cswap_inGap_9_.py: CircuitError('duplicate qubit arguments')
+  - [Add] 189AddGate_ccx_inGap_10_.py: CircuitError('duplicate qubit arguments')
+  - [Add] 18AddGate_ccx_inGap_1_.py: CircuitError('duplicate qubit arguments')
+  ... and 18 more errors

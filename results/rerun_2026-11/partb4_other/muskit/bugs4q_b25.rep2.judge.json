@@ -1,0 +1,25 @@
+{
+ "tag": "bugs4q_b25",
+ "generated": 391,
+ "export_errors": 0,
+ "load_errors": 0,
+ "killed": 252,
+ "survived": 139,
+ "by_category": {
+  "AddMutations": {
+   "killed": 134,
+   "survived": 132
+  },
+  "RemoveMutations": {
+   "killed": 11
+  },
+  "ReplaceMutations": {
+   "killed": 107,
+   "survived": 7
+  }
+ },
+ "gen_seconds": 0.35,
+ "judge_seconds": 0.59,
+ "fatal": null,
+ "n_gates": 11
+}

@@ -1,0 +1,25 @@
+{
+ "tag": "mqt_qaoa_5",
+ "generated": 824,
+ "export_errors": 24,
+ "load_errors": 0,
+ "killed": 677,
+ "survived": 147,
+ "by_category": {
+  "AddMutations": {
+   "killed": 462,
+   "survived": 146
+  },
+  "RemoveMutations": {
+   "killed": 27
+  },
+  "ReplaceMutations": {
+   "killed": 188,
+   "survived": 1
+  }
+ },
+ "gen_seconds": 0.82,
+ "judge_seconds": 1.95,
+ "fatal": null,
+ "n_gates": 27
+}

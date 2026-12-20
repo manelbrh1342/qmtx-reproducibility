@@ -1,0 +1,26 @@
+{
+ "tag": "mqt_qft_3",
+ "generated": 174,
+ "export_errors": 0,
+ "load_errors": 0,
+ "killed": 100,
+ "survived": 74,
+ "by_category": {
+  "AddMutations": {
+   "killed": 64,
+   "survived": 69
+  },
+  "RemoveMutations": {
+   "killed": 3,
+   "survived": 1
+  },
+  "ReplaceMutations": {
+   "killed": 33,
+   "survived": 4
+  }
+ },
+ "gen_seconds": 0.1,
+ "judge_seconds": 0.1,
+ "fatal": null,
+ "n_gates": 4
+}

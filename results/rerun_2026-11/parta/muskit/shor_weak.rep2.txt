@@ -1,0 +1,12 @@
+[Muskit] circuit=shor  n_qubits=8  n_gates=5
+The ADD mutated files are located in: C:\Users\MANEL1\Desktop\comparison (1)\muskit\mutants\shor\AddMutations
+The REMOVE mutated files are located in: C:\Users\MANEL1\Desktop\comparison (1)\muskit\mutants\shor\RemoveMutations
+The REPLACE mutated files are located in: C:\Users\MANEL1\Desktop\comparison (1)\muskit\mutants\shor\ReplaceMutations
+Number of mutants created: 307
+[Muskit] generated 307 mutants (Add=247, Remove=5, Replace=55)
+
+[Muskit] circuit=shor  test=weak
+  Generated : 307
+  Killed    : 49
+  Survived  : 258
+  Errored   : 0

@@ -1,0 +1,26 @@
+{
+ "tag": "mqt_ae_3",
+ "generated": 2755,
+ "export_errors": 0,
+ "load_errors": 0,
+ "killed": 2415,
+ "survived": 340,
+ "by_category": {
+  "AddMutations": {
+   "killed": 1108,
+   "survived": 298
+  },
+  "RemoveMutations": {
+   "survived": 10,
+   "killed": 61
+  },
+  "ReplaceMutations": {
+   "killed": 1246,
+   "survived": 32
+  }
+ },
+ "gen_seconds": 3.13,
+ "judge_seconds": 7.44,
+ "fatal": null,
+ "n_gates": 71
+}

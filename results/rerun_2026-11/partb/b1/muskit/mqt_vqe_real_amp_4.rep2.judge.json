@@ -1,0 +1,24 @@
+{
+ "tag": "mqt_vqe_real_amp_4",
+ "generated": 788,
+ "export_errors": 0,
+ "load_errors": 0,
+ "killed": 680,
+ "survived": 108,
+ "by_category": {
+  "AddMutations": {
+   "killed": 443,
+   "survived": 108
+  },
+  "RemoveMutations": {
+   "killed": 25
+  },
+  "ReplaceMutations": {
+   "killed": 212
+  }
+ },
+ "gen_seconds": 0.57,
+ "judge_seconds": 1.14,
+ "fatal": null,
+ "n_gates": 25
+}

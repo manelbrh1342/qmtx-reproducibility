@@ -1,0 +1,12 @@
+[Muskit] circuit=ghz  n_qubits=3  n_gates=3
+The ADD mutated files are located in: C:\Users\MANEL1\Desktop\comparison (1)\muskit\mutants\ghz\AddMutations
+The REMOVE mutated files are located in: C:\Users\MANEL1\Desktop\comparison (1)\muskit\mutants\ghz\RemoveMutations
+The REPLACE mutated files are located in: C:\Users\MANEL1\Desktop\comparison (1)\muskit\mutants\ghz\ReplaceMutations
+Number of mutants created: 136
+[Muskit] generated 136 mutants (Add=114, Remove=3, Replace=19)
+
+[Muskit] circuit=ghz  test=weak
+  Generated : 136
+  Killed    : 66
+  Survived  : 70
+  Errored   : 0

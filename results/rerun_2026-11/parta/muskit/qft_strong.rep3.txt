@@ -1,0 +1,12 @@
+[Muskit] circuit=qft  n_qubits=3  n_gates=4
+The ADD mutated files are located in: C:\Users\MANEL1\Desktop\comparison (1)\muskit\mutants\qft\AddMutations
+The REMOVE mutated files are located in: C:\Users\MANEL1\Desktop\comparison (1)\muskit\mutants\qft\RemoveMutations
+The REPLACE mutated files are located in: C:\Users\MANEL1\Desktop\comparison (1)\muskit\mutants\qft\ReplaceMutations
+Number of mutants created: 174
+[Muskit] generated 174 mutants (Add=133, Remove=4, Replace=37)
+
+[Muskit] circuit=qft  test=strong
+  Generated : 174
+  Killed    : 93
+  Survived  : 81
+  Errored   : 0

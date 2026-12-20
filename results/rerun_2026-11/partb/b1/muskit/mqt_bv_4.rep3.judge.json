@@ -1,0 +1,25 @@
+{
+ "tag": "mqt_bv_4",
+ "generated": 317,
+ "export_errors": 0,
+ "load_errors": 0,
+ "killed": 190,
+ "survived": 127,
+ "by_category": {
+  "AddMutations": {
+   "killed": 104,
+   "survived": 124
+  },
+  "RemoveMutations": {
+   "killed": 8
+  },
+  "ReplaceMutations": {
+   "killed": 78,
+   "survived": 3
+  }
+ },
+ "gen_seconds": 0.2,
+ "judge_seconds": 0.14,
+ "fatal": null,
+ "n_gates": 8
+}

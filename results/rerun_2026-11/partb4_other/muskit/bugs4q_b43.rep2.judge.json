@@ -1,0 +1,25 @@
+{
+ "tag": "bugs4q_b43",
+ "generated": 114,
+ "export_errors": 10,
+ "load_errors": 0,
+ "killed": 74,
+ "survived": 40,
+ "by_category": {
+  "AddMutations": {
+   "survived": 38,
+   "killed": 47
+  },
+  "RemoveMutations": {
+   "killed": 3
+  },
+  "ReplaceMutations": {
+   "killed": 24,
+   "survived": 2
+  }
+ },
+ "gen_seconds": 0.1,
+ "judge_seconds": 0.06,
+ "fatal": null,
+ "n_gates": 3
+}

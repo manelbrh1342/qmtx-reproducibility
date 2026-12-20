@@ -1,0 +1,23 @@
+{
+ "tag": "mqt_wstate_3",
+ "generated": 308,
+ "export_errors": 0,
+ "load_errors": 0,
+ "killed": 308,
+ "survived": 0,
+ "by_category": {
+  "AddMutations": {
+   "killed": 228
+  },
+  "RemoveMutations": {
+   "killed": 9
+  },
+  "ReplaceMutations": {
+   "killed": 71
+  }
+ },
+ "gen_seconds": 0.19,
+ "judge_seconds": 0.15,
+ "fatal": null,
+ "n_gates": 9
+}

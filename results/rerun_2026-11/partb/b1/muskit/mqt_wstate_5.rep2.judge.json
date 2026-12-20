@@ -1,0 +1,23 @@
+{
+ "tag": "mqt_wstate_5",
+ "generated": 566,
+ "export_errors": 0,
+ "load_errors": 0,
+ "killed": 566,
+ "survived": 0,
+ "by_category": {
+  "AddMutations": {
+   "killed": 418
+  },
+  "RemoveMutations": {
+   "killed": 17
+  },
+  "ReplaceMutations": {
+   "killed": 131
+  }
+ },
+ "gen_seconds": 0.71,
+ "judge_seconds": 0.78,
+ "fatal": null,
+ "n_gates": 17
+}

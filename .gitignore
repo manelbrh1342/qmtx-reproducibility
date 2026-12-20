@@ -6,4 +6,4 @@ __pycache__/
 .pytest_cache/
 vendor/qmutpy/build/
 vendor/qmutpy/*.egg-info/
-muskit/
+/muskit/

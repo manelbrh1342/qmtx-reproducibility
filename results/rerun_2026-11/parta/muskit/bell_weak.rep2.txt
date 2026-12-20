@@ -1,0 +1,20 @@
+[Muskit] circuit=bell  n_qubits=2  n_gates=2
+The ADD mutated files are located in: C:\Users\MANEL1\Desktop\comparison (1)\muskit\mutants\bell\AddMutations
+The REMOVE mutated files are located in: C:\Users\MANEL1\Desktop\comparison (1)\muskit\mutants\bell\RemoveMutations
+The REPLACE mutated files are located in: C:\Users\MANEL1\Desktop\comparison (1)\muskit\mutants\bell\ReplaceMutations
+Number of mutants created: 93
+[Muskit] generated 93 mutants (Add=76, Remove=2, Replace=15)
+
+[Muskit] circuit=bell  test=weak
+  Generated : 93
+  Killed    : 37
+  Survived  : 48
+  Errored   : 8
+  - [Add] 18AddGate_ccx_inGap_1_.py: CircuitError('duplicate qubit arguments')
+  - [Add] 19AddGate_cswap_inGap_1_.py: CircuitError('duplicate qubit arguments')
+  - [Add] 37AddGate_ccx_inGap_2_.py: CircuitError('duplicate qubit arguments')
+  - [Add] 38AddGate_cswap_inGap_2_.py: CircuitError('duplicate qubit arguments')
+  - [Add] 56AddGate_ccx_inGap_3_.py: CircuitError('duplicate qubit arguments')
+  - [Add] 57AddGate_cswap_inGap_3_.py: CircuitError('duplicate qubit arguments')
+  - [Add] 75AddGate_ccx_inGap_4_.py: CircuitError('duplicate qubit arguments')
+  - [Add] 76AddGate_cswap_inGap_4_.py: CircuitError('duplicate qubit arguments')

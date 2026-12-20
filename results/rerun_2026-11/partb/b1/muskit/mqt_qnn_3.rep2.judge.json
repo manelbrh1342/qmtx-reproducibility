@@ -1,0 +1,25 @@
+{
+ "tag": "mqt_qnn_3",
+ "generated": 663,
+ "export_errors": 0,
+ "load_errors": 0,
+ "killed": 524,
+ "survived": 139,
+ "by_category": {
+  "AddMutations": {
+   "survived": 133,
+   "killed": 304
+  },
+  "RemoveMutations": {
+   "killed": 20
+  },
+  "ReplaceMutations": {
+   "killed": 200,
+   "survived": 6
+  }
+ },
+ "gen_seconds": 0.43,
+ "judge_seconds": 0.74,
+ "fatal": null,
+ "n_gates": 20
+}

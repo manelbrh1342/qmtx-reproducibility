@@ -1,0 +1,26 @@
+{
+ "tag": "mqt_qpeinexact_3",
+ "generated": 236,
+ "export_errors": 0,
+ "load_errors": 0,
+ "killed": 74,
+ "survived": 162,
+ "by_category": {
+  "AddMutations": {
+   "survived": 131,
+   "killed": 40
+  },
+  "RemoveMutations": {
+   "killed": 3,
+   "survived": 3
+  },
+  "ReplaceMutations": {
+   "killed": 31,
+   "survived": 28
+  }
+ },
+ "gen_seconds": 0.12,
+ "judge_seconds": 0.15,
+ "fatal": null,
+ "n_gates": 6
+}

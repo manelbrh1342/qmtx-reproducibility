@@ -1,0 +1,24 @@
+{
+ "tag": "mqt_graphstate_3",
+ "generated": 222,
+ "export_errors": 0,
+ "load_errors": 0,
+ "killed": 150,
+ "survived": 72,
+ "by_category": {
+  "AddMutations": {
+   "killed": 99,
+   "survived": 72
+  },
+  "RemoveMutations": {
+   "killed": 6
+  },
+  "ReplaceMutations": {
+   "killed": 45
+  }
+ },
+ "gen_seconds": 0.13,
+ "judge_seconds": 0.1,
+ "fatal": null,
+ "n_gates": 6
+}

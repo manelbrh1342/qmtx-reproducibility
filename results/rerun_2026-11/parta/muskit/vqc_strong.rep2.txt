@@ -1,0 +1,12 @@
+[Muskit] circuit=vqc  n_qubits=4  n_gates=11
+The ADD mutated files are located in: C:\Users\MANEL1\Desktop\comparison (1)\muskit\mutants\vqc\AddMutations
+The REMOVE mutated files are located in: C:\Users\MANEL1\Desktop\comparison (1)\muskit\mutants\vqc\RemoveMutations
+The REPLACE mutated files are located in: C:\Users\MANEL1\Desktop\comparison (1)\muskit\mutants\vqc\ReplaceMutations
+Number of mutants created: 396
+[Muskit] generated 396 mutants (Add=285, Remove=11, Replace=100)
+
+[Muskit] circuit=vqc  test=strong
+  Generated : 396
+  Killed    : 311
+  Survived  : 85
+  Errored   : 0

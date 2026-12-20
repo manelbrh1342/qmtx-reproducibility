@@ -1,0 +1,26 @@
+{
+ "tag": "mqt_qft_6",
+ "generated": 372,
+ "export_errors": 0,
+ "load_errors": 0,
+ "killed": 212,
+ "survived": 160,
+ "by_category": {
+  "AddMutations": {
+   "survived": 147,
+   "killed": 138
+  },
+  "RemoveMutations": {
+   "killed": 6,
+   "survived": 3
+  },
+  "ReplaceMutations": {
+   "killed": 68,
+   "survived": 10
+  }
+ },
+ "gen_seconds": 0.28,
+ "judge_seconds": 0.95,
+ "fatal": null,
+ "n_gates": 9
+}
