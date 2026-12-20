@@ -1,12 +1,12 @@
 [Muskit] circuit=dj  n_qubits=3  n_gates=7
-The ADD mutated files are located in: C:\Users\MANEL1\Desktop\comparison (1)\muskit\mutants\dj\AddMutations
-The REMOVE mutated files are located in: C:\Users\MANEL1\Desktop\comparison (1)\muskit\mutants\dj\RemoveMutations
-The REPLACE mutated files are located in: C:\Users\MANEL1\Desktop\comparison (1)\muskit\mutants\dj\ReplaceMutations
+The ADD mutated files are located in: C:\Users\MANEL1\Desktop\Reproduce\muskit\mutants\dj\AddMutations
+The REMOVE mutated files are located in: C:\Users\MANEL1\Desktop\Reproduce\muskit\mutants\dj\RemoveMutations
+The REPLACE mutated files are located in: C:\Users\MANEL1\Desktop\Reproduce\muskit\mutants\dj\ReplaceMutations
 Number of mutants created: 267
 [Muskit] generated 267 mutants (Add=190, Remove=7, Replace=70)
 
 [Muskit] circuit=dj  test=weak
   Generated : 267
-  Killed    : 0
-  Survived  : 267
+  Killed    : 29
+  Survived  : 238
   Errored   : 0

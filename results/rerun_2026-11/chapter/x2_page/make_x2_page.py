@@ -264,7 +264,7 @@ for D, names, title, k in ((BEH, ORACLES, "behavioural test", "beh"), (OPR, ORAC
 fig_quantity("x2_quantity.png")
 
 blind = [c for c in CIRCS if all(BEH[(c, t)]["weak"] == 0 for t in TOOLS)]
-assert blind == ["qrng", "qft", "vqc"]       # after the DJ weak-test fix (DJ now kills: see bench/common.py, results/rerun_2026-11/_before_dj_weak_fix)
+assert blind == ["qrng", "qft", "vqc"]       # after the DJ weak-test fix (DJ now kills: see bench/common.py and README.md, "Deutsch-Jozsa, weak oracle: refreshed references")
 CANT = blind          # no single-gate mutant can fail these weak tests
 assert all(BEH[(c, "qtest")]["strong"] == BEH[(c, "qtest")]["exe"] for c in CIRCS)
 WO = {t: (sum(BEH[(c, t)]["weak"] for c in CIRCS if c not in CANT), sum(BEH[(c, t)]["exe"] for c in CIRCS if c not in CANT)) for t in TOOLS}
